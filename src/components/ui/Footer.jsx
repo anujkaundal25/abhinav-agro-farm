@@ -22,8 +22,14 @@ const contactNumbers = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#123d24] text-white">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.2fr_1fr_1fr] lg:px-8">
+    <footer
+      className="relative bg-[#123d24] bg-cover bg-center bg-no-repeat text-white"
+      style={{ backgroundImage: "url('/footer-bg.webp')" }}
+    >
+      {/* Dark green overlay for text legibility */}
+      <div className="absolute inset-0 bg-[#123d24]/85" aria-hidden="true" />
+
+      <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.2fr_1fr_1fr] lg:px-8">
         <div>
           <a href="#home" className="inline-flex items-center">
             <img
@@ -86,7 +92,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/15 px-4 py-5 text-center text-xs text-white/60 sm:px-6 lg:px-8">
+      <div className="relative z-10 border-t border-white/15 px-4 py-5 text-center text-xs text-white/60 sm:px-6 lg:px-8">
         Abhinav Agro Farm. All rights reserved.
       </div>
     </footer>

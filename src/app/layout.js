@@ -21,6 +21,11 @@ export const metadata = {
   title: "Abhinav Agro Farm | Agri-Tourism & Village Experiences",
   description:
     "Discover agriculture, traditional village life, wellness retreats, educational visits, and celebrations at Abhinav Agro Farm in Sahaspur, Dehradun.",
+  icons: {
+    icon: "/fav-icon.webp",
+    shortcut: "/fav-icon.webp",
+    apple: "/fav-icon.webp",
+  },
 };
 
 export default function RootLayout({ children }) {
