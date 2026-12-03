@@ -407,7 +407,7 @@ export function FarmGallery() {
           {galleryItems.map((item) => (
             <figure
               key={item.src}
-              className={`group relative overflow-hidden rounded-3xl bg-[#faf9f5] ${item.className}`}
+              className={`group relative overflow-hidden rounded-3xl border-2 border-[#1c6937] bg-[#faf9f5] ${item.className}`}
             >
               <img
                 src={item.src}
@@ -424,7 +424,7 @@ export function FarmGallery() {
             {featuredProducts.map((item) => (
               <figure
                 key={item.src}
-                className="group relative min-h-[180px] overflow-hidden rounded-3xl bg-[#faf9f5] sm:min-h-0"
+                className="group relative min-h-[180px] overflow-hidden rounded-3xl border-2 border-[#1c6937] bg-[#faf9f5] sm:min-h-0"
               >
                 <img
                   src={item.src}
