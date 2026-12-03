@@ -10,6 +10,7 @@ import {
   LuTrees,
   LuBedDouble,
   LuCalendarHeart,
+  LuLeaf,
   LuSparkles,
 } from "react-icons/lu";
 
@@ -182,7 +183,7 @@ function ExperienceSections() {
         <div className="flex flex-col justify-between gap-6 border-b border-stone-200/80 pb-10 md:flex-row md:items-end">
           <div>
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#1c6937]">
-              <LuSprout className="h-4 w-4" />
+              <LuLeaf aria-hidden="true" className="h-4 w-4" />
               Curated Farm Experiences
             </span>
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-stone-900 sm:text-5xl">
@@ -242,6 +243,7 @@ function ExperienceSections() {
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-2 rounded-full bg-[#1c6937]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#1c6937]">
                   <ActiveIcon className="h-3.5 w-3.5" />
+                  <LuLeaf aria-hidden="true" className="h-3.5 w-3.5" />
                   {current.eyebrow}
                 </span>
                 <span className="font-mono text-sm font-bold text-stone-400">

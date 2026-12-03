@@ -7,6 +7,7 @@ import {
   LuEgg,
   LuFish,
   LuFlower2,
+  LuLeaf,
   LuMilk,
   LuPartyPopper,
   LuPawPrint,
@@ -87,7 +88,7 @@ const galleryItems = [
     src: "/home/about.webp",
     alt: "Illustrated countryside stay setting from Abhinav Agro Farm artwork",
     label: "Countryside setting",
-    className: "md:row-span-2",
+    className: "sm:row-span-2",
   },
   {
     src: "/products/1.webp",
@@ -97,22 +98,40 @@ const galleryItems = [
   },
   {
     src: "/products/5.webp",
-    alt: "Sahiwals Pride natural honey product",
-    label: "Natural honey",
+    alt: "Sahiwals Pride wood-pressed mustard oil product",
+    label: "Mustard oil",
     className: "",
+  },
+];
+
+const featuredProducts = [
+  {
+    src: "/products/2.webp",
+    alt: "Sahiwals Pride A2 Desi Sahiwal milk",
+    label: "A2 Sahiwal milk",
   },
   {
     src: "/products/3.webp",
     alt: "Sahiwals Pride dairy products including milk, ghee, curd, and paneer",
-    label: "Dairy and farm-to-table products",
-    className: "md:col-span-2",
+    label: "Farm-fresh dairy",
+  },
+  {
+    src: "/products/4.webp",
+    alt: "Sahiwals Pride natural honey product",
+    label: "Natural honey",
+  },
+  {
+    src: "/products/6.webp",
+    alt: "Sahiwals Pride natural jaggery",
+    label: "Natural jaggery",
   },
 ];
 
 function SectionHeading({ eyebrow, title, description, centered = false }) {
   return (
     <div className={centered ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
-      <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#1c6937]">
+      <p className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-[#1c6937]">
+        <LuLeaf aria-hidden="true" className="h-5 w-5 shrink-0 fill-current" />
         {eyebrow}
       </p>
       <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-stone-900 sm:text-4xl lg:text-5xl">
@@ -191,12 +210,12 @@ export function VillageLifeSection() {
     >
       <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <div className="relative">
-          <div className="absolute -inset-3 rotate-2 rounded-[2rem] border-2 border-[#1c6937]/20" />
+          <div className="absolute -inset-3 rotate-2 rounded-[2rem] bg-[#1c6937]" />
           <img
-            src="/home/about.webp"
-            alt="Illustrated countryside stay setting from Abhinav Agro Farm artwork"
+            src="/home/experience.webp"
+            alt="Collage of farm activities and village experiences at Abhinav Agro Farm"
             loading="lazy"
-            className="relative aspect-[4/3] w-full rounded-[1.75rem] object-cover shadow-xl"
+            className="relative aspect-[5/3] w-full rounded-[1.75rem] object-cover shadow-xl border-[2px] border-white"
           />
           <div className="absolute bottom-5 left-5 rounded-full bg-white/95 px-4 py-2 text-sm font-bold text-[#174f2d] shadow-md">
             Open for everyone
@@ -305,7 +324,8 @@ export function EducationSection() {
           <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-emerald-300">
             <LuSchool aria-hidden="true" className="h-7 w-7" />
           </div>
-          <p className="mt-6 text-sm font-bold uppercase tracking-[0.18em] text-emerald-300">
+          <p className="mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-300">
+            <LuLeaf aria-hidden="true" className="h-5 w-5 shrink-0 fill-current" />
             Educational visits
           </p>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
@@ -400,6 +420,24 @@ export function FarmGallery() {
               </figcaption>
             </figure>
           ))}
+          <div className="grid min-h-[220px] grid-cols-2 gap-4 sm:col-span-2 sm:min-h-0 sm:grid-cols-4 md:min-h-[250px]">
+            {featuredProducts.map((item) => (
+              <figure
+                key={item.src}
+                className="group relative min-h-[180px] overflow-hidden rounded-3xl bg-[#faf9f5] sm:min-h-0"
+              >
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  loading="lazy"
+                  className="h-full w-full object-contain p-4 transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-stone-950/75 to-transparent px-4 pb-4 pt-10 text-sm font-bold text-white">
+                  {item.label}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </div>
     </section>
@@ -417,7 +455,8 @@ export function TestimonialsSection() {
           aria-hidden="true"
           className="h-9 w-9 text-[#1c6937]"
         />
-        <p className="mt-4 text-sm font-bold uppercase tracking-[0.18em] text-[#1c6937]">
+        <p className="mt-4 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-[#1c6937]">
+          <LuLeaf aria-hidden="true" className="h-5 w-5 shrink-0 fill-current" />
           Visitor stories
         </p>
         <h2 className="mt-2 text-2xl font-extrabold text-stone-900 sm:text-3xl">

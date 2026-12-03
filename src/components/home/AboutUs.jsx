@@ -227,14 +227,14 @@ function AboutUs() {
 
           {/* RIGHT COLUMN: Layout & Brochure Content */}
           <div className="lg:col-span-6 lg:pl-4">
-            {/* Eyebrow Divider: — 🌿 About Us — */}
-            <div className="flex items-center gap-3 mb-3">
-              <span className="h-[1.5px] w-10 bg-[#8b6f4e]/60" />
+            <div className="mb-3">
               <span className="inline-flex items-center gap-1.5 text-[#5a3b22] font-serif italic text-lg font-semibold">
-                <LuLeaf className="w-5 h-5 text-[#1c6937] fill-[#1c6937]" />
+                <LuLeaf
+                  aria-hidden="true"
+                  className="w-5 h-5 text-[#1c6937] fill-[#1c6937]"
+                />
                 About Us
               </span>
-              <span className="h-[1.5px] w-10 bg-[#8b6f4e]/60" />
             </div>
 
             {/* Main Heading */}

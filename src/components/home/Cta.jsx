@@ -1,4 +1,5 @@
 import { FiArrowUpRight, FiMapPin, FiPhone } from "react-icons/fi";
+import { LuLeaf } from "react-icons/lu";
 import ContactEnquiryForm from "@/components/home/ContactEnquiryForm";
 
 const contactNumbers = [
@@ -18,7 +19,8 @@ export default function Cta() {
     >
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 max-w-3xl">
-          <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#1c6937]">
+          <p className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-[#1c6937]">
+            <LuLeaf aria-hidden="true" className="h-4 w-4 shrink-0" />
             Contact & bookings
           </p>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-stone-900 sm:text-4xl">
