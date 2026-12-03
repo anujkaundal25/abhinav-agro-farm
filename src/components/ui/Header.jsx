@@ -1,23 +1,50 @@
 "use client";
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { FiMenu, FiX, FiArrowUpRight, FiChevronDown } from 'react-icons/fi';
+
+const navigationLinks = [
+  { name: 'Home', href: '#home' },
+  { name: 'About Us', href: '#about' },
+  { name: 'Agriculture', href: '#agriculture' },
+  { name: 'Village Life', href: '#village-life' },
+  { name: 'Experiences', href: '#experiences' },
+  { name: 'Yoga & Retreats', href: '#yoga-retreats' },
+  { name: 'Events & Weddings', href: '#events' },
+  { name: 'Educational Visits', href: '#education' },
+  { name: 'Stay & Accommodation', href: '#stay' },
+  { name: 'Gallery', href: '#gallery' },
+  { name: 'Contact Us', href: '#contact' },
+];
+const offerLinks = navigationLinks.slice(4, -1);
 
 function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeLink, setActiveLink] = useState('#home');
 
-  const navigationLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'About Us', href: '#about' },
-    { name: 'Agriculture', href: '#agriculture' },
-    { name: 'Village Life', href: '#village-life' },
-    { name: 'Experiences', href: '#experiences' },
-    { name: 'Yoga & Retreats', href: '#yoga-retreats' },
-    { name: 'Events & Weddings', href: '#events' },
-    { name: 'Educational Visits', href: '#education' },
-    { name: 'Stay & Accommodation', href: '#stay' },
-    { name: 'Gallery', href: '#gallery' },
-    { name: 'Contact Us', href: '#contact' },
-  ];
+  useEffect(() => {
+    const sectionElements = navigationLinks
+      .map((link) => document.getElementById(link.href.slice(1)))
+      .filter(Boolean);
+
+    const updateActiveLink = () => {
+      const marker = window.innerHeight * 0.3;
+      const reachedSections = sectionElements.filter(
+        (section) => section.getBoundingClientRect().top <= marker,
+      );
+      const currentSection = reachedSections[reachedSections.length - 1];
+
+      setActiveLink(currentSection ? `#${currentSection.id}` : '#home');
+    };
+
+    updateActiveLink();
+    window.addEventListener('scroll', updateActiveLink, { passive: true });
+    window.addEventListener('hashchange', updateActiveLink);
+
+    return () => {
+      window.removeEventListener('scroll', updateActiveLink);
+      window.removeEventListener('hashchange', updateActiveLink);
+    };
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
@@ -51,7 +78,7 @@ function Header() {
           </div>
         </div>
       </div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 p-5">
         <div className="flex items-center justify-between h-20">
           
           {/* Logo */}
@@ -69,23 +96,50 @@ function Header() {
               <a
                 key={link.name}
                 href={link.href}
-                className="relative py-2 text-sm font-medium text-stone-700 hover:text-[#1c6937] transition-colors duration-200 group"
+                aria-current={activeLink === link.href ? 'location' : undefined}
+                className={`group relative py-2 font-heading text-lg transition-colors duration-200 ${
+                  activeLink === link.href
+                    ? 'text-[#1c6937]'
+                    : 'text-stone-700 hover:text-[#1c6937]'
+                }`}
               >
                 {link.name}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#1c6937] transition-all duration-300 group-hover:w-full" />
+                <span
+                  className={`absolute bottom-0 left-0 h-0.5 bg-[#1c6937] transition-all duration-300 ${
+                    activeLink === link.href ? 'w-full' : 'w-0 group-hover:w-full'
+                  }`}
+                />
               </a>
             ))}
             <details className="group relative">
-              <summary className="flex cursor-pointer list-none items-center gap-1 py-2 text-sm font-medium text-stone-700 transition-colors duration-200 hover:text-[#1c6937]">
+              <summary
+                className={`relative flex cursor-pointer list-none items-center gap-1 py-2 font-heading text-sm transition-colors duration-200 ${
+                  offerLinks.some((link) => link.href === activeLink)
+                    ? 'text-[#1c6937]'
+                    : 'text-stone-700 hover:text-[#1c6937]'
+                }`}
+              >
                 What We Offer
                 <FiChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
+                <span
+                  className={`absolute bottom-0 left-0 h-0.5 bg-[#1c6937] ${
+                    offerLinks.some((link) => link.href === activeLink)
+                      ? 'w-full'
+                      : 'w-0'
+                  }`}
+                />
               </summary>
               <div className="absolute left-0 top-full z-50 mt-2 w-60 rounded-xl border border-stone-200 bg-white p-2 shadow-lg">
-                {navigationLinks.slice(4, -1).map((link) => (
+                {offerLinks.map((link) => (
                   <a
                     key={link.name}
                     href={link.href}
-                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-stone-700 transition-colors hover:bg-[#1c6937]/10 hover:text-[#1c6937]"
+                    aria-current={activeLink === link.href ? 'location' : undefined}
+                    className={`block rounded-lg border-l-2 px-3 py-2.5 font-heading text-sm transition-colors ${
+                      activeLink === link.href
+                        ? 'border-[#1c6937] bg-[#1c6937]/10 text-[#1c6937]'
+                        : 'border-transparent text-stone-700 hover:bg-[#1c6937]/10 hover:text-[#1c6937]'
+                    }`}
                   >
                     {link.name}
                   </a>
@@ -94,10 +148,19 @@ function Header() {
             </details>
             <a
               href="#contact"
-              className="relative py-2 text-sm font-medium text-stone-700 hover:text-[#1c6937] transition-colors duration-200 group"
+              aria-current={activeLink === '#contact' ? 'location' : undefined}
+              className={`group relative py-2 font-heading text-sm transition-colors duration-200 ${
+                activeLink === '#contact'
+                  ? 'text-[#1c6937]'
+                  : 'text-stone-700 hover:text-[#1c6937]'
+              }`}
             >
               Contact Us
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#1c6937] transition-all duration-300 group-hover:w-full" />
+              <span
+                className={`absolute bottom-0 left-0 h-0.5 bg-[#1c6937] transition-all duration-300 ${
+                  activeLink === '#contact' ? 'w-full' : 'w-0 group-hover:w-full'
+                }`}
+              />
             </a>
           </nav>
 
@@ -139,7 +202,12 @@ function Header() {
               key={link.name}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:text-[#1c6937] hover:bg-[#1c6937]/10 transition-colors"
+              aria-current={activeLink === link.href ? 'location' : undefined}
+              className={`block rounded-lg border-l-2 px-3 py-2.5 font-heading text-base transition-colors ${
+                activeLink === link.href
+                  ? 'border-[#1c6937] bg-[#1c6937]/10 text-[#1c6937]'
+                  : 'border-transparent text-stone-700 hover:bg-[#1c6937]/10 hover:text-[#1c6937]'
+              }`}
             >
               {link.name}
             </a>
