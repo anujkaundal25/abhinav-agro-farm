@@ -1,21 +1,13 @@
-import { Geist, Geist_Mono, Marcellus } from "next/font/google";
+import { Bricolage_Grotesque } from "next/font/google";
 import FloatingContactActions from "@/components/ui/FloatingContactActions";
+import SmoothScroll from "@/components/ui/SmoothScroll";
+import CustomCursor from "@/components/ui/CustomCursor";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const marcellus = Marcellus({
-  variable: "--font-marcellus",
-  subsets: ["latin"],
-  weight: "400",
+  axes: ["opsz", "wdth"],
 });
 
 export const metadata = {
@@ -31,13 +23,12 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${marcellus.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${bricolage.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         {children}
         <FloatingContactActions />
+        <SmoothScroll />
+        <CustomCursor />
       </body>
     </html>
   );

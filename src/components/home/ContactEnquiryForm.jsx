@@ -24,48 +24,48 @@ export default function ContactEnquiryForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8"
+      className="self-start rounded-[28px] bg-paper p-6 shadow-[0_30px_60px_-40px_rgba(29,53,39,0.5)] sm:p-9"
     >
-      <h3 className="text-xl font-bold text-stone-900">Send an enquiry</h3>
-      <p className="mt-2 text-sm leading-relaxed text-stone-600">
+      <h3 className="display text-3xl text-ink">Send an enquiry</h3>
+      <p className="mt-2 text-sm leading-relaxed text-ink/65">
         Share a few details and your email app will open with a prepared message.
       </p>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        <label className="text-sm font-semibold text-stone-700">
+        <label className="text-sm font-semibold text-ink/80">
           Your name
           <input
             required
             name="name"
             autoComplete="name"
-            className="mt-1.5 w-full rounded-xl border border-stone-300 px-3 py-2.5 font-normal outline-none transition focus:border-[#1c6937] focus:ring-2 focus:ring-[#1c6937]/15"
+            className="mt-1.5 w-full rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           />
         </label>
-        <label className="text-sm font-semibold text-stone-700">
+        <label className="text-sm font-semibold text-ink/80">
           Email address
           <input
             required
             type="email"
             name="email"
             autoComplete="email"
-            className="mt-1.5 w-full rounded-xl border border-stone-300 px-3 py-2.5 font-normal outline-none transition focus:border-[#1c6937] focus:ring-2 focus:ring-[#1c6937]/15"
+            className="mt-1.5 w-full rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           />
         </label>
-        <label className="text-sm font-semibold text-stone-700">
-          Phone number <span className="font-normal text-stone-500">(optional)</span>
+        <label className="text-sm font-semibold text-ink/80">
+          Phone number <span className="font-normal text-ink/55">(optional)</span>
           <input
             type="tel"
             name="phone"
             autoComplete="tel"
-            className="mt-1.5 w-full rounded-xl border border-stone-300 px-3 py-2.5 font-normal outline-none transition focus:border-[#1c6937] focus:ring-2 focus:ring-[#1c6937]/15"
+            className="mt-1.5 w-full rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           />
         </label>
-        <label className="text-sm font-semibold text-stone-700">
+        <label className="text-sm font-semibold text-ink/80">
           What are you interested in?
           <select
             name="enquiryType"
             defaultValue="Farm day visit"
-            className="mt-1.5 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal outline-none transition focus:border-[#1c6937] focus:ring-2 focus:ring-[#1c6937]/15"
+            className="mt-1.5 w-full rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           >
             <option>Farm day visit</option>
             <option>Agriculture learning visit</option>
@@ -74,28 +74,29 @@ export default function ContactEnquiryForm() {
             <option>Wedding or ceremony</option>
             <option>Corporate group</option>
             <option>Stay or accommodation</option>
+            <option>Farm products</option>
             <option>Other</option>
           </select>
         </label>
-        <label className="text-sm font-semibold text-stone-700 sm:col-span-2">
+        <label className="text-sm font-semibold text-ink/80 sm:col-span-2">
           Your message
           <textarea
             required
             name="message"
             rows={4}
-            className="mt-1.5 w-full resize-y rounded-xl border border-stone-300 px-3 py-2.5 font-normal outline-none transition focus:border-[#1c6937] focus:ring-2 focus:ring-[#1c6937]/15"
+            className="mt-1.5 w-full resize-y rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           />
         </label>
       </div>
 
       <button
         type="submit"
-        className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#1c6937] px-6 py-3 font-bold text-white transition-colors hover:bg-[#15522b]"
+        className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-7 py-3.5 font-semibold text-limewash transition-colors hover:bg-[#2a4a37]"
       >
         Prepare email enquiry
         <FiArrowUpRight aria-hidden="true" className="h-4 w-4" />
       </button>
-      <p className="mt-3 text-xs text-stone-500">
+      <p className="mt-3 text-xs text-ink/55">
         This opens your default email app. Your message is not sent automatically.
       </p>
     </form>

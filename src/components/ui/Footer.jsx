@@ -1,99 +1,74 @@
-import { FiMapPin, FiPhone } from "react-icons/fi";
+import Contours from "@/components/ui/Contours";
 
-const siteLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Agriculture in Life Forms", href: "#agriculture" },
-  { label: "Village Experiences", href: "#village-life" },
-  { label: "Explore Experiences", href: "#experiences" },
-  { label: "Events & Weddings", href: "#events" },
-  { label: "Educational Visits", href: "#education" },
-  { label: "Stay & Accommodation", href: "#stay" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Visitor Stories", href: "#testimonials" },
-  { label: "Contact & Bookings", href: "#contact" },
+const explore = [
+  { label: "Farm tour", href: "/#tour" },
+  { label: "Agriculture in life forms", href: "/#life-forms" },
+  { label: "Experiences", href: "/#experiences" },
+  { label: "Our dairy", href: "/#dairy" },
+  { label: "Events & weddings", href: "/#events" },
+  { label: "About us", href: "/about" },
 ];
 
-const contactNumbers = [
-  { display: "+91 9259270520", href: "tel:+919259270520" },
+const phones = [
+  { display: "+91 92592 70520", href: "tel:+919259270520" },
   { display: "+91 94112970790", href: "tel:+9194112970790" },
-  { display: "+91 9999103768", href: "tel:+919999103768" },
+  { display: "+91 99991 03768", href: "tel:+919999103768" },
 ];
 
 export default function Footer() {
   return (
-    <footer
-      className="relative bg-[#123d24] bg-cover bg-center bg-no-repeat text-white"
-      style={{ backgroundImage: "url('/footer-bg.webp')" }}
-    >
-      {/* Dark green overlay for text legibility */}
-      <div className="absolute inset-0 bg-[#123d24]/85" aria-hidden="true" />
+    <footer data-dark className="relative overflow-hidden bg-ink text-limewash">
+      <Contours className="pointer-events-none absolute inset-0 h-full w-full text-limewash/[0.07]" />
 
-      <div className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.2fr_1fr_1fr] lg:px-8">
-        <div>
-          <a href="#home" className="inline-flex items-center">
-            <img
-              src="/logo.webp"
-              alt="Abhinav Agro Farm"
-              className="h-25 w-auto object-contain rounded-lg"
-            />
-          </a>
-          <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">
-            Learn Farming. Experience Nature. Grow the Future. A destination
-            for agriculture, village experiences, and celebrations in Sahaspur,
-            Dehradun.
-          </p>
-        </div>
-
-        <nav aria-label="Footer navigation">
-          <h2 className="text-sm font-bold uppercase tracking-wider text-emerald-300">
-            Explore
-          </h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3">
-            {siteLinks.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className="text-sm text-white/75 transition-colors hover:text-white"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <div>
-          <h2 className="text-sm font-bold uppercase tracking-wider text-emerald-300">
-            Customer care
-          </h2>
-          <p className="mt-4 flex items-start gap-2 text-sm text-white/75">
-            <FiMapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0" />
-            Sahaspur, Dehradun, Uttarakhand, India
-          </p>
-          <div className="mt-3 space-y-2">
-            {contactNumbers.map((contact) => (
-              <a
-                key={contact.href}
-                href={contact.href}
-                className="flex items-center gap-2 text-sm text-white/75 transition-colors hover:text-white"
-              >
-                <FiPhone aria-hidden="true" className="h-4 w-4" />
-                {contact.display}
-              </a>
-            ))}
+      <div className="relative mx-auto max-w-[1320px] px-4 pt-16 sm:px-6 lg:px-8">
+        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
+          <div className="max-w-sm">
+            <p className="display text-4xl text-limewash">Come for the day. Stay for the evening.</p>
+            <p className="mt-4 leading-relaxed text-limewash/70">
+              Abhinav Agro Farm is a working dairy and organic farm in Sahaspur,
+              Dehradun, open to families, schools and celebrations.
+            </p>
           </div>
-          <a
-            href="mailto:abhinavagrofarm@gmail.com"
-            className="mt-3 inline-block text-sm text-white/75 transition-colors hover:text-white"
-          >
-            abhinavagrofarm@gmail.com
-          </a>
-        </div>
-      </div>
 
-      <div className="relative z-10 border-t border-white/15 px-4 py-5 text-center text-xs text-white/60 sm:px-6 lg:px-8">
-        Abhinav Agro Farm. All rights reserved.
+          <div>
+            <h2 className="text-sm font-semibold text-mustard">Explore</h2>
+            <ul className="mt-4 space-y-2.5">
+              {explore.map((link) => (
+                <li key={link.href}>
+                  <a href={link.href} className="text-limewash/80 transition-colors hover:text-limewash">
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="text-sm font-semibold text-mustard">Reach us</h2>
+            <address className="mt-4 space-y-2.5 not-italic">
+              <p className="text-limewash/80">Sahaspur, Dehradun, Uttarakhand</p>
+              {phones.map((phone) => (
+                <a key={phone.href} href={phone.href} className="block text-limewash/80 hover:text-limewash">
+                  {phone.display}
+                </a>
+              ))}
+              <a href="mailto:abhinavagrofarm@gmail.com" className="block text-limewash/80 hover:text-limewash">
+                abhinavagrofarm@gmail.com
+              </a>
+            </address>
+          </div>
+        </div>
+
+        <p
+          aria-hidden="true"
+          className="display mt-16 select-none whitespace-nowrap text-center text-[17vw] leading-[0.8] text-limewash/[0.08] lg:text-[13.5rem]"
+        >
+          Abhinav Agro
+        </p>
+        <div className="flex flex-col gap-2 border-t border-limewash/15 py-6 text-sm text-limewash/55 sm:flex-row sm:justify-between">
+          <p>© Abhinav Agro Farm. All rights reserved.</p>
+          <p>Home of Sahiwals Pride A2 dairy</p>
+        </div>
       </div>
     </footer>
   );

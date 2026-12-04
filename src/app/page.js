@@ -1,37 +1,27 @@
-import AboutUs from "@/components/home/AboutUs";
-import Cta from "@/components/home/Cta";
-import {
-  AgricultureSection,
-  EducationSection,
-  EventsSection,
-  FarmGallery,
-  StaySection,
-  TestimonialsSection,
-  VillageLifeSection,
-} from "@/components/home/DestinationSections";
-import ExperienceSections from "@/components/home/ExperienceSections";
-import HeroSection from "@/components/home/HeroSection";
-import Services from "@/components/home/Services";
-import Footer from "@/components/ui/Footer";
 import Header from "@/components/ui/Header";
+import Footer from "@/components/ui/Footer";
+import Hero from "@/components/home/farm/Hero";
+import Intro from "@/components/home/farm/Intro";
+import LifeForms from "@/components/home/farm/LifeForms";
+import Groups from "@/components/home/farm/Groups";
+import Experiences from "@/components/home/farm/Experiences";
+import Dairy from "@/components/home/farm/Dairy";
+import Events from "@/components/home/farm/Events";
+import Visit from "@/components/home/farm/Visit";
 
 export default function Home() {
   return (
     <>
       <Header />
       <main>
-        <HeroSection />
-        <AboutUs />
-        <AgricultureSection />
-        <VillageLifeSection />
-        <Services />
-        <ExperienceSections />
-        <EventsSection />
-        <EducationSection />
-        <StaySection />
-        <FarmGallery />
-        <TestimonialsSection />
-        <Cta />
+        <Hero />
+        <Intro />
+        <LifeForms />
+        <Groups />
+        <Experiences />
+        <Dairy />
+        <Events />
+        <Visit />
       </main>
       <Footer />
     </>
