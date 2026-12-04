@@ -90,12 +90,9 @@ const experiences = [
     highlights: ["Guided Yoga Retreats", "Mindful Movement", "Serene Nature Setting"],
     icon: LuFlower2,
     number: "05",
-    mainImage:
-      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80",
-    secondaryImage:
-      "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80",
-    tertiaryImage:
-      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80",
+    mainImage: "/home/services/yoga.webp",
+    secondaryImage: "/home/services/yoga1.webp",
+    tertiaryImage: "/home/services/yoga2.webp",
     badgeText: "Morning Wellness",
   },
   {
@@ -109,12 +106,9 @@ const experiences = [
     highlights: ["Outdoor Sports & Games", "Football & Cricket", "Team Recreation"],
     icon: LuTrophy,
     number: "06",
-    mainImage:
-      "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1200&q=80",
-    secondaryImage:
-      "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=600&q=80",
-    tertiaryImage:
-      "https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=600&q=80",
+    mainImage: "/home/services/sports.webp",
+    secondaryImage: "/home/services/sports1.webp",
+    tertiaryImage: "/home/services/sports2.webp",
     badgeText: "Open Turf & Play",
   },
   {
@@ -128,12 +122,9 @@ const experiences = [
     highlights: ["Private Parties", "Group & Corporate Events", "Custom Hosting"],
     icon: LuPartyPopper,
     number: "07",
-    mainImage:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=80",
-    secondaryImage:
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80",
-    tertiaryImage:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80",
+    mainImage: "/home/services/parties.webp",
+    secondaryImage: "/home/services/parties1.webp",
+    tertiaryImage: "/home/services/parties2.webp",
     badgeText: "Parties & Gatherings",
   },
   {
@@ -147,12 +138,9 @@ const experiences = [
     highlights: ["Garden & Lawn Weddings", "Nature Backdrop", "Multi-Event Hosting"],
     icon: LuSparkles,
     number: "08",
-    mainImage:
-      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80",
-    secondaryImage:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80",
-    tertiaryImage:
-      "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=600&q=80",
+    mainImage: "/home/services/weddings.webp",
+    secondaryImage: "/home/services/weddings1.webp",
+    tertiaryImage: "/home/services/weddings2.webp",
     badgeText: "Destination Weddings",
   },
   {
@@ -166,12 +154,9 @@ const experiences = [
     highlights: ["Family Milestones", "Festive Gatherings", "Tailored Experiences"],
     icon: LuSprout,
     number: "09",
-    mainImage:
-      "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80",
-    secondaryImage:
-      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=600&q=80",
-    tertiaryImage:
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80",
+    mainImage: "/home/services/celebrate.webp",
+    secondaryImage: "/home/services/celebrate1.webp",
+    tertiaryImage: "/home/services/celebrate2.webp",
     badgeText: "Joyful Moments",
   },
 ];
