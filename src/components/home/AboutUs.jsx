@@ -217,9 +217,9 @@ function AboutUs() {
             <div className="relative mx-auto max-w-lg lg:max-w-none">
               <div className="relative aspect-[4/3]">
                 <img
-                  src="/home/about.webp"
+                  src="/home/new-about.webp"
                   alt="Abhinav Agro Farm in Sahaspur, Dehradun"
-                  className="w-full h-full object-contain"
+                  className="w-full h-full object-contain rounded-xl"
                 />
               </div>
             </div>
