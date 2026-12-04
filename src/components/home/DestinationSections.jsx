@@ -167,22 +167,39 @@ export function AgricultureSection() {
             return (
               <article
                 key={activity.title}
-                className="rounded-2xl border border-stone-200/80 bg-white p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-md"
+                className="group relative isolate overflow-hidden rounded-2xl border border-stone-200/80 bg-white p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-md"
               >
-                <div className="flex items-center justify-between">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#1c6937]/10 text-[#1c6937]">
-                    <Icon aria-hidden="true" className="h-6 w-6" />
-                  </span>
-                  <span className="text-xs font-bold tracking-widest text-stone-400">
-                    0{index + 1}
-                  </span>
+                <img
+                  src={`/agriculture/${index + 1}.webp`}
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-0 [clip-path:inset(100%_0_0)] transition-[clip-path,opacity] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:[clip-path:inset(0_0_0)] group-hover:opacity-100 motion-reduce:transition-none"
+                />
+                <div className="pointer-events-none absolute inset-0 z-0 bg-stone-950/45 opacity-0 transition-opacity duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:opacity-100 motion-reduce:transition-none" />
+                <div className="relative z-10">
+                  <div className="flex items-center justify-between">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#1c6937]/10 text-[#1c6937] transition-colors duration-300 group-hover:bg-white/20 group-hover:text-white">
+                      <Icon aria-hidden="true" className="h-6 w-6" />
+                    </span>
+                    <img
+                      src={`/agriculture/${index + 1}.webp`}
+                      alt=""
+                      aria-hidden="true"
+                      loading="lazy"
+                      className="h-28 w-28 rounded-xl object-cover sm:hidden"
+                    />
+                    <span className="hidden text-xs font-bold tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-white/80 sm:inline">
+                      0{index + 1}
+                    </span>
+                  </div>
+                  <h3 className="mt-5 text-lg font-bold capitalize text-stone-900 transition-colors duration-300 group-hover:text-white">
+                    {activity.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-stone-600 transition-colors duration-300 group-hover:text-white/90">
+                    {activity.description}
+                  </p>
                 </div>
-                <h3 className="mt-5 text-lg font-bold capitalize text-stone-900">
-                  {activity.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-stone-600">
-                  {activity.description}
-                </p>
               </article>
             );
           })}
