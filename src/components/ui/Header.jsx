@@ -18,26 +18,27 @@ export default function Header() {
   const [active, setActive] = useState(null);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-
     const sections = links
       .map((link) => link.id && document.getElementById(link.id))
       .filter(Boolean);
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) setActive(entry.target.id);
-        });
-      },
-      { rootMargin: "-45% 0px -50% 0px" }
-    );
-    sections.forEach((section) => observer.observe(section));
+    const onScroll = () => {
+      setScrolled(window.scrollY > 12);
+
+      const activationPoint = window.innerHeight * 0.45;
+      let currentSection = sections[0]?.id ?? null;
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top > activationPoint) break;
+        currentSection = section.id;
+      }
+      setActive(currentSection);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
 
     return () => {
       window.removeEventListener("scroll", onScroll);
-      observer.disconnect();
+      window.removeEventListener("resize", onScroll);
     };
   }, []);
 
@@ -56,17 +57,17 @@ export default function Header() {
           : "bg-limewash"
       }`}
     >
-      <div className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <a href="/#home" className="flex items-center gap-3" aria-label="Abhinav Agro Farm home">
-          <span className="grid h-11 w-11 place-items-center overflow-hidden rounded-full bg-white ring-1 ring-ink/10">
-            <img src="/logo.webp" alt="" className="h-10 w-10 object-contain" />
-          </span>
-          <span className="display text-[1.35rem] leading-none text-ink">
+      <div className="mx-auto flex h-[90px] max-w-[1320px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a href="/" className="flex items-center gap-3" aria-label="Abhinav Agro Farm home">
+          <img src="/new-logo.webp" alt="" className="h-20 w-20 shrink-0 object-contain" />
+          {/* <span className="grid h-25 w-25 place-items-center overflow-hidden rounded-full bg-white ring-1 ring-ink/10">
+          </span> */}
+          {/* <span className="display text-[1.35rem] leading-none text-ink">
             Abhinav
             <span className="block text-[0.8rem] font-medium tracking-normal [font-stretch:100%] text-silt">
               Agro Farm, Sahaspur
             </span>
-          </span>
+          </span> */}
         </a>
 
         <nav aria-label="Main" className="hidden lg:block">
