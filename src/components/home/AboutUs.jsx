@@ -306,13 +306,13 @@ function AboutUs() {
                 <FiArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
               </button>
 
-              <a
+              {/* <a
                 href="tel:+919999103768"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-stone-700 hover:text-[#1c6937] transition-colors"
               >
                 <FiPhone className="w-4 h-4 text-[#1c6937]" />
                 <span>+91 9999103768</span>
-              </a>
+              </a> */}
             </div>
           </div>
         </div>

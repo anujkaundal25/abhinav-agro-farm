@@ -35,7 +35,7 @@ export default function Footer() {
             <img
               src="/logo.webp"
               alt="Abhinav Agro Farm"
-              className="h-16 w-auto object-contain"
+              className="h-25 w-auto object-contain rounded-lg"
             />
           </a>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">
