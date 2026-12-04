@@ -189,7 +189,7 @@ export function AgricultureSection() {
                       loading="lazy"
                       className="h-28 w-28 rounded-xl object-cover sm:hidden"
                     />
-                    <span className="hidden text-xs font-bold tracking-widest text-stone-400 transition-colors duration-300 group-hover:text-white/80 sm:inline">
+                    <span className="hidden text-xs font-bold tracking-widest bg-[#1c6937] text-white p-2 rounded-full transition-colors duration-300 group-hover:text-white/80 sm:inline">
                       0{index + 1}
                     </span>
                   </div>
@@ -234,9 +234,9 @@ export function VillageLifeSection() {
             loading="lazy"
             className="relative aspect-[5/3] w-full rounded-[1.75rem] object-cover shadow-xl border-[2px] border-white"
           />
-          <div className="absolute bottom-5 left-5 rounded-full bg-white/95 px-4 py-2 text-sm font-bold text-[#174f2d] shadow-md">
+          {/* <div className="absolute bottom-5 left-5 rounded-full bg-white/95 px-4 py-2 text-sm font-bold text-[#174f2d] shadow-md">
             Open for everyone
-          </div>
+          </div> */}
         </div>
 
         <div>
