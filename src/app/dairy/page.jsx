@@ -47,6 +47,7 @@ const processSteps = [
     text: "Our indigenous Sahiwal cows are raised with attentive feeding, clean surroundings and everyday care.",
     icon: GiCow,
     highlight: "100% Purebred Indigenous Herd",
+    image: "/ghee-journey/1.webp",
   },
   {
     number: "02",
@@ -55,6 +56,7 @@ const processSteps = [
     text: "Milk is collected hygienically, filtered and quality checked before it enters our milk unit.",
     icon: FiDroplet,
     highlight: "Zero Preservatives or Additives",
+    image: "/ghee-journey/2.webp",
   },
   {
     number: "03",
@@ -63,6 +65,7 @@ const processSteps = [
     text: "Fresh milk is traditionally set into curd in clay pots, preserving a naturally rich taste.",
     icon: GiClayBrick,
     highlight: "Traditional Clay Handi Culture",
+    image: "/ghee-journey/3.webp",
   },
   {
     number: "04",
@@ -71,6 +74,7 @@ const processSteps = [
     text: "The curd is churned slowly to separate fresh butter, just as it is done in traditional homes.",
     icon: GiButter,
     highlight: "Authentic Bi-Directional Churn",
+    image: "/ghee-journey/4.webp",
   },
   {
     number: "05",
@@ -79,6 +83,7 @@ const processSteps = [
     text: "Butter is gently clarified and filtered, then packed as aromatic Sahiwals Pride A2 cow ghee.",
     icon: FiSun,
     highlight: "Rich Golden Danedar Texture",
+    image: "/ghee-journey/5.webp",
   },
 ];
 
@@ -403,7 +408,7 @@ export function MilkProcessSection() {
           </div>
 
           {/* Right Vertical Craft Cards */}
-          <ol className="space-y-4">
+          <ol className="space-y-4 lg:space-y-6">
             {processSteps.map((step, index) => {
               const Icon = step.icon;
               const isActive = activeStep === index;
@@ -412,16 +417,31 @@ export function MilkProcessSection() {
                 <li
                   key={step.number}
                   onMouseEnter={() => setActiveStep(index)}
-                  className={`rounded-[24px] border p-6 transition-all duration-300 md:p-8 ${
+                  className={`group relative overflow-hidden rounded-[24px] border p-6 transition-all duration-300 md:p-8 ${
                     isActive
                       ? "border-[#f0cf75] bg-white/[0.09]"
                       : "border-white/15 bg-white/[0.03] hover:border-white/30"
                   }`}
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-4">
+                  {/* Right-Middle / Right-Corner Step Image */}
+                  <div className="pointer-events-none absolute right-4 top-1/2 hidden h-32 w-32 -translate-y-1/2 overflow-hidden rounded-2xl border border-white/15 bg-[#0e3216] shadow-lg sm:block md:right-6 md:h-36 md:w-36">
+                    <img
+                      src={step.image}
+                      alt={step.title}
+                      loading="lazy"
+                      className={`h-full w-full object-cover transition-transform duration-500 ${
+                        isActive
+                          ? "scale-105"
+                          : "opacity-85 group-hover:scale-105 group-hover:opacity-100"
+                      }`}
+                    />
+                  </div>
+
+                  {/* Card Content */}
+                  <div className="relative z-10 sm:pr-40 md:pr-44">
                     <div className="flex items-center gap-4">
                       <span
-                        className={`grid h-12 w-12 place-items-center rounded-full text-sm font-bold transition-colors ${
+                        className={`grid h-12 w-12 shrink-0 place-items-center rounded-full text-sm font-bold transition-colors ${
                           isActive
                             ? "bg-[#f4dc96] text-[#13421e]"
                             : "bg-white/10 text-[#f0cf75]"
@@ -433,24 +453,33 @@ export function MilkProcessSection() {
                         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#f0cf75]">
                           {step.subtitle}
                         </p>
-                        <h3 className="mt-1 text-2xl font-semibold text-white">
-                          {step.title}
+                        <h3 className="mt-1 flex items-center gap-2.5 text-2xl font-semibold text-white">
+                          <span>{step.title}</span>
+                          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/10 text-[#f0cf75]">
+                            <Icon className="h-4 w-4" />
+                          </span>
                         </h3>
                       </div>
                     </div>
 
-                    <span className="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 text-[#f0cf75]">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                  </div>
+                    <p className="mt-4 leading-relaxed text-[#f7f4e9]/80">
+                      {step.text}
+                    </p>
 
-                  <p className="mt-4 leading-relaxed text-[#f7f4e9]/80">
-                    {step.text}
-                  </p>
+                    {/* Mobile Inline Image */}
+                    <div className="absolute bottom-0 right-0 mt-4 overflow-hidden rounded-2xl border border-white/15 sm:hidden">
+                      <img
+                        src={step.image}
+                        alt={step.title}
+                        loading="lazy"
+                        className="aspect-[16/10] w-full object-cover"
+                      />
+                    </div>
 
-                  <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-medium text-[#f5f2e6]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#f0cf75]" />
-                    {step.highlight}
+                    <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-medium text-[#f5f2e6]">
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#f0cf75]" />
+                      <span>{step.highlight}</span>
+                    </div>
                   </div>
                 </li>
               );
