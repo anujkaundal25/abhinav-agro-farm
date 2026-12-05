@@ -1,0 +1,595 @@
+"use client";
+
+import { useState } from "react";
+import {
+  FiArrowRight,
+  FiArrowUpRight,
+  FiCalendar,
+  FiCheckCircle,
+  FiClock,
+  FiDroplet,
+  FiSun,
+} from "react-icons/fi";
+import { GiCow, GiClayBrick, GiButter } from "react-icons/gi";
+import { LuLeaf, LuFlaskConicalOff } from "react-icons/lu";
+import Header from "@/components/ui/Header";
+import Footer from "@/components/ui/Footer";
+import Contours from "@/components/ui/Contours";
+
+const trustHighlights = [
+  {
+    icon: GiCow,
+    label: "100% Indigenous Sahiwal Cows",
+  },
+  {
+    icon: GiClayBrick,
+    label: "Traditional Clay-Pot Curd",
+  },
+  {
+    icon: GiButter,
+    label: "Wooden Bilona Churned",
+  },
+  {
+    icon: LuLeaf,
+    label: "Small-Batch Farm Craft",
+  },
+  {
+    icon: LuFlaskConicalOff,
+    label: "Zero Additives",
+  },
+];
+
+const processSteps = [
+  {
+    number: "01",
+    title: "Meet the herd",
+    subtitle: "Indigenous Sahiwal Care",
+    text: "Our indigenous Sahiwal cows are raised with attentive feeding, clean surroundings and everyday care.",
+    icon: GiCow,
+    highlight: "100% Purebred Indigenous Herd",
+  },
+  {
+    number: "02",
+    title: "Fresh milk",
+    subtitle: "Hygienic Morning Harvest",
+    text: "Milk is collected hygienically, filtered and quality checked before it enters our milk unit.",
+    icon: FiDroplet,
+    highlight: "Zero Preservatives or Additives",
+  },
+  {
+    number: "03",
+    title: "Set the curd",
+    subtitle: "Earthenware Fermentation",
+    text: "Fresh milk is traditionally set into curd in clay pots, preserving a naturally rich taste.",
+    icon: GiClayBrick,
+    highlight: "Traditional Clay Handi Culture",
+  },
+  {
+    number: "04",
+    title: "Churn the butter",
+    subtitle: "Slow Wooden Bilona",
+    text: "The curd is churned slowly to separate fresh butter, just as it is done in traditional homes.",
+    icon: GiButter,
+    highlight: "Authentic Bi-Directional Churn",
+  },
+  {
+    number: "05",
+    title: "Slow-cook the ghee",
+    subtitle: "Gentle Clarification",
+    text: "Butter is gently clarified and filtered, then packed as aromatic Sahiwals Pride A2 cow ghee.",
+    icon: FiSun,
+    highlight: "Rich Golden Danedar Texture",
+  },
+];
+
+const products = [
+  {
+    src: "/products/1.webp",
+    name: "A2 cow ghee",
+    detail: "Slow clarified",
+    tag: "Flagship Craft",
+  },
+  {
+    src: "/products/2.webp",
+    name: "A2 Sahiwal milk",
+    detail: "Fresh from the farm",
+    tag: "Daily Harvest",
+  },
+  {
+    src: "/products/3.webp",
+    name: "Curd, paneer & butter",
+    detail: "Traditional dairy",
+    tag: "Artisanal",
+  },
+  {
+    src: "/products/4.webp",
+    name: "Natural honey",
+    detail: "Raw and pure",
+    tag: "Farm Pantry",
+  },
+  {
+    src: "/products/5.webp",
+    name: "Mustard oil",
+    detail: "Wood pressed",
+    tag: "Cold Pressed",
+  },
+  {
+    src: "/products/6.webp",
+    name: "Jaggery",
+    detail: "Naturally made",
+    tag: "Chemical-Free",
+  },
+];
+
+export function DairyHero() {
+  return (
+    <section
+      id="dairy"
+      className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[#f7f4e9] lg:h-screen"
+    >
+      {/* Full-bleed Background Image */}
+      <div
+        className="absolute inset-0 bg-cover bg-right bg-no-repeat lg:bg-[position:right_center]"
+        style={{ backgroundImage: "url('/dairy.webp')" }}
+        aria-hidden="true"
+      />
+
+      {/* Left-to-Right Soft Warm Fade Overlay */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f7f4e9] via-[#f7f4e9]/95 to-transparent lg:w-[68%] lg:via-[#f7f4e9]/85 lg:to-transparent"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-[#f7f4e9]/55 lg:hidden"
+        aria-hidden="true"
+      />
+
+      {/* Hero Content Container */}
+      <div className="relative mx-auto flex w-full max-w-[1280px] flex-1 items-center px-5 py-8 sm:px-6 lg:px-8 lg:py-4">
+        <div className="max-w-[530px]">
+          {/* Eyebrow Pill */}
+          <div className="inline-flex items-center gap-2 rounded-full bg-[#f4dc96] px-3.5 py-1 text-xs font-semibold text-[#15361d] shadow-xs sm:text-sm">
+            <GiCow className="h-4 w-4 text-[#15361d]" />
+            <span>Sahiwals Pride &ndash; Abhinav Agro Farm</span>
+          </div>
+
+          {/* Two-Tone Display Headline */}
+          <h1 className="mt-3.5 text-[#11331a] xl:mt-4">
+            <span className="display block text-[clamp(2.6rem,4.4vw,4.35rem)] font-bold leading-[0.96] tracking-[-0.02em]">
+              From the cow,
+            </span>
+            <span className="relative mt-0.5 inline-flex items-center font-serif italic text-[clamp(2.8rem,4.6vw,4.55rem)] font-semibold leading-[0.96] text-[#9b6b19]">
+              by hand.
+              <svg
+                viewBox="0 0 220 24"
+                fill="none"
+                className="absolute -bottom-2 left-0 h-3.5 w-[82%] text-[#b27d1e]"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 16C58 6 146 5 217 14"
+                  stroke="currentColor"
+                  strokeWidth="4.5"
+                  strokeLinecap="round"
+                />
+              </svg>
+              <svg
+                viewBox="0 0 36 44"
+                fill="none"
+                className="ml-2 h-7 w-6 text-[#b27d1e]"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 13L18 4M6 22L28 20M4 31L18 39"
+                  stroke="currentColor"
+                  strokeWidth="3.5"
+                  strokeLinecap="round"
+                />
+              </svg>
+            </span>
+          </h1>
+
+          {/* Lead Copy */}
+          <p className="mt-4 max-w-[44ch] text-sm leading-relaxed text-[#243829] sm:text-base xl:mt-5">
+            Meet our indigenous Sahiwal herd and follow an unhurried, five-step
+            craft &mdash; transforming nourishing milk into golden, aromatic A2
+            ghee.
+          </p>
+
+          {/* CTA Buttons */}
+          <div className="mt-5 flex flex-wrap items-center gap-3 xl:mt-6">
+            <a
+              href="#milk-process"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#13421e] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:bg-[#1c6937]"
+            >
+              <span>Explore the 5-Step Craft</span>
+              <FiArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </a>
+
+            <a
+              href="/#visit"
+              className="inline-flex items-center gap-2 rounded-full border border-[#13421e]/40 bg-white/95 px-6 py-3 text-sm font-semibold text-[#13421e] backdrop-blur-xs transition-colors duration-300 hover:border-[#13421e] hover:bg-[#f4dc96]/40"
+            >
+              <FiCalendar className="h-4 w-4 text-[#13421e]" />
+              <span>Plan a Dairy Visit</span>
+            </a>
+          </div>
+
+          {/* Circular Icon Metrics */}
+          <div className="mt-6 grid max-w-[410px] grid-cols-3 gap-3 sm:gap-5 xl:mt-7">
+            <div className="flex flex-col items-center text-center">
+              <div className="grid h-12 w-12 place-items-center rounded-full border border-[#c9b37c] bg-[#f7eed3] text-[#1c6937] shadow-2xs">
+                <GiCow className="h-6 w-6" />
+              </div>
+              <p className="mt-2 text-lg font-bold leading-none text-[#11331a] sm:text-xl">
+                A2
+              </p>
+              <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
+                Sahiwal Genetics
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center">
+              <div className="grid h-12 w-12 place-items-center rounded-full border border-[#c9b37c] bg-[#f7eed3] text-[#1c6937] shadow-2xs">
+                <FiDroplet className="h-5 w-5" />
+              </div>
+              <p className="mt-2 text-lg font-bold leading-none text-[#11331a] sm:text-xl">
+                30L
+              </p>
+              <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
+                Milk per Ghee
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center">
+              <div className="grid h-12 w-12 place-items-center rounded-full border border-[#c9b37c] bg-[#f7eed3] text-[#1c6937] shadow-2xs">
+                <LuLeaf className="h-5 w-5" />
+              </div>
+              <p className="mt-2 text-lg font-bold leading-none text-[#11331a] sm:text-xl">
+                100%
+              </p>
+              <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
+                Clay-Pot Bilona
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Organic Curved Wave Feature Bar */}
+      <div className="relative z-10 shrink-0">
+        <svg
+          viewBox="0 0 1440 36"
+          fill="none"
+          preserveAspectRatio="none"
+          className="block h-5 w-full sm:h-7"
+          aria-hidden="true"
+        >
+          <path
+            d="M0 18C240 2 480 34 720 18C960 2 1200 34 1440 18V36H0V18Z"
+            fill="#13421e"
+          />
+          <path
+            d="M0 18C240 2 480 34 720 18C960 2 1200 34 1440 18"
+            stroke="#d4af37"
+            strokeWidth="2.5"
+          />
+        </svg>
+
+        <div className="bg-[#13421e] py-3.5 text-white">
+          <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+            <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 lg:justify-between">
+              {trustHighlights.map((item, idx) => {
+                const Icon = item.icon;
+                return (
+                  <li
+                    key={item.label}
+                    className="flex items-center gap-2.5 text-xs font-medium text-[#f5f2e6] sm:text-sm"
+                  >
+                    <Icon className="h-5 w-5 shrink-0 text-[#f0cf75]" />
+                    <span>{item.label}</span>
+                    {idx !== trustHighlights.length - 1 && (
+                      <span
+                        className="ml-2.5 hidden h-4 w-px bg-white/20 xl:inline-block"
+                        aria-hidden="true"
+                      />
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function DairyPhilosophy() {
+  return (
+    <section className="bg-[#fcfaf2] py-20 md:py-28">
+      <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+        <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
+          <div className="inline-flex items-center gap-2.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#9b6b19] ring-4 ring-[#f4dc96]" />
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#9b6b19]">
+              At the dairy
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-[clamp(2rem,4.2vw,3.5rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#11331a]">
+              Farm-fresh milk, careful hands and an unhurried way of making real
+              dairy products.
+            </h2>
+
+            <div className="mt-10 grid gap-6 border-t border-[#13421e]/12 pt-8 sm:grid-cols-2">
+              <div className="flex items-start gap-3.5">
+                <FiCheckCircle className="mt-1 h-5 w-5 shrink-0 text-[#1c6937]" />
+                <div>
+                  <h3 className="font-semibold text-[#11331a]">
+                    Ethical Herd Care
+                  </h3>
+                  <p className="mt-1 text-sm leading-relaxed text-[#3b4f40]">
+                    Our indigenous Sahiwal cows graze freely on farm-grown
+                    fodder, and calves are always nourished first.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <FiClock className="mt-1 h-5 w-5 shrink-0 text-[#1c6937]" />
+                <div>
+                  <h3 className="font-semibold text-[#11331a]">
+                    Traditional Bilona Patience
+                  </h3>
+                  <p className="mt-1 text-sm leading-relaxed text-[#3b4f40]">
+                    Never separated from raw cream &mdash; every batch of ghee
+                    is churned from whole clay-pot curd.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function MilkProcessSection() {
+  const [activeStep, setActiveStep] = useState(0);
+
+  return (
+    <section
+      id="milk-process"
+      className="scroll-mt-20 bg-[#13421e] py-20 text-[#f7f4e9] md:py-28"
+    >
+      <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+        <div className="grid gap-14 lg:grid-cols-[0.88fr_1.12fr] lg:items-start">
+          {/* Sticky Left Overview */}
+          <div className="lg:sticky lg:top-28">
+            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#f0cf75]">
+              The milk journey
+            </p>
+            <h2 className="display mt-4 text-[clamp(2.8rem,5.2vw,4.75rem)] leading-[0.98] text-white">
+              Five steps to{" "}
+              <span className="font-serif italic font-normal text-[#f0cf75]">
+                golden ghee.
+              </span>
+            </h2>
+            <p className="mt-6 max-w-[40ch] text-base leading-relaxed text-[#f7f4e9]/75">
+              Real A2 Bilona ghee cannot be rushed. Follow each stage from our
+              morning herd to the final aromatic glass jar.
+            </p>
+
+            {/* Step Selector Pills */}
+            <div className="mt-8 flex flex-wrap gap-2">
+              {processSteps.map((step, index) => (
+                <button
+                  key={step.number}
+                  type="button"
+                  onClick={() => setActiveStep(index)}
+                  className={`rounded-full px-4 py-2 text-xs font-bold tracking-wider transition-all ${
+                    activeStep === index
+                      ? "bg-[#f4dc96] text-[#13421e]"
+                      : "bg-white/10 text-[#f7f4e9]/80 hover:bg-white/20"
+                  }`}
+                >
+                  STEP {step.number}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Right Vertical Craft Cards */}
+          <ol className="space-y-4">
+            {processSteps.map((step, index) => {
+              const Icon = step.icon;
+              const isActive = activeStep === index;
+
+              return (
+                <li
+                  key={step.number}
+                  onMouseEnter={() => setActiveStep(index)}
+                  className={`rounded-[24px] border p-6 transition-all duration-300 md:p-8 ${
+                    isActive
+                      ? "border-[#f0cf75] bg-white/[0.09]"
+                      : "border-white/15 bg-white/[0.03] hover:border-white/30"
+                  }`}
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-4">
+                    <div className="flex items-center gap-4">
+                      <span
+                        className={`grid h-12 w-12 place-items-center rounded-full text-sm font-bold transition-colors ${
+                          isActive
+                            ? "bg-[#f4dc96] text-[#13421e]"
+                            : "bg-white/10 text-[#f0cf75]"
+                        }`}
+                      >
+                        {step.number}
+                      </span>
+                      <div>
+                        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#f0cf75]">
+                          {step.subtitle}
+                        </p>
+                        <h3 className="mt-1 text-2xl font-semibold text-white">
+                          {step.title}
+                        </h3>
+                      </div>
+                    </div>
+
+                    <span className="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 text-[#f0cf75]">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                  </div>
+
+                  <p className="mt-4 leading-relaxed text-[#f7f4e9]/80">
+                    {step.text}
+                  </p>
+
+                  <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-medium text-[#f5f2e6]">
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#f0cf75]" />
+                    {step.highlight}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function FarmProductsSection() {
+  return (
+    <section className="bg-[#f7f4e9] py-20 md:py-28">
+      <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-6 border-b border-[#13421e]/15 pb-10 md:flex-row md:items-end">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#9b6b19]">
+              Sahiwals Pride
+            </p>
+            <h2 className="display mt-3 text-[clamp(2.8rem,5.5vw,4.75rem)] leading-[0.98] text-[#11331a]">
+              Made on the farm.
+            </h2>
+          </div>
+          <p className="max-w-[44ch] text-base leading-relaxed text-[#243829] md:text-lg">
+            Explore dairy and pantry products made or sourced with care at
+            Abhinav Agro Farm.
+          </p>
+        </div>
+
+        {/* Bento Product Grid */}
+        <div className="mt-12 grid gap-6 md:grid-cols-12">
+          {products.map((product, index) => {
+            const spanClasses =
+              index === 0
+                ? "md:col-span-6 md:row-span-2"
+                : index === 1 || index === 2
+                ? "md:col-span-3"
+                : "md:col-span-4";
+
+            return (
+              <article
+                key={product.src}
+                className={`group relative flex flex-col justify-between overflow-hidden rounded-[24px] border border-[#13421e]/12 bg-[#fcfaf2] p-4 transition-all duration-500 hover:border-[#13421e]/35 hover:shadow-[0_20px_40px_-20px_rgba(19,66,30,0.22)] ${spanClasses}`}
+              >
+                {/* Bottom-to-Top Smooth Warm Hover Fill */}
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-0 bg-[#f4dc96]/35 transition-all duration-500 ease-out group-hover:h-full" />
+
+                <div className="relative">
+                  <div
+                    className={`overflow-hidden rounded-[18px] bg-[#efe9d5] ${
+                      index === 0 ? "aspect-[4/4.35]" : "aspect-[4/3]"
+                    }`}
+                  >
+                    <img
+                      src={product.src}
+                      alt={product.name}
+                      loading="lazy"
+                      className="h-full w-full object-contain p-3 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                    />
+                  </div>
+
+                  <span className="absolute left-3 top-3 rounded-full bg-[#fcfaf2]/95 px-3 py-1 text-xs font-semibold text-[#13421e] backdrop-blur-xs">
+                    {product.tag}
+                  </span>
+                </div>
+
+                <div className="relative mt-5 flex items-end justify-between gap-3 px-1 pb-1">
+                  <div>
+                    <h3
+                      className={`font-semibold text-[#11331a] ${
+                        index === 0 ? "text-2xl" : "text-lg"
+                      }`}
+                    >
+                      {product.name}
+                    </h3>
+                    <p className="mt-1 text-sm text-[#3b4f40]">{product.detail}</p>
+                  </div>
+
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#13421e]/20 bg-white text-[#13421e] transition-colors duration-300 group-hover:bg-[#13421e] group-hover:text-white">
+                    <FiArrowUpRight className="h-4 w-4" />
+                  </span>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function DairyVisitCta() {
+  return (
+    <section className="bg-[#fcfaf2] py-16 md:py-24">
+      <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+        <div className="relative overflow-hidden rounded-[32px] bg-[#13421e] px-7 py-12 text-[#f7f4e9] sm:px-12 md:py-16">
+          <Contours className="pointer-events-none absolute right-0 top-0 h-full w-1/2 text-white/[0.06]" />
+
+          <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-2xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#f0cf75]">
+                Taste the farm
+              </p>
+              <h2 className="display mt-3 text-[clamp(2.4rem,5vw,4.25rem)] leading-[1.02] text-white">
+                See how your dairy is made.
+              </h2>
+              <p className="mt-4 max-w-[48ch] text-base text-[#f7f4e9]/80 md:text-lg">
+                Visit Abhinav Agro Farm to meet our Sahiwal herd, watch morning
+                Bilona churning, and taste fresh A2 ghee right at the farm.
+              </p>
+            </div>
+
+            <a
+              href="/#visit"
+              className="inline-flex shrink-0 items-center gap-2.5 rounded-full bg-[#f4dc96] px-8 py-4 font-semibold text-[#13421e] transition-transform duration-300 hover:scale-[1.02]"
+            >
+              <span>Plan a farm visit</span>
+              <FiArrowUpRight className="h-5 w-5" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default function DairyPage() {
+  return (
+    <>
+      <Header />
+      <main>
+        <DairyHero />
+        <DairyPhilosophy />
+        <MilkProcessSection />
+        <FarmProductsSection />
+        <DairyVisitCta />
+      </main>
+      <Footer />
+    </>
+  );
+}

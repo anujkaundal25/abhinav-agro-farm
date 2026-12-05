@@ -4,9 +4,9 @@ const explore = [
   { label: "Farm tour", href: "/#tour" },
   { label: "Agriculture in life forms", href: "/#life-forms" },
   { label: "Experiences", href: "/#experiences" },
-  { label: "Our dairy", href: "/#dairy" },
+  { label: "Our dairy", href: "#dairy" },
   { label: "Events & weddings", href: "/#events" },
-  { label: "About us", href: "/about" },
+  { label: "About us", href: "#about" },
 ];
 
 const phones = [

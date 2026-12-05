@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { FiMenu, FiX } from "react-icons/fi";
+import { FiMenu, FiPhone, FiX } from "react-icons/fi";
 
 const links = [
   { name: "Home", href: "/#home", id: "home" },
   { name: "Farm tour", href: "/#tour", id: "tour" },
   { name: "Experiences", href: "/#experiences", id: "experiences" },
-  { name: "Our dairy", href: "/#dairy", id: "dairy" },
+  { name: "Our dairy", href: "#dairy", id: null },
   { name: "Events", href: "/#events", id: "events" },
-  { name: "About", href: "/about", id: null },
+  { name: "About", href: "#about", id: null },
 ];
 
 export default function Header() {
@@ -57,21 +57,19 @@ export default function Header() {
           : "bg-limewash"
       }`}
     >
-      <div className="mx-auto flex h-[90px] max-w-[1320px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[76px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <a href="/" className="flex items-center gap-3" aria-label="Abhinav Agro Farm home">
-          <img src="/new-logo.webp" alt="" className="h-20 w-20 shrink-0 object-contain" />
-          {/* <span className="grid h-25 w-25 place-items-center overflow-hidden rounded-full bg-white ring-1 ring-ink/10">
-          </span> */}
-          {/* <span className="display text-[1.35rem] leading-none text-ink">
+          <img src="/new-logo.webp" alt="" className="h-[58px] w-[58px] shrink-0 object-contain" />
+          {/* <span className="display text-[1.35rem] leading-[0.82] text-ink">
             Abhinav
             <span className="block text-[0.8rem] font-medium tracking-normal [font-stretch:100%] text-silt">
-              Agro Farm, Sahaspur
+              Agro Farm
             </span>
           </span> */}
         </a>
 
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-1 rounded-full bg-ink p-1.5">
+          <ul className="flex items-center gap-7">
             {links.map((link) => {
               const isActive = link.id && link.id === active;
               return (
@@ -79,10 +77,10 @@ export default function Header() {
                   <a
                     href={link.href}
                     aria-current={isActive ? "true" : undefined}
-                    className={`block rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+                    className={`block py-1.5 text-sm font-semibold transition-colors ${
                       isActive
-                        ? "bg-limewash text-ink"
-                        : "text-limewash/80 hover:text-limewash"
+                        ? "text-ink"
+                        : "text-ink/90 hover:text-ink"
                     }`}
                   >
                     {link.name}
@@ -94,12 +92,21 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a
-            href="/#visit"
-            className="hidden rounded-full border border-ink px-5 py-2 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-limewash sm:inline-block"
-          >
-            Plan a visit
-          </a>
+          <div className="hidden items-center gap-3 sm:flex">
+            <a
+              href="/#visit"
+              className="rounded-full border border-ink/80 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-limewash"
+            >
+              Plan a Visit
+            </a>
+            <a
+              href="tel:+919259270520"
+              className="inline-flex items-center gap-2 rounded-full bg-[#176b3a] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-ink"
+            >
+              <FiPhone className="h-4 w-4" />
+              Get in Touch
+            </a>
+          </div>
           <button
             type="button"
             onClick={() => setOpen(true)}

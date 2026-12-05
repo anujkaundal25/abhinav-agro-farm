@@ -180,7 +180,7 @@ export default function Page() {
             className="absolute inset-0 bg-cover bg-center opacity-20"
             style={{
               backgroundImage:
-                "url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=80')",
+                "url('/home/home-page.webp')",
             }}
           />
           <div className="relative max-w-4xl mx-auto text-center">
