@@ -63,8 +63,8 @@ export default function Hero() {
           Spend a day on a working farm.
         </h1>
         <p className="mx-auto mt-6 max-w-[56ch] text-lg leading-relaxed text-ink/75">
-          Walk through the dairy, the fish pond and the vegetable beds, then stay
-          for village food, a swim, or a celebration under open sky.
+          Walk through the dairy, the fish pond, and the vegetable beds, then
+          stay for village food, a swim, or a celebration under the open sky.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <a
@@ -87,7 +87,7 @@ export default function Hero() {
         <div ref={stageRef} className="map-stage relative overflow-hidden rounded-[28px] bg-ink shadow-[0_40px_80px_-40px_rgba(29,53,39,0.55)]">
           <img
             src="/home/home-page.webp"
-            alt="Drone view of Abhinav Agro Farm: dairy sheds, polyhouses, an event lawn and fields beside the river"
+            alt="Drone view of Abhinav Agro Farm: dairy sheds, polyhouses, an event lawn, and fields beside the river"
             className="aspect-[4/3] w-full object-cover sm:aspect-[16/9]"
             style={{ objectPosition: "50% 30%" }}
             fetchPriority="high"
@@ -137,7 +137,7 @@ export default function Hero() {
           })}
 
           <p className="absolute bottom-4 left-5 hidden text-sm font-medium text-white/90 sm:block">
-            Hover a pin to see what happens there
+            Hover over a pin to learn more.
           </p>
         </div>
 

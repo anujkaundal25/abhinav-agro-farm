@@ -35,8 +35,8 @@ export default function LifeForms() {
             Agriculture in life forms
           </h2>
           <p className="max-w-[46ch] text-lg leading-relaxed text-ink/70">
-            Plants, animals, water and soil, working together. Each unit is open
-            to visitors, with demonstrations for school and college groups.
+            Plants, animals, water, and soil work together here. Each unit is
+            open to visitors, with demonstrations for school and college groups.
           </p>
         </div>
 

@@ -24,8 +24,8 @@ export default function Events() {
               Celebrate under open sky.
             </h2>
             <p className="mt-4 max-w-[44ch] text-lg leading-relaxed text-limewash/85">
-              A wide lawn, the hills behind it and farm food on the table. We
-              help you plan the setup, the menu and the day.
+              Enjoy a wide lawn, views of the hills, and farm food on the table.
+              We help you plan the setup, the menu, and the day.
             </p>
             <a
               href="#visit"
@@ -48,14 +48,14 @@ export default function Events() {
           <div id="education" className="scroll-mt-24 md:border-l md:border-ink/15 md:pl-10">
             <h3 className="text-xl font-semibold text-ink">School & college visits</h3>
             <p className="mt-4 leading-relaxed text-ink/75">
-              Students see dairy, fisheries, mushroom and vegetable farming up
-              close, with demonstrations built for groups.
+              Students see dairy, fish, mushroom, and vegetable farming up
+              close, with demonstrations designed for groups.
             </p>
           </div>
           <div id="stay" className="scroll-mt-24 md:border-l md:border-ink/15 md:pl-10">
             <h3 className="text-xl font-semibold text-ink">Stay the night</h3>
             <p className="mt-4 leading-relaxed text-ink/75">
-              Ask us about rooms, availability, dining and group arrangements
+              Ask us about rooms, availability, dining, and group arrangements
               for a weekend on the farm.
             </p>
           </div>

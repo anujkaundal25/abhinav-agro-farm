@@ -1,7 +1,7 @@
 const groups = [
-  { who: "Schools and colleges", what: "Hands-on agriculture lessons across crops, animals, water and soil." },
-  { who: "Families", what: "Tractor and horse rides, village food and a dip in the pool." },
-  { who: "Teams and clubs", what: "Open grounds for cricket and football, yoga mornings and group picnics." },
+  { who: "Schools and colleges", what: "Hands-on agriculture lessons across crops, animals, water, and soil." },
+  { who: "Families", what: "Tractor and horse rides, village food, and a dip in the pool." },
+  { who: "Teams and clubs", what: "Open grounds for cricket and football, yoga mornings, and group picnics." },
 ];
 
 const tiles = [

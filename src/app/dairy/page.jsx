@@ -27,7 +27,7 @@ const trustHighlights = [
   },
   {
     icon: GiButter,
-    label: "Wooden Bilona Churned",
+    label: "Churned with a wooden bilona",
   },
   {
     icon: LuLeaf,
@@ -53,7 +53,7 @@ const processSteps = [
     number: "02",
     title: "Fresh milk",
     subtitle: "Hygienic Morning Harvest",
-    text: "Milk is collected hygienically, filtered and quality checked before it enters our milk unit.",
+    text: "Milk is collected hygienically, filtered, and quality-checked before it enters our milk unit.",
     icon: FiDroplet,
     highlight: "Zero Preservatives or Additives",
     image: "/ghee-journey/2.webp",
@@ -64,7 +64,7 @@ const processSteps = [
     subtitle: "Earthenware Fermentation",
     text: "Fresh milk is traditionally set into curd in clay pots, preserving a naturally rich taste.",
     icon: GiClayBrick,
-    highlight: "Traditional Clay Handi Culture",
+    highlight: "Curd cultured in traditional clay pots",
     image: "/ghee-journey/3.webp",
   },
   {
@@ -73,16 +73,16 @@ const processSteps = [
     subtitle: "Slow Wooden Bilona",
     text: "The curd is churned slowly to separate fresh butter, just as it is done in traditional homes.",
     icon: GiButter,
-    highlight: "Authentic Bi-Directional Churn",
+    highlight: "Traditional two-way Bilona churning",
     image: "/ghee-journey/4.webp",
   },
   {
     number: "05",
     title: "Slow-cook the ghee",
     subtitle: "Gentle Clarification",
-    text: "Butter is gently clarified and filtered, then packed as aromatic Sahiwals Pride A2 cow ghee.",
+    text: "Butter is gently clarified and filtered, then packed as aromatic A2 cow ghee under the Sahiwals Pride brand.",
     icon: FiSun,
-    highlight: "Rich Golden Danedar Texture",
+    highlight: "Rich, golden danedar texture",
     image: "/ghee-journey/5.webp",
   },
 ];
@@ -91,7 +91,7 @@ const products = [
   {
     src: "/products/1.webp",
     name: "A2 cow ghee",
-    detail: "Slow clarified",
+    detail: "Slowly clarified",
     tag: "Flagship Craft",
   },
   {
@@ -115,8 +115,8 @@ const products = [
   {
     src: "/products/5.webp",
     name: "Mustard oil",
-    detail: "Wood pressed",
-    tag: "Cold Pressed",
+    detail: "Wood-pressed",
+    tag: "Cold-Pressed",
   },
   {
     src: "/products/6.webp",
@@ -239,10 +239,10 @@ export function DairyHero() {
                 <FiDroplet className="h-5 w-5" />
               </div>
               <p className="mt-2 text-lg font-bold leading-none text-[#11331a] sm:text-xl">
-                30L
+                30 L
               </p>
               <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
-                Milk per Ghee
+                Milk used to make ghee
               </p>
             </div>
 
@@ -254,7 +254,7 @@ export function DairyHero() {
                 100%
               </p>
               <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
-                Clay-Pot Bilona
+                Made using the Bilona method
               </p>
             </div>
           </div>
@@ -324,8 +324,8 @@ export function DairyPhilosophy() {
 
           <div>
             <h2 className="text-[clamp(2rem,4.2vw,3.5rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#11331a]">
-              Farm-fresh milk, careful hands and an unhurried way of making real
-              dairy products.
+              We turn farm-fresh milk into real dairy products with careful
+              hands and an unhurried approach.
             </h2>
 
             <div className="mt-10 grid gap-6 border-t border-[#13421e]/12 pt-8 sm:grid-cols-2">
@@ -346,11 +346,11 @@ export function DairyPhilosophy() {
                 <FiClock className="mt-1 h-5 w-5 shrink-0 text-[#1c6937]" />
                 <div>
                   <h3 className="font-semibold text-[#11331a]">
-                    Traditional Bilona Patience
+                    Traditional Bilona Method
                   </h3>
                   <p className="mt-1 text-sm leading-relaxed text-[#3b4f40]">
-                    Never separated from raw cream &mdash; every batch of ghee
-                    is churned from whole clay-pot curd.
+                    We never separate the raw cream; instead, we churn the
+                    whole curd, set in clay pots, to make each batch of ghee.
                   </p>
                 </div>
               </div>
@@ -588,8 +588,8 @@ export function DairyVisitCta() {
                 See how your dairy is made.
               </h2>
               <p className="mt-4 max-w-[48ch] text-base text-[#f7f4e9]/80 md:text-lg">
-                Visit Abhinav Agro Farm to meet our Sahiwal herd, watch morning
-                Bilona churning, and taste fresh A2 ghee right at the farm.
+                Visit Abhinav Agro Farm to meet our Sahiwal herd, watch the morning
+                Bilona churning, and taste fresh A2 ghee at the farm.
               </p>
             </div>
 

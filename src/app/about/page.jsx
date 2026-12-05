@@ -29,27 +29,27 @@ const DIFFERENTIATORS = [
   {
     icon: FiLayers,
     title: "Agriculture & Dairy Experiences",
-    desc: "Explore dairy farming, cattle care, organic agriculture, vegetable cultivation, fisheries, mushroom farming and milk processing.",
+    desc: "Explore dairy farming, cattle care, organic agriculture, vegetable cultivation, fisheries, mushroom farming, and milk processing.",
   },
   {
     icon: FiShoppingBag,
     title: "Natural Farm Products",
-    desc: "Discover our range of farm products, including A2 cow ghee, fresh dairy products, seasonal vegetables, natural honey, pulses, turmeric and more.",
+    desc: "Discover our range of farm products, including A2 cow ghee, fresh dairy products, seasonal vegetables, natural honey, pulses, turmeric, and more.",
   },
   {
     icon: FiCompass,
     title: "Adventure & Recreation",
-    desc: "Enjoy horse riding, tractor rides, football, cricket, swimming, rain dance and outdoor recreational activities.",
+    desc: "Enjoy horse riding, tractor rides, football, cricket, swimming, a rain dance, and other outdoor recreational activities.",
   },
   {
     icon: FiCoffee,
     title: "Village Food & Hospitality",
-    desc: "Experience traditional village cuisine, farm-inspired dining, peaceful surroundings and countryside hospitality.",
+    desc: "Experience traditional village cuisine and farm-inspired dining in peaceful surroundings, complemented by warm countryside hospitality.",
   },
   {
     icon: FiBookOpen,
     title: "Learning & Education",
-    desc: "Encourage students to discover agriculture, understand food production and learn about rural livelihoods through practical farm experiences.",
+    desc: "Encourage students to explore agriculture, understand food production, and learn about rural livelihoods through hands-on farm experiences.",
   },
 ];
 
@@ -57,12 +57,12 @@ const AGRICULTURE_FORMS = [
   {
     icon: FiHeart,
     title: "Dairy Farming",
-    desc: "Understand cattle care, feeding, milk collection and dairy management.",
+    desc: "Understand cattle care, feeding, milk collection, and dairy management.",
   },
   {
     icon: FiSun,
     title: "Organic Agriculture",
-    desc: "Explore seasonal vegetables, cultivation and natural farming practices.",
+    desc: "Explore seasonal vegetable cultivation and natural farming practices.",
   },
   {
     icon: FiFeather,
@@ -72,17 +72,17 @@ const AGRICULTURE_FORMS = [
   {
     icon: FiDroplet,
     title: "Fisheries",
-    desc: "Learn about fish farming, pond management and aquatic life.",
+    desc: "Learn about fish farming, pond management, and aquatic life.",
   },
   {
     icon: FiAward,
     title: "Milk Processing",
-    desc: "Understand the journey from fresh milk to traditional dairy products.",
+    desc: "Understand how fresh milk is turned into traditional dairy products.",
   },
   {
     icon: FiLayers,
     title: "Crop Cultivation",
-    desc: "Explore mustard, seasonal crops and agricultural practices.",
+    desc: "Explore mustard and seasonal crops, along with agricultural practices.",
   },
 ];
 
@@ -100,22 +100,22 @@ const VISITOR_GROUPS = [
   {
     icon: FiSmile,
     title: "Families & Tourists",
-    desc: "Enjoy farm activities, traditional food, outdoor adventures and refreshing family outings.",
+    desc: "Enjoy farm activities, traditional food, outdoor adventures, and refreshing family outings.",
   },
   {
     icon: FiBookOpen,
     title: "Schools & Colleges",
-    desc: "Discover agriculture through practical demonstrations, dairy farming, cultivation and experiential learning.",
+    desc: "Discover agriculture through practical demonstrations, dairy farming, cultivation, and experiential learning.",
   },
   {
     icon: FiBriefcase,
     title: "Corporate Groups",
-    desc: "Reconnect through outdoor activities, group experiences and countryside hospitality.",
+    desc: "Reconnect through outdoor activities, group experiences, and countryside hospitality.",
   },
   {
     icon: FiSun,
     title: "Yoga & Wellness Groups",
-    desc: "Enjoy yoga, meditation and peaceful natural surroundings away from busy city life.",
+    desc: "Enjoy yoga, meditation, and peaceful natural surroundings away from busy city life.",
   },
 ];
 
@@ -123,27 +123,27 @@ const VALUES = [
   {
     num: "01",
     title: "Sustainable Agriculture",
-    desc: "Encouraging responsible farming and awareness of natural resources.",
+    desc: "We encourage responsible farming and awareness of natural resources.",
   },
   {
     num: "02",
     title: "Quality & Care",
-    desc: "Giving importance to hygiene, animal care and thoughtful farm practices.",
+    desc: "We prioritize hygiene, animal care, and thoughtful farm practices.",
   },
   {
     num: "03",
     title: "Experiential Learning",
-    desc: "Making agriculture interesting through practical exposure.",
+    desc: "We make agriculture engaging through hands-on experiences.",
   },
   {
     num: "04",
     title: "Traditional Hospitality",
-    desc: "Celebrating village food, culture and the warmth of rural living.",
+    desc: "We celebrate village food, culture, and the warmth of rural living.",
   },
   {
     num: "05",
     title: "Nature & Recreation",
-    desc: "Creating opportunities to relax, explore and enjoy the outdoors.",
+    desc: "We create opportunities to relax, explore, and enjoy the outdoors.",
   },
 ];
 
@@ -191,13 +191,13 @@ export default function Page() {
               More Than a Farm. A World of Nature, Learning &amp; Experiences.
             </h1>
             <p className="text-lg sm:text-xl text-emerald-50 mb-4 leading-relaxed">
-              Welcome to Abhinav Agro Farm, Sahaspur, Dehradun – a unique
-              destination where agriculture, nature, adventure, traditional food
+              Welcome to Abhinav Agro Farm in Sahaspur, Dehradun—a unique
+              destination where agriculture, nature, adventure, traditional food,
               and village hospitality come together.
             </p>
             <p className="text-base text-emerald-100/90 mb-8 max-w-2xl mx-auto leading-relaxed">
               From interactive farming experiences and dairy activities to
-              outdoor adventures and traditional village living, we bring people
+              outdoor adventures, and traditional village living, we bring people
               closer to nature and the roots of rural life.
             </p>
             <div className="inline-block px-6 py-2.5 bg-amber-500 text-stone-950 font-bold tracking-wide rounded-full text-sm sm:text-base mb-8">
@@ -240,17 +240,17 @@ export default function Page() {
                 <p>
                   Our farm brings together different aspects of agriculture,
                   including dairy farming, cattle care, organic vegetable
-                  cultivation, fisheries, mushroom farming and traditional milk
+                  cultivation, fisheries, mushroom farming, and traditional milk
                   processing.
                 </p>
                 <p>
                   Beyond agriculture, we offer visitors an opportunity to enjoy
                   countryside living through traditional village food, horse and
-                  tractor rides, outdoor sports, swimming, yoga and recreational
+                  tractor rides, outdoor sports, swimming, yoga, and recreational
                   activities.
                 </p>
                 <p className="font-medium text-stone-800">
-                  Whether you are a student, a family, a tourist or a group
+                  Whether you are a student, a family, a tourist, or a group
                   looking for a refreshing getaway, Abhinav Agro Farm welcomes
                   you to experience something meaningful and memorable.
                 </p>
@@ -259,7 +259,7 @@ export default function Page() {
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200">
               <img
                 src="/about-page/hii.png"
-                alt="Abhinav Agro Farm Countryside"
+                alt="Countryside at Abhinav Agro Farm"
                 className="w-full h-[400px] object-cover"
               />
             </div>
@@ -430,7 +430,7 @@ export default function Page() {
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200 order-2 md:order-1">
               <img
                 src="/about-page/village-life.webp"
-                alt="Traditional Village Life"
+                alt="Traditional village life"
                 className="w-full h-[420px] object-cover"
               />
             </div>
@@ -443,17 +443,17 @@ export default function Page() {
                 Leave the City Behind. Embrace the Countryside.
               </h2>
               <p className="text-stone-600 mb-3 leading-relaxed">
-                Life feels different when surrounded by greenery, fresh air and
+                Life feels different when surrounded by greenery, fresh air, and
                 the simplicity of village living.
               </p>
               <p className="text-stone-600 mb-3 leading-relaxed">
                 At Abhinav Agro Farm, we invite families, friends, tourists,
-                schools and corporate groups to enjoy a refreshing countryside
+                schools, and corporate groups to enjoy a refreshing countryside
                 experience.
               </p>
               <p className="text-stone-600 mb-6 leading-relaxed">
                 From traditional village food and tractor rides to swimming,
-                outdoor games, yoga and nature activities, every visit offers an
+                outdoor games, yoga, and nature activities, every visit offers an
                 opportunity to relax, explore and reconnect.
               </p>
 
@@ -488,7 +488,7 @@ export default function Page() {
               <p className="text-stone-600">
                 Abhinav Agro Farm welcomes visitors from all walks of life.
                 Whether you are planning an educational trip, a family outing, a
-                peaceful retreat or a group experience, we have something
+                peaceful retreat, or a group experience, we have something
                 special to offer.
               </p>
             </div>
@@ -557,7 +557,7 @@ export default function Page() {
             </h2>
             <p className="text-stone-600">
               At Abhinav Agro Farm, we believe in creating experiences that
-              connect people with agriculture, nature and traditional rural
+              connect people with agriculture, nature, and traditional rural
               living. Our journey is guided by five important values:
             </p>
           </div>

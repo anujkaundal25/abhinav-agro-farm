@@ -18,7 +18,7 @@ export default function Visit() {
           <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">Plan your visit.</h2>
           <p className="mt-5 max-w-[42ch] text-lg leading-relaxed text-ink/75">
             Tell us who is coming and what you would like to do. We will reply
-            with timings, prices and what to bring.
+            with timings, prices, and what to bring.
           </p>
 
           <dl className="mt-10 space-y-6">

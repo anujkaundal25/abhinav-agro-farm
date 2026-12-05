@@ -1,7 +1,7 @@
 const facts = [
-  { figure: "8", text: "farm units you can walk through, from mushrooms to goats" },
-  { figure: "10", text: "ways to spend the day, from tractor rides to rain dance" },
-  { figure: "A2", text: "ghee churned on site from our own Sahiwal cows' milk" },
+  { figure: "8", text: "farm units to explore, from mushroom cultivation to goat farming" },
+  { figure: "10", text: "ways to spend the day, from tractor rides to a rain dance" },
+  { figure: "A2", text: "ghee churned on-site from our own Sahiwal cows' milk" },
 ];
 
 const roles = ["Organic farm", "Resort", "Event venue"];
@@ -20,7 +20,7 @@ export default function Intro() {
           <div className="col-span-2 border-t border-ink/15 py-7 lg:col-span-1 lg:border-l lg:border-t-0 lg:px-6">
             <dt className="text-sm font-medium text-silt">Open for</dt>
             <dd className="mt-2 text-[0.95rem] leading-snug text-ink/80">
-              Day visits, school trips, farm stays and private events.{" "}
+              Day visits, school trips, farm stays, and private events.{" "}
               <a href="tel:+919259270520" className="font-semibold text-ink underline decoration-mustard decoration-2 underline-offset-4">
                 Call +91 92592 70520
               </a>
@@ -47,8 +47,8 @@ export default function Intro() {
           </div>
           <p className="max-w-[34ch] text-[clamp(1.6rem,3vw,2.5rem)] font-medium leading-[1.2] tracking-[-0.01em] text-ink">
             We are a working dairy and organic farm that opens its gates to
-            families, schools and celebrations. Much of what you eat here, from
-            the ghee to the vegetables, comes from this land.
+            families, schools, and celebrations. Much of what you eat here,
+            from the ghee to the vegetables, comes from this land.
           </p>
         </div>
       </div>

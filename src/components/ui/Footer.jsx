@@ -11,7 +11,7 @@ const explore = [
 
 const phones = [
   { display: "+91 92592 70520", href: "tel:+919259270520" },
-  { display: "+91 94112970790", href: "tel:+9194112970790" },
+  // { display: "+91 94112970790", href: "tel:+9194112970790" },
   { display: "+91 99991 03768", href: "tel:+919999103768" },
 ];
 
@@ -26,7 +26,8 @@ export default function Footer() {
             <p className="display text-4xl text-limewash">Come for the day. Stay for the evening.</p>
             <p className="mt-4 leading-relaxed text-limewash/70">
               Abhinav Agro Farm is a working dairy and organic farm in Sahaspur,
-              Dehradun, open to families, schools and celebrations.
+              Dehradun. We welcome families, school groups, and guests
+              celebrating special occasions.
             </p>
           </div>
 
@@ -67,7 +68,7 @@ export default function Footer() {
         </p>
         <div className="flex flex-col gap-2 border-t border-limewash/15 py-6 text-sm text-limewash/55 sm:flex-row sm:justify-between">
           <p>© Abhinav Agro Farm. All rights reserved.</p>
-          <p>Home of Sahiwals Pride A2 dairy</p>
+          <p>Home of Sahiwals Pride A2 dairy products</p>
         </div>
       </div>
     </footer>

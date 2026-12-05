@@ -14,14 +14,14 @@ const experiences = [
     id: "resort",
     title: "Farm stays",
     image: "/home/services/resort.webp",
-    text: "Stay the night in calm countryside rooms with fresh air and unhurried farm hospitality.",
+    text: "Stay the night in peaceful countryside rooms with fresh air and unhurried farm hospitality.",
     points: ["Countryside rooms", "Village meals", "Weekend and group stays"],
   },
   {
     id: "water-fun",
     title: "Swimming & rain dance",
     image: "/home/services/pool.webp",
-    text: "Cool off in the outdoor pool, then dance in the rain arena between farm activities.",
+    text: "Cool off in the outdoor pool, then enjoy the rain dance between farm activities.",
     points: ["Outdoor pool", "Rain dance arena", "Kids' play area"],
   },
   {
@@ -42,7 +42,7 @@ const experiences = [
     id: "parties",
     title: "Parties & birthdays",
     image: "/home/services/parties.webp",
-    text: "Birthdays, reunions and get-togethers on the lawn, with village food, tractor rides and games for the kids.",
+    text: "Celebrate birthdays, reunions, and get-togethers on the lawn with village food, tractor rides, and games for the kids.",
     points: ["Private lawn setups", "Village food menus", "Tractor and horse rides"],
   },
 ];

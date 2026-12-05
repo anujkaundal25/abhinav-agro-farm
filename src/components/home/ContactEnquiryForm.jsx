@@ -68,12 +68,12 @@ export default function ContactEnquiryForm() {
             className="mt-1.5 w-full rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           >
             <option>Farm day visit</option>
-            <option>Agriculture learning visit</option>
+            <option>Agricultural learning visit</option>
             <option>Yoga or wellness retreat</option>
             <option>Party or private event</option>
             <option>Wedding or ceremony</option>
             <option>Corporate group</option>
-            <option>Stay or accommodation</option>
+            <option>Accommodation or farm stay</option>
             <option>Farm products</option>
             <option>Other</option>
           </select>
