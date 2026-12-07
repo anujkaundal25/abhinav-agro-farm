@@ -1,4 +1,4 @@
-import { Anton, Bricolage_Grotesque } from "next/font/google";
+import { Anton, Bricolage_Grotesque, Poppins } from "next/font/google";
 import FloatingContactActions from "@/components/ui/FloatingContactActions";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import CustomCursor from "@/components/ui/CustomCursor";
@@ -16,6 +16,12 @@ const anton = Anton({
   weight: "400",
 });
 
+const poppins = Poppins({
+  variable: "--font-poppins",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+});
+
 export const metadata = {
   title: "Abhinav Agro Farm | Agri-Tourism & Village Experiences",
   description:
@@ -29,7 +35,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${anton.variable} h-full antialiased`}>
+    <html lang="en" className={`${bricolage.variable} ${anton.variable} ${poppins.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         {children}
         <FloatingContactActions />

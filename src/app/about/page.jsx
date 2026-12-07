@@ -146,6 +146,7 @@ const VALUES = [
 export default function Page() {
   const [modalType, setModalType] = useState(null);
   const [submitted, setSubmitted] = useState(false);
+  const [isMissionHovered, setIsMissionHovered] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -184,11 +185,9 @@ export default function Page() {
                 </div>
 
                 <h1 className="hero-display display text-5xl leading-[1.08] text-ink">
-                  More Than a Farm:{" "} <br />
-                  <span className="text-[#b27d1e]">
-                    A World of Nature ,
-                  </span>
-                   <br /> Learning &amp; Experiences
+                  More Than a Farm: <br />
+                  <span className="text-[#b27d1e]">A World of Nature ,</span>
+                  <br /> Learning &amp; Experiences
                 </h1>
 
                 <p className="text-stone-600 mb-4 mt-4 leading-relaxed">
@@ -282,8 +281,8 @@ export default function Page() {
                 <p>
                   Beyond agriculture, we offer visitors the opportunity to enjoy
                   countryside living through traditional village food, horse and
-                  tractor rides, outdoor sports, swimming, yoga, and recreational
-                  activities.
+                  tractor rides, outdoor sports, swimming, yoga, and
+                  recreational activities.
                 </p>
                 <p className="font-medium text-stone-800">
                   Whether you are a student, a family, a tourist, or a group
@@ -294,7 +293,7 @@ export default function Page() {
             </div>
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200">
               <img
-                src="/image/about-page-hii.png"
+                src="/image/about.webp"
                 alt="Countryside at Abhinav Agro Farm"
                 className="w-full h-[400px] object-cover"
               />
@@ -315,32 +314,90 @@ export default function Page() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-[#1c6937] text-white p-8 sm:p-10 rounded-2xl shadow-sm">
-                <div className="w-12 h-12 rounded-xl bg-white/15 flex items-center justify-center mb-6">
-                  <FiSun className="text-2xl text-amber-300" />
+              <div
+                className={`relative overflow-hidden bg-[#1c6937] p-8 sm:p-10 rounded-2xl border shadow-sm transition-colors duration-500 ${
+                  isMissionHovered
+                    ? "border-stone-200 text-stone-900"
+                    : "border-transparent text-white"
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className={`absolute inset-0 bg-white origin-bottom transition-transform duration-500 ease-out ${
+                    isMissionHovered ? "scale-y-100" : "scale-y-0"
+                  }`}
+                />
+
+                <div className="relative z-10">
+                  <div
+                    className={`w-12 h-12 rounded-xl flex items-center justify-center mb-6 transition-colors duration-500 ${
+                      isMissionHovered ? "bg-[#1c6937]/10" : "bg-white/15"
+                    }`}
+                  >
+                    <FiSun
+                      className={`text-2xl transition-colors duration-500 ${
+                        isMissionHovered ? "text-[#1c6937]" : "text-amber-300"
+                      }`}
+                    />
+                  </div>
+                  <h3 className="text-2xl font-bold mb-4">
+                    Our Vision
+                  </h3>
+                  <p
+                    className={`leading-relaxed text-lg transition-colors duration-500 ${
+                      isMissionHovered ? "text-stone-600" : "text-emerald-50"
+                    }`}
+                  >
+                    To create a destination where agriculture becomes an
+                    experience, rural traditions are celebrated, and people
+                    develop a deeper connection with nature, farming, and
+                    sustainable living.
+                  </p>
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Our Vision</h3>
-                <p className="text-emerald-50 leading-relaxed text-lg">
-                  To create a destination where agriculture becomes an
-                  experience, rural traditions are celebrated, and people develop
-                  a deeper connection with nature, farming, and sustainable
-                  living.
-                </p>
               </div>
 
-              <div className="bg-white p-8 sm:p-10 rounded-2xl border border-stone-200 shadow-sm">
-                <div className="w-12 h-12 rounded-xl bg-[#1c6937]/10 flex items-center justify-center mb-6">
-                  <FiCompass className="text-2xl text-[#1c6937]" />
+              <div
+                onMouseEnter={() => setIsMissionHovered(true)}
+                onMouseLeave={() => setIsMissionHovered(false)}
+                className={`relative overflow-hidden bg-white p-8 sm:p-10 rounded-2xl border shadow-sm transition-colors duration-500 ${
+                  isMissionHovered
+                    ? "border-transparent text-white"
+                    : "border-stone-200 text-stone-900"
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className={`absolute inset-0 bg-[#1c6937] origin-bottom transition-transform duration-500 ease-out ${
+                    isMissionHovered ? "scale-y-100" : "scale-y-0"
+                  }`}
+                />
+
+                <div className="relative z-10">
+                  <div
+                    className={`w-12 h-12 rounded-xl flex items-center justify-center mb-6 transition-colors duration-500 ${
+                      isMissionHovered ? "bg-white/15" : "bg-[#1c6937]/10"
+                    }`}
+                  >
+                    <FiCompass
+                      className={`text-2xl transition-colors duration-500 ${
+                        isMissionHovered ? "text-amber-300" : "text-[#1c6937]"
+                      }`}
+                    />
+                  </div>
+                  <h3 className="text-2xl font-bold mb-4">
+                    Our Mission
+                  </h3>
+                  <p
+                    className={`leading-relaxed text-lg transition-colors duration-500 ${
+                      isMissionHovered ? "text-emerald-50" : "text-stone-600"
+                    }`}
+                  >
+                    To promote agricultural awareness, experiential learning,
+                    natural farm products, and authentic village hospitality
+                    through meaningful activities, traditional practices, and
+                    memorable countryside experiences.
+                  </p>
                 </div>
-                <h3 className="text-2xl font-bold text-stone-900 mb-4">
-                  Our Mission
-                </h3>
-                <p className="text-stone-600 leading-relaxed text-lg">
-                  To promote agricultural awareness, experiential learning,
-                  natural farm products, and authentic village hospitality
-                  through meaningful activities, traditional practices, and
-                  memorable countryside experiences.
-                </p>
               </div>
             </div>
           </div>
@@ -423,8 +480,8 @@ export default function Page() {
               </h2>
               <p className="text-emerald-100 mb-2">
                 We believe agriculture is much more than growing crops. It is a
-                complete ecosystem where soil, plants, animals, water, and people
-                work together.
+                complete ecosystem where soil, plants, animals, water, and
+                people work together.
               </p>
               <p className="text-emerald-200/90 text-sm">
                 At Abhinav Agro Farm, visitors get an opportunity to explore
@@ -489,8 +546,8 @@ export default function Page() {
               </p>
               <p className="text-stone-600 mb-6 leading-relaxed">
                 From traditional village food and tractor rides to swimming,
-                outdoor games, yoga, and nature activities, every visit offers an
-                opportunity to relax, explore and reconnect.
+                outdoor games, yoga, and nature activities, every visit offers
+                an opportunity to relax, explore and reconnect.
               </p>
 
               <h3 className="font-bold text-stone-900 mb-3">

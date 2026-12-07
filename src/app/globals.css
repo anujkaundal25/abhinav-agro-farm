@@ -18,8 +18,8 @@
   --color-paper: var(--paper);
   --color-background: var(--limewash);
   --color-foreground: var(--ink);
-  --font-sans: var(--font-bricolage);
-  --font-heading: var(--font-bricolage);
+  --font-sans: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
+  --font-heading: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
 }
 
 html {
@@ -29,8 +29,17 @@ html {
 body {
   background: var(--limewash);
   color: var(--ink);
-  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-family: var(--font-poppins), "Poppins Fallback", system-ui, sans-serif;
   font-optical-sizing: auto;
+}
+
+p,
+li,
+label,
+input,
+textarea,
+button {
+  font-family: var(--font-poppins), "Poppins Fallback", system-ui, sans-serif;
 }
 
 h1,
@@ -39,7 +48,9 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-family: var(--font-heading) !important;
+  letter-spacing: 3px;
+  font-weight: 200;
 }
 
 /* Condensed, heavy display cut — Bricolage's wdth axis does the work. */
@@ -51,7 +62,7 @@ h6 {
 }
 
 .hero-display {
-  font-family: var(--font-hero), Impact, "Arial Narrow", sans-serif;
+  font-family: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
   font-stretch: condensed;
   font-weight: 400;
   letter-spacing: -0.02em;
