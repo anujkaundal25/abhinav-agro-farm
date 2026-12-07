@@ -3,7 +3,7 @@ import Contours from "@/components/ui/Contours";
 
 const phones = [
   { display: "+91 92592 70520", href: "tel:+919259270520" },
-  { display: "+91 94112970790", href: "tel:+9194112970790" },
+  // { display: "+91 94112970790", href: "tel:+9194112970790" },
   { display: "+91 99991 03768", href: "tel:+919999103768" },
 ];
 

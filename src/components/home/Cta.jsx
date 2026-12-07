@@ -4,7 +4,7 @@ import ContactEnquiryForm from "@/components/home/ContactEnquiryForm";
 
 const contactNumbers = [
   { display: "+91 9259270520", href: "tel:+919259270520" },
-  { display: "+91 94112970790", href: "tel:+9194112970790" },
+  // { display: "+91 94112970790", href: "tel:+9194112970790" },
   { display: "+91 9999103768", href: "tel:+919999103768" },
 ];
 
