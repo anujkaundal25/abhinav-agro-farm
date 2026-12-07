@@ -312,53 +312,159 @@ export function DairyHero() {
 
 export function DairyPhilosophy() {
   return (
-    <section className="bg-[#fcfaf2] py-20 md:py-28">
-      <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
-          <div className="inline-flex items-center gap-2.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#9b6b19] ring-4 ring-[#f4dc96]" />
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#9b6b19]">
-              At the dairy
-            </p>
+    <section className="relative overflow-hidden bg-[#fcfaf2] py-20 md:py-28">
+  {/* Subtle Bottom Rolling Hills SVG */}
+  <svg
+    aria-hidden="true"
+    viewBox="0 0 1440 160"
+    fill="none"
+    preserveAspectRatio="none"
+    className="pointer-events-none absolute inset-x-0 bottom-0 h-28 w-full md:h-36"
+  >
+    <path
+      d="M0 95C240 45 480 130 760 80C1040 30 1260 65 1440 40V160H0V95Z"
+      fill="#e8eed9"
+      fillOpacity="0.65"
+    />
+    <path
+      d="M0 125C320 90 580 145 920 110C1180 85 1340 100 1440 90V160H0V125Z"
+      fill="#c8dba0"
+      fillOpacity="0.55"
+    />
+  </svg>
+
+  {/* Optional Decorative Corner Leaves (replace with your own leaf PNGs if desired) */}
+  <div
+    aria-hidden="true"
+    className="pointer-events-none absolute -left-6 -top-6 h-24 w-24 rounded-full bg-[#7aa93c]/20 blur-md"
+  />
+  <div
+    aria-hidden="true"
+    className="pointer-events-none absolute -right-6 -top-6 h-28 w-28 rounded-full bg-[#6d9e32]/20 blur-md"
+  />
+
+  <div className="relative z-10 mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+    <div className="grid items-center gap-12 lg:grid-cols-[0.88fr_1.12fr] lg:gap-16">
+      {/* LEFT: Dairy Photo */}
+      <div className="relative mx-auto w-full max-w-[480px]">
+        <img
+          src="/image/dairy-image.webp"
+          alt="Fresh milk, butter, curd, and dairy products on a farm"
+          className="h-auto w-full object-contain drop-shadow-sm"
+        />
+      </div>
+
+      {/* RIGHT: Badge, Heading & 2 Feature Columns */}
+      <div className="relative">
+        {/* Pill Badge ("AT THE DAIRY") */}
+        <div className="inline-flex items-center gap-2.5 rounded-full bg-[#f9e7a1] px-4 py-1.5">
+          {/* Cow Icon */}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="h-5 w-5 text-[#11331a]"
+          >
+            <path d="M4 11V8l-2-1m2 1h3l2 2h7l3-2v6l-1 5h-2v-4H9v4H7l-1-5H4v-3Z" />
+            <path d="M16 14v2" />
+          </svg>
+          <span className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#11331a]">
+            At the dairy
+          </span>
+        </div>
+
+        {/* Serif Headline with Curved Yellow Swoosh */}
+        <h2 className="mt-5 font-serif text-[clamp(2.1rem,4.1vw,3.45rem)] font-bold leading-[1.12] tracking-[-0.02em] text-[#0f2916]">
+          We turn farm-fresh milk into real dairy products with careful hands and
+          an{" "}
+          <span className="relative inline-block">
+            unhurried
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 260 18"
+              fill="none"
+              className="absolute -bottom-2.5 left-0 w-full"
+            >
+              <path
+                d="M3 13C78 3 175 2 257 11"
+                stroke="#f4be1a"
+                strokeWidth="4.5"
+                strokeLinecap="round"
+              />
+            </svg>
+          </span>{" "}
+          approach.
+        </h2>
+
+        {/* Feature Columns */}
+        <div className="mt-12 grid gap-8 sm:grid-cols-2 sm:gap-10">
+          {/* Column 1: Ethical Herd Care */}
+          <div className="flex items-start gap-4">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#d8e8bd] text-[#356324]">
+              {/* Leaf Icon */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-6 w-6"
+              >
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold text-[#0f2916]">
+                Ethical Herd Care
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-[#3b4f40]">
+                Our indigenous Sahiwal cows graze freely on farm-grown fodder,
+                and calves are always nourished first.
+              </p>
+            </div>
           </div>
 
-          <div>
-            <h2 className="text-[clamp(2rem,4.2vw,3.5rem)] font-medium leading-[1.12] tracking-[-0.02em] text-[#11331a]">
-              We turn farm-fresh milk into real dairy products with careful
-              hands and an unhurried approach.
-            </h2>
-
-            <div className="mt-10 grid gap-6 border-t border-[#13421e]/12 pt-8 sm:grid-cols-2">
-              <div className="flex items-start gap-3.5">
-                <FiCheckCircle className="mt-1 h-5 w-5 shrink-0 text-[#1c6937]" />
-                <div>
-                  <h3 className="font-semibold text-[#11331a]">
-                    Ethical Herd Care
-                  </h3>
-                  <p className="mt-1 text-sm leading-relaxed text-[#3b4f40]">
-                    Our indigenous Sahiwal cows graze freely on farm-grown
-                    fodder, and calves are always nourished first.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3.5">
-                <FiClock className="mt-1 h-5 w-5 shrink-0 text-[#1c6937]" />
-                <div>
-                  <h3 className="font-semibold text-[#11331a]">
-                    Traditional Bilona Method
-                  </h3>
-                  <p className="mt-1 text-sm leading-relaxed text-[#3b4f40]">
-                    We never separate the raw cream; instead, we churn the
-                    whole curd, set in clay pots, to make each batch of ghee.
-                  </p>
-                </div>
-              </div>
+          {/* Column 2: Traditional Bilona Method */}
+          <div className="flex items-start gap-4 sm:border-l sm:border-[#13421e]/15 sm:pl-8">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#fae8a4] text-[#2c2511]">
+              {/* Clay Pot (Matka) Icon */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-6 w-6"
+              >
+                <path d="M8 5h8" />
+                <path d="M9 5c0 1.5-1 2.2-2.2 3.3A6.5 6.5 0 0 0 12 19a6.5 6.5 0 0 0 5.2-10.7C16 7.2 15 6.5 15 5" />
+                <path d="M6.2 11.5c3.8 1.3 7.8 1.3 11.6 0" />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold text-[#0f2916]">
+                Traditional Bilona Method
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-[#3b4f40]">
+                We never separate the raw cream; instead, we churn the whole curd,
+                set in clay pots, to make each batch of ghee.
+              </p>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
   );
 }
 
@@ -517,8 +623,8 @@ export function FarmProductsSection() {
               index === 0
                 ? "md:col-span-6 md:row-span-2"
                 : index === 1 || index === 2
-                ? "md:col-span-3"
-                : "md:col-span-4";
+                  ? "md:col-span-3"
+                  : "md:col-span-4";
 
             return (
               <article
@@ -556,7 +662,9 @@ export function FarmProductsSection() {
                     >
                       {product.name}
                     </h3>
-                    <p className="mt-1 text-sm text-[#3b4f40]">{product.detail}</p>
+                    <p className="mt-1 text-sm text-[#3b4f40]">
+                      {product.detail}
+                    </p>
                   </div>
 
                   <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#13421e]/20 bg-white text-[#13421e] transition-colors duration-300 group-hover:bg-[#13421e] group-hover:text-white">
@@ -588,8 +696,8 @@ export function DairyVisitCta() {
                 See how your dairy is made.
               </h2>
               <p className="mt-4 max-w-[48ch] text-base text-[#f7f4e9]/80 md:text-lg">
-                Visit Abhinav Agro Farm to meet our Sahiwal herd, watch the morning
-                Bilona churning, and taste fresh A2 ghee at the farm.
+                Visit Abhinav Agro Farm to meet our Sahiwal herd, watch the
+                morning Bilona churning, and taste fresh A2 ghee at the farm.
               </p>
             </div>
 
