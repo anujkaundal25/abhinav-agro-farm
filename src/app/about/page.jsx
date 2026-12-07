@@ -8,13 +8,9 @@ import {
   FiHeart,
   FiAward,
   FiCompass,
-  FiUsers,
   FiCheckCircle,
-  FiPhone,
-  FiMail,
   FiMapPin,
   FiArrowRight,
-  FiX,
   FiBookOpen,
   FiShoppingBag,
   FiSmile,
@@ -175,47 +171,87 @@ export default function Page() {
 
       <main>
         {/* Section 1: Hero Section */}
-        <section className="relative bg-[#1c6937] text-white py-20 md:py-28 px-4 sm:px-6 lg:px-8 overflow-hidden">
-          <div
-            className="absolute inset-0 bg-cover bg-center opacity-20"
-            style={{
-              backgroundImage:
-                "url('/image/home-home-page.webp')",
-            }}
-          />
-          <div className="relative max-w-4xl mx-auto text-center">
-            <span className="inline-block px-4 py-1.5 mb-5 text-xs font-semibold tracking-widest uppercase bg-white/15 rounded-full border border-white/25">
-              ABOUT ABHINAV AGRO FARM
-            </span>
-            <h1 className="text-3xl sm:text-5xl font-bold leading-tight mb-6">
-              More Than a Farm: A World of Nature, Learning &amp; Experiences
-            </h1>
-            <p className="text-lg sm:text-xl text-emerald-50 mb-4 leading-relaxed">
-              Welcome to Abhinav Agro Farm in Sahaspur, Dehradun, a unique
-              destination where agriculture, nature, adventure, traditional food,
-              and village hospitality come together.
-            </p>
-            <p className="text-base text-emerald-100/90 mb-8 max-w-2xl mx-auto leading-relaxed">
-              From interactive farming experiences and dairy activities to
-              outdoor adventures, and traditional village living, we bring people
-              closer to nature and the roots of rural life.
-            </p>
-            <div className="inline-block px-6 py-2.5 bg-amber-500 text-stone-950 font-bold tracking-wide rounded-full text-sm sm:text-base mb-8">
-              Farm. Feast. Learn. Explore.
-            </div>
-            <div className="flex flex-wrap justify-center gap-4">
-              <button
-                onClick={() => openModal("visit")}
-                className="px-7 py-3.5 bg-white text-[#1c6937] font-semibold rounded-xl hover:bg-emerald-50 transition flex items-center gap-2 cursor-pointer"
-              >
-                Plan Your Visit <FiArrowRight />
-              </button>
-              <button
-                onClick={() => openModal("contact")}
-                className="px-7 py-3.5 bg-transparent border border-white text-white font-semibold rounded-xl hover:bg-white/10 transition cursor-pointer"
-              >
-                Contact Us
-              </button>
+        <section className="relative bg-[#FAF9F5] text-stone-900 py-14 md:py-20 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-stone-200/80">
+          <div className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#1c6937]/8 blur-3xl" />
+          <div className="pointer-events-none absolute bottom-0 left-1/4 w-80 h-80 rounded-full bg-amber-400/10 blur-3xl" />
+
+          <div className="relative max-w-6xl mx-auto">
+            <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <div className="lg:col-span-7 text-left">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1c6937]/10 text-[#1c6937] text-xs font-bold uppercase tracking-wider mb-5">
+                  <FiMapPin className="text-amber-600 shrink-0" />
+                  <span>About Abhinav Agro Farm · Sahaspur, Dehradun</span>
+                </div>
+
+                <h1 className="display text-5xl text-ink">
+                  More Than a Farm:{" "} <br />
+                  <span className="text-[#1c6937]">
+                    A World of Nature ,
+                  </span>
+                   <br /> Learning &amp; Experiences
+                </h1>
+
+                <p className="text-stone-600 mb-4 leading-relaxed">
+                  Welcome to Abhinav Agro Farm in Sahaspur, Dehradun, a unique
+                  destination where agriculture, nature, adventure, traditional
+                  food, and village hospitality come together.
+                </p>
+
+                <p className="text-stone-600 mb-7 leading-relaxed">
+                  From interactive farming experiences and dairy activities to
+                  outdoor adventures, and traditional village living, we bring
+                  people closer to nature and the roots of rural life.
+                </p>
+
+                <div className="flex flex-wrap items-center gap-4">
+                  <button
+                    onClick={() => openModal("visit")}
+                    className="px-7 py-3.5 bg-[#1c6937] text-white font-semibold rounded-xl hover:bg-[#15522a] transition flex items-center gap-2 cursor-pointer"
+                  >
+                    Plan Your Visit <FiArrowRight />
+                  </button>
+                  <button
+                    onClick={() => openModal("contact")}
+                    className="px-7 py-3.5 bg-white border border-stone-300 text-stone-800 font-semibold rounded-xl hover:border-[#1c6937] hover:text-[#1c6937] transition cursor-pointer"
+                  >
+                    Contact Us
+                  </button>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 relative">
+                <div className="relative rounded-3xl overflow-hidden bg-[#1c6937] p-2.5 shadow-lg border border-stone-200">
+                  <div className="relative rounded-2xl overflow-hidden aspect-[4/4.3]">
+                    <img
+                      src="/image/home-home-page.webp"
+                      alt="Abhinav Agro Farm in Sahaspur, Dehradun"
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-stone-950/75 via-stone-950/15 to-transparent" />
+
+                    <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+                      <span className="px-3 py-1 rounded-full bg-white/95 text-stone-900 text-xs font-bold">
+                        Sahaspur · Dehradun
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-amber-500 text-stone-950 text-xs font-bold">
+                        Agro &amp; Village Life
+                      </span>
+                    </div>
+
+                    <div className="absolute bottom-4 left-4 right-4 bg-white/95 text-stone-900 p-4 rounded-2xl border border-stone-200">
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#1c6937] mb-1">
+                        Hands-On Countryside Living
+                      </p>
+                      <p className="text-sm text-stone-700 leading-relaxed">
+                        Organic fields, dairy &amp; farm produce, traditional
+                        meals, and outdoor recreation under one green canopy.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="hidden sm:block absolute -z-10 -bottom-4 -right-4 w-full h-full rounded-3xl border-2 border-[#1c6937]/25 bg-[#F3F1EA]" />
+              </div>
             </div>
           </div>
         </section>
@@ -531,14 +567,6 @@ export default function Page() {
                         {group.desc}
                       </p>
                     </div>
-                    {/* <button
-                      onClick={() => openModal("visit", group.title)}
-                      className={`text-sm font-semibold hover:underline flex items-center gap-1.5 cursor-pointer ${
-                        isGreenCard ? "text-amber-300" : "text-[#1c6937]"
-                      }`}
-                    >
-                      Plan Group Visit <FiArrowRight />
-                    </button> */}
                   </div>
                 );
               })}

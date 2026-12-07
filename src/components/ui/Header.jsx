@@ -6,10 +6,10 @@ import { FiMenu, FiPhone, FiX } from "react-icons/fi";
 const links = [
   { name: "Home", href: "/#home", id: "home" },
   { name: "Farm Tour", href: "/farm-tour", id: "tour" },
-  { name: "Experiences", href: "/#experiences", id: "experiences" },
+  // { name: "Experiences", href: "/#experiences", id: "experiences" },
   { name: "Our Dairy", href: "/dairy", id: null },
   { name: "Events", href: "/#events", id: "events" },
-  { name: "About Us", href: "#about", id: null },
+  { name: "About Us", href: "/about", id: null },
 ];
 
 export default function Header() {
