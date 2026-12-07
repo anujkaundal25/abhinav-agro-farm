@@ -13,7 +13,7 @@ export default function Events() {
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-[30px]" data-cursor="view">
           <img
-            src="/home/services/weddings.webp"
+            src="/image/home-services-weddings.webp"
             alt="A wedding set up on the farm lawn"
             loading="lazy"
             className="h-[520px] w-full object-cover sm:h-[600px]"

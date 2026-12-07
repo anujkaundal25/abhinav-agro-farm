@@ -86,7 +86,7 @@ export default function Hero() {
       <div id="tour" className="relative mx-auto max-w-[1320px] scroll-mt-24 px-3 pb-6 sm:px-6 lg:px-8">
         <div ref={stageRef} className="map-stage relative overflow-hidden rounded-[28px] bg-ink shadow-[0_40px_80px_-40px_rgba(29,53,39,0.55)]">
           <img
-            src="/home/home-page.webp"
+            src="/image/home-home-page.webp"
             alt="Drone view of Abhinav Agro Farm: dairy sheds, polyhouses, an event lawn, and fields beside the river"
             className="aspect-[4/3] w-full object-cover sm:aspect-[16/9]"
             style={{ objectPosition: "50% 30%" }}

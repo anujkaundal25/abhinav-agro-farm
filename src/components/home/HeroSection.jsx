@@ -43,7 +43,7 @@ export default function HeroSection() {
 
         <div className="w-full">
           <img
-            src="/home/home-page.webp"
+            src="/image/home-home-page.webp"
             alt="Abhinav Agro Farm's organic farm, resort, and outdoor experiences"
             className="block h-auto w-full"
           />

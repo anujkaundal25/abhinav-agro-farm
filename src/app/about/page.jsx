@@ -180,7 +180,7 @@ export default function Page() {
             className="absolute inset-0 bg-cover bg-center opacity-20"
             style={{
               backgroundImage:
-                "url('/home/home-page.webp')",
+                "url('/image/home-home-page.webp')",
             }}
           />
           <div className="relative max-w-4xl mx-auto text-center">
@@ -258,7 +258,7 @@ export default function Page() {
             </div>
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200">
               <img
-                src="/about-page/hii.png"
+                src="/image/about-page-hii.png"
                 alt="Countryside at Abhinav Agro Farm"
                 className="w-full h-[400px] object-cover"
               />
@@ -429,7 +429,7 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200 order-2 md:order-1">
               <img
-                src="/about-page/village-life.webp"
+                src="/image/about-page-village-life.webp"
                 alt="Traditional village life"
                 className="w-full h-[420px] object-cover"
               />

@@ -5,9 +5,9 @@ const groups = [
 ];
 
 const tiles = [
-  { src: "/home/services/organic1.webp", alt: "Farmer planting seedlings in the organic vegetable beds", className: "row-span-2" },
-  { src: "/home/services/yoga1.webp", alt: "Yoga session outdoors at the farm", className: "" },
-  { src: "/home/services/sports1.webp", alt: "Sports on the farm's open grounds", className: "" },
+  { src: "/image/home-services-organic1.webp", alt: "Farmer planting seedlings in the organic vegetable beds", className: "row-span-2" },
+  { src: "/image/home-services-yoga1.webp", alt: "Yoga session outdoors at the farm", className: "" },
+  { src: "/image/home-services-sports1.webp", alt: "Sports on the farm's open grounds", className: "" },
 ];
 
 export default function Groups() {

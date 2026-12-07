@@ -31,7 +31,7 @@ export default function Intro() {
         <div className="grid gap-10 py-20 md:grid-cols-[1fr_1.6fr] md:py-28">
           <div className="flex flex-col justify-end gap-8">
           <img
-            src="/home/about2.webp"
+            src="/image/home-about2.webp"
             alt=""
             aria-hidden="true"
             loading="lazy"

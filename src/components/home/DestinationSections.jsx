@@ -85,19 +85,19 @@ const eventTypes = [
 
 const galleryItems = [
   {
-    src: "/home/about.webp",
+    src: "/image/home-about.webp",
     alt: "Illustrated countryside stay setting from Abhinav Agro Farm artwork",
     label: "Countryside setting",
     className: "sm:row-span-2",
   },
   {
-    src: "/products/1.webp",
+    src: "/image/products-1.webp",
     alt: "Sahiwals Pride A2 Desi Sahiwal Cow Ghee product",
     label: "A2 cow ghee",
     className: "",
   },
   {
-    src: "/products/5.webp",
+    src: "/image/products-5.webp",
     alt: "Sahiwals Pride wood-pressed mustard oil product",
     label: "Mustard oil",
     className: "",
@@ -106,22 +106,22 @@ const galleryItems = [
 
 const featuredProducts = [
   {
-    src: "/products/2.webp",
+    src: "/image/products-2.webp",
     alt: "Sahiwals Pride A2 Desi Sahiwal milk",
     label: "A2 Sahiwal milk",
   },
   {
-    src: "/products/3.webp",
+    src: "/image/products-3.webp",
     alt: "Sahiwals Pride dairy products including milk, ghee, curd, and paneer",
     label: "Farm-fresh dairy",
   },
   {
-    src: "/products/4.webp",
+    src: "/image/products-4.webp",
     alt: "Sahiwals Pride natural honey product",
     label: "Natural honey",
   },
   {
-    src: "/products/6.webp",
+    src: "/image/products-6.webp",
     alt: "Sahiwals Pride natural jaggery",
     label: "Natural jaggery",
   },
@@ -229,7 +229,7 @@ export function VillageLifeSection() {
         <div className="relative">
           <div className="absolute -inset-3 rotate-2 rounded-[2rem] bg-[#1c6937]" />
           <img
-            src="/home/experience.webp"
+            src="/image/home-experience.webp"
             alt="Collage of farm activities and village experiences at Abhinav Agro Farm"
             loading="lazy"
             className="relative aspect-[5/3] w-full rounded-[1.75rem] object-cover shadow-xl border-[2px] border-white"

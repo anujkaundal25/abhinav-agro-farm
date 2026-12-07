@@ -200,10 +200,10 @@ function AboutUs() {
   return (
     <section id="about" className="scroll-mt-24 relative w-full bg-[#faf9f5] py-16 lg:py-24 overflow-hidden">
 
-      {/* Bottom-Right Corner Image (/home/about2.webp) */}
+      {/* Bottom-Right Corner Image (/image/home-about2.webp) */}
       <div className="pointer-events-none absolute bottom-10 right-10 w-56 sm:w-96 lg:w-80 aspect-[800/220] z-10">
         <img
-          src="/home/about2.webp"
+          src="/image/home-about2.webp"
           alt="Abhinav Agro Farm Bottom Corner Highlight"
           className="w-full h-full object-contain"
         />
@@ -212,12 +212,12 @@ function AboutUs() {
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           
-          {/* LEFT COLUMN: Big Image (/home/about.webp) */}
+          {/* LEFT COLUMN: Big Image (/image/home-about.webp) */}
           <div className="lg:col-span-6 relative">
             <div className="relative mx-auto max-w-lg lg:max-w-none">
               <div className="relative aspect-[4/3]">
                 <img
-                  src="/home/new-about.webp"
+                  src="/image/home-new-about.webp"
                   alt="Abhinav Agro Farm in Sahaspur, Dehradun"
                   className="w-full h-full object-contain rounded-xl"
                 />

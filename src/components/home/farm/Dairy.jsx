@@ -7,12 +7,12 @@ const steps = [
 ];
 
 const products = [
-  { src: "/products/1.webp", name: "A2 cow ghee" },
-  { src: "/products/2.webp", name: "A2 Sahiwal milk" },
-  { src: "/products/3.webp", name: "Curd, paneer & butter" },
-  { src: "/products/4.webp", name: "Natural honey" },
-  { src: "/products/5.webp", name: "Mustard oil" },
-  { src: "/products/6.webp", name: "Jaggery" },
+  { src: "/image/products-1.webp", name: "A2 cow ghee" },
+  { src: "/image/products-2.webp", name: "A2 Sahiwal milk" },
+  { src: "/image/products-3.webp", name: "Curd, paneer & butter" },
+  { src: "/image/products-4.webp", name: "Natural honey" },
+  { src: "/image/products-5.webp", name: "Mustard oil" },
+  { src: "/image/products-6.webp", name: "Jaggery" },
 ];
 
 export default function Dairy() {

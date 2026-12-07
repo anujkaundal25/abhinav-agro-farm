@@ -47,7 +47,7 @@ const processSteps = [
     text: "Our indigenous Sahiwal cows are raised with attentive feeding, clean surroundings, and everyday care.",
     icon: GiCow,
     highlight: "100% Purebred Indigenous Herd",
-    image: "/ghee-journey/1.webp",
+    image: "/image/ghee-journey-1.webp",
   },
   {
     number: "02",
@@ -56,7 +56,7 @@ const processSteps = [
     text: "Milk is collected hygienically, filtered, and quality-checked before it enters our milk unit.",
     icon: FiDroplet,
     highlight: "Zero Preservatives or Additives",
-    image: "/ghee-journey/2.webp",
+    image: "/image/ghee-journey-2.webp",
   },
   {
     number: "03",
@@ -65,7 +65,7 @@ const processSteps = [
     text: "Fresh milk is traditionally set into curd in clay pots, preserving its naturally rich taste.",
     icon: GiClayBrick,
     highlight: "Curd Cultured in Traditional Clay Pots",
-    image: "/ghee-journey/3.webp",
+    image: "/image/ghee-journey-3.webp",
   },
   {
     number: "04",
@@ -74,7 +74,7 @@ const processSteps = [
     text: "The curd is churned slowly to separate fresh butter, just as it is done in traditional homes.",
     icon: GiButter,
     highlight: "Traditional Two-Way Bilona Churning",
-    image: "/ghee-journey/4.webp",
+    image: "/image/ghee-journey-4.webp",
   },
   {
     number: "05",
@@ -83,43 +83,43 @@ const processSteps = [
     text: "Butter is gently clarified and filtered, then packed as aromatic A2 cow ghee under the Sahiwals Pride brand.",
     icon: FiSun,
     highlight: "Rich, Golden, Grainy Texture",
-    image: "/ghee-journey/5.webp",
+    image: "/image/ghee-journey-5.webp",
   },
 ];
 
 const products = [
   {
-    src: "/products/1.webp",
+    src: "/image/products-1.webp",
     name: "A2 cow ghee",
     detail: "Slowly clarified",
     tag: "Flagship Craft",
   },
   {
-    src: "/products/2.webp",
+    src: "/image/products-2.webp",
     name: "A2 Sahiwal milk",
     detail: "Fresh from the farm",
     tag: "Daily Harvest",
   },
   {
-    src: "/products/3.webp",
+    src: "/image/products-3.webp",
     name: "Curd, paneer & butter",
     detail: "Traditional dairy",
     tag: "Artisanal",
   },
   {
-    src: "/products/4.webp",
+    src: "/image/products-4.webp",
     name: "Natural honey",
     detail: "Raw and pure",
     tag: "Farm Pantry",
   },
   {
-    src: "/products/5.webp",
+    src: "/image/products-5.webp",
     name: "Mustard oil",
     detail: "Wood-pressed",
     tag: "Cold-Pressed",
   },
   {
-    src: "/products/6.webp",
+    src: "/image/products-6.webp",
     name: "Jaggery",
     detail: "Naturally made",
     tag: "Chemical-Free",
@@ -135,7 +135,7 @@ export function DairyHero() {
       {/* Full-bleed Background Image */}
       <div
         className="absolute inset-0 bg-cover bg-right bg-no-repeat lg:bg-[position:right_center]"
-        style={{ backgroundImage: "url('/dairy.webp')" }}
+        style={{ backgroundImage: "url('/image/dairy.webp')" }}
         aria-hidden="true"
       />
 

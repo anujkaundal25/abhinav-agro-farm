@@ -31,7 +31,7 @@ const farmStops = [
       "Walk along raised composted beds watered by foothill channels. Taste fresh herbs and see natural pest management up close.",
     bestTime: "8:30 AM – 10:30 AM",
     duration: "25 mins",
-    image: "/home/services/organic.webp",
+    image: "/image/home-services-organic.webp",
     alt: "Organic vegetable beds at the farm",
     coords: { x: 20, y: 28 },
   },
@@ -44,7 +44,7 @@ const farmStops = [
       "Meet our gentle indigenous Sahiwal cows, inspect the fodder preparation unit, and learn how pure A2 milk is harvested cleanly.",
     bestTime: "9:00 AM – 11:00 AM",
     duration: "30 mins",
-    image: "/agriculture/9.webp",
+    image: "/image/agriculture-9.webp",
     alt: "Dairy farming at Abhinav Agro Farm",
     coords: { x: 52, y: 20 },
   },
@@ -57,7 +57,7 @@ const farmStops = [
       "Observe aeration ripples across the freshwater pond and understand how nutrient-rich pond water supports surrounding orchards.",
     bestTime: "10:00 AM – 12:00 PM",
     duration: "20 mins",
-    image: "/agriculture/3.webp",
+    image: "/image/agriculture-3.webp",
     alt: "Fish farming and pond life",
     coords: { x: 80, y: 34 },
   },
@@ -70,7 +70,7 @@ const farmStops = [
       "Step inside temperature-regulated dark rooms to see mycelium fruiting blocks and delicate hand-harvesting techniques.",
     bestTime: "11:00 AM – 2:00 PM",
     duration: "20 mins",
-    image: "/agriculture/1.webp",
+    image: "/image/agriculture-1.webp",
     alt: "Mushroom cultivation",
     coords: { x: 72, y: 68 },
   },
@@ -83,7 +83,7 @@ const farmStops = [
       "Follow the tractor tracks between multi-crop plots, spotting pollinators, border marigolds, and seasonal grains in rotation.",
     bestTime: "3:30 PM – 5:00 PM",
     duration: "30 mins",
-    image: "/agriculture/4.webp",
+    image: "/image/agriculture-4.webp",
     alt: "Seasonal crops growing in the fields",
     coords: { x: 42, y: 76 },
   },
@@ -96,7 +96,7 @@ const farmStops = [
       "Unwind on the open green lawns with traditional outdoor games, shaded seating, and clear views toward the Shivalik ridges.",
     bestTime: "4:00 PM – Sunset",
     duration: "45 mins",
-    image: "/home/services/sports.webp",
+    image: "/image/home-services-sports.webp",
     alt: "Open green grounds for outdoor activities",
     coords: { x: 18, y: 64 },
   },
@@ -224,7 +224,7 @@ export default function FarmTourPage() {
                 <div className="relative overflow-hidden rounded-t-[160px] rounded-b-[28px] border border-limewash/15 bg-[#2a4a37] p-2.5 shadow-2xl">
                   <div className="relative overflow-hidden rounded-t-[150px] rounded-b-[20px]">
                     <img
-                      src="/home/home-page.webp"
+                      src="/image/home-home-page.webp"
                       alt="Aerial view of Abhinav Agro Farm and its fields"
                       fetchPriority="high"
                       className="aspect-[4/3] w-full object-cover sm:aspect-[16/11]"
