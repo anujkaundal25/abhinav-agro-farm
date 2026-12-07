@@ -54,9 +54,9 @@ export default function GalleryPage() {
                 A little closer to nature
               </p>
               <h1 className="hero-display mt-4 text-5xl sm:text-6xl lg:text-7xl">
-                Moments from the farm
+                Moments from <br /> <span className="text-mustard"> the farm</span>
               </h1>
-              <p className="mt-4 max-w-xl text-base leading-relaxed text-limewash/75 sm:text-lg">
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-limewash/75 sm:text-lg border-l-3 border-mustard pl-4">
                 A glimpse of the open spaces, everyday farm life, and memories
                 made at Abhinav Agro Farm.
               </p>

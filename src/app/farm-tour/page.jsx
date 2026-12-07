@@ -184,7 +184,7 @@ export default function FarmTourPage() {
                   Come see where <span className="text-mustard">farm life</span> begins.
                 </h1>
 
-                <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-limewash/80">
+                <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-limewash/80 border-l-3 border-mustard pl-4">
                   Follow the path from the fields to the dairy, meet the life
                   and work behind your food, and enjoy a slower day in the
                   countryside.

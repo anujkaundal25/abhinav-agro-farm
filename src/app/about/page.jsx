@@ -190,18 +190,17 @@ export default function Page() {
                   <br /> Learning &amp; Experiences
                 </h1>
 
-                <p className="text-stone-600 mb-4 mt-4 leading-relaxed">
+                  <p className="text-stone-600 mb-4 mt-4 leading-relaxed border-l-3 border-[#1c6937] pl-4">
                   Welcome to Abhinav Agro Farm in Sahaspur, Dehradun, a unique
                   destination where agriculture, nature, adventure, traditional
                   food, and village hospitality come together.
                 </p>
 
-                <p className="text-stone-600 mb-7 leading-relaxed">
+                {/* <p className="text-stone-600 mb-7 leading-relaxed">
                   From interactive farming experiences and dairy activities to
                   outdoor adventures, and traditional village living, we bring
                   people closer to nature and the roots of rural life.
-                </p>
-
+                </p> */}
                 <div className="flex flex-wrap items-center gap-4">
                   <button
                     onClick={() => openModal("visit")}

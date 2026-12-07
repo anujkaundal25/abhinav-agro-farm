@@ -94,7 +94,7 @@ export default function ContactPage() {
               </div>
 
               <div className="max-w-md lg:pb-2">
-                <p className="text-base leading-relaxed text-limewash/75 sm:text-lg">
+                <p className="text-base leading-relaxed text-limewash/75 sm:text-lg border-l-3 border-mustard pl-4">
                   Whether you’re organizing a relaxed family outing, an
                   educational school trip, or a private celebration under the
                   trees, our team is ready to help craft your visit.

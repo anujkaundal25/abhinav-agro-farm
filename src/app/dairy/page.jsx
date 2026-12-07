@@ -195,7 +195,7 @@ export function DairyHero() {
           </h1>
 
           {/* Lead Copy */}
-          <p className="mt-4 max-w-[44ch] text-sm leading-relaxed text-[#243829] sm:text-base xl:mt-5">
+          <p className="mt-4 max-w-[44ch] text-sm leading-relaxed text-[#243829] sm:text-base xl:mt-5 border-l-3 border-[#1c6937] pl-4">
             Meet our indigenous Sahiwal herd and follow an unhurried, five-step
             craft &mdash; transforming nourishing milk into golden, aromatic A2
             ghee.
