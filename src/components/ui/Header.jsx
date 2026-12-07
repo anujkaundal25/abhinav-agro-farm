@@ -4,11 +4,12 @@ import { useEffect, useState } from "react";
 import { FiMenu, FiPhone, FiX } from "react-icons/fi";
 
 const links = [
-  { name: "Home", href: "/#home", id: "home" },
+  { name: "Home", href: "/", id: "home" },
   { name: "About Us", href: "/about", id: null },
   { name: "Farm Tour", href: "/farm-tour", id: "tour" },
   { name: "Our Dairy", href: "/dairy", id: null },
-  { name: "Gallery", href: "#gallery", id: "gallery" },
+  { name: "Gallery", href: "#gallery", id: null },
+  { name: "Contact", href: "#contact", id: null },
 ];
 
 export default function Header() {
@@ -93,7 +94,7 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <div className="hidden items-center gap-3 sm:flex">
             <a
-              href="/contact"
+              href="#contact"
               className="rounded-full border border-ink/80 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-limewash"
             >
               Plan a Visit

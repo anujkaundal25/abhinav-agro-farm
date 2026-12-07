@@ -1,12 +1,12 @@
 import Contours from "@/components/ui/Contours";
 
 const explore = [
+  { label: "Home", href: "/#home" },
+  { label: "About Us", href: "/about" },
   { label: "Farm Tour", href: "/farm-tour" },
-  { label: "Agriculture in Many Forms", href: "/#life-forms" },
-  { label: "Experiences", href: "/#experiences" },
-  { label: "Our Dairy", href: "#dairy" },
-  { label: "Events & Weddings", href: "/#events" },
-  { label: "About Us", href: "#about" },
+  { label: "Our Dairy", href: "/dairy" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "Contact", href: "#contact" },
 ];
 
 const phones = [

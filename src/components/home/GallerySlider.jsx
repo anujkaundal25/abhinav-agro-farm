@@ -88,7 +88,7 @@ export default function GallerySlider() {
           </div>
 
           <a
-            href="/gallery"
+            href="#gallery"
             className="inline-flex shrink-0 items-center gap-2 rounded-full bg-mustard px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-limewash"
           >
             View gallery
