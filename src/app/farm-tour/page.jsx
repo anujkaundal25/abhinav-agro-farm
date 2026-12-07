@@ -96,7 +96,7 @@ const farmStops = [
       "Unwind on the open green lawns with traditional outdoor games, shaded seating, and clear views toward the Shivalik ridges.",
     bestTime: "4:00 PM – Sunset",
     duration: "45 mins",
-    image: "/image/home-services-sports.webp",
+    image: "/image/Open-air-farm-life.webp",
     alt: "Open green grounds for outdoor activities",
     coords: { x: 18, y: 64 },
   },
