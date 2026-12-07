@@ -68,16 +68,6 @@ export default function FarmTourPage() {
         <section id="tour" className="relative overflow-hidden bg-ink text-limewash">
           <div className="mx-auto grid max-w-[1320px] gap-10 px-5 py-14 sm:px-6 sm:py-20 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:px-8 lg:py-24">
             <div>
-              <a
-                href="/"
-                className="text-sm font-medium text-limewash/65 transition-colors hover:text-limewash"
-              >
-                Home <span aria-hidden="true">/</span> Farm Tour
-              </a>
-              <p className="mt-8 inline-flex items-center gap-2 rounded-full bg-limewash/10 px-4 py-2 text-sm text-limewash/85 ring-1 ring-limewash/15">
-                <FiMapPin aria-hidden="true" className="h-4 w-4 text-mustard" />
-                Sahaspur, Dehradun
-              </p>
               <h1 className="display mt-6 max-w-[11ch] text-[clamp(3.4rem,8vw,7rem)]">
                 Come see where farm life begins.
               </h1>
