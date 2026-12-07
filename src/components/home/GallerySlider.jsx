@@ -88,7 +88,7 @@ export default function GallerySlider() {
           </div>
 
           <a
-            href="/gallery"
+            href="/gallery#gallery"
             className="inline-flex shrink-0 items-center gap-2 rounded-full bg-mustard px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-limewash"
           >
             View gallery
@@ -115,13 +115,19 @@ export default function GallerySlider() {
               data-slide
               className="w-[46%] shrink-0 overflow-hidden rounded-2xl bg-limewash sm:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]"
             >
-              <img
-                src={`/gallery/${imageNumber}.jpeg`}
-                alt={`Abhinav Agro Farm gallery photograph ${imageNumber}`}
-                loading="eager"
-                decoding="async"
-                className="h-[190px] w-full object-cover sm:h-[210px] lg:h-[220px]"
-              />
+              <a
+                href="/gallery#gallery"
+                aria-label={`View gallery photo ${imageNumber}`}
+                className="block focus-visible:outline-4 focus-visible:outline-offset-[-4px] focus-visible:outline-mustard"
+              >
+                <img
+                  src={`/gallery/${imageNumber}.jpeg`}
+                  alt={`Abhinav Agro Farm gallery photograph ${imageNumber}`}
+                  loading="eager"
+                  decoding="async"
+                  className="h-[190px] w-full object-cover transition-transform duration-500 hover:scale-[1.03] sm:h-[210px] lg:h-[220px]"
+                />
+              </a>
             </figure>
           ))}
         </div>
