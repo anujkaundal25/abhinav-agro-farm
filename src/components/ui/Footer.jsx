@@ -5,7 +5,7 @@ const explore = [
   { label: "About Us", href: "/about" },
   { label: "Farm Tour", href: "/farm-tour" },
   { label: "Our Dairy", href: "/dairy" },
-  { label: "Gallery", href: "#gallery" },
+  { label: "Gallery", href: "/gallery" },
 ];
 
 const phones = [
