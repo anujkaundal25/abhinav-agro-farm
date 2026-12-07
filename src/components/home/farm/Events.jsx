@@ -21,7 +21,7 @@ export default function Events() {
           <div className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/45 to-transparent" />
           <div data-dark className="absolute inset-0 flex flex-col justify-end p-7 text-limewash sm:p-12">
             <h2 className="display max-w-[12ch] text-[clamp(2.6rem,6vw,5rem)]">
-              Celebrate under open sky.
+              Celebrate Under the Open Sky.
             </h2>
             <p className="mt-4 max-w-[44ch] text-lg leading-relaxed text-limewash/85">
               Enjoy a wide lawn, views of the hills, and farm food on the table.

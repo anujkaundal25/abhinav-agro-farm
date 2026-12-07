@@ -1,12 +1,12 @@
 import Contours from "@/components/ui/Contours";
 
 const explore = [
-  { label: "Farm tour", href: "/#tour" },
-  { label: "Agriculture in life forms", href: "/#life-forms" },
+  { label: "Farm Tour", href: "/#tour" },
+  { label: "Agriculture in Many Forms", href: "/#life-forms" },
   { label: "Experiences", href: "/#experiences" },
-  { label: "Our dairy", href: "#dairy" },
-  { label: "Events & weddings", href: "/#events" },
-  { label: "About us", href: "#about" },
+  { label: "Our Dairy", href: "#dairy" },
+  { label: "Events & Weddings", href: "/#events" },
+  { label: "About Us", href: "#about" },
 ];
 
 const phones = [
@@ -45,7 +45,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold text-mustard">Reach us</h2>
+            <h2 className="text-sm font-semibold text-mustard">Reach Us</h2>
             <address className="mt-4 space-y-2.5 not-italic">
               <p className="text-limewash/80">Sahaspur, Dehradun, Uttarakhand</p>
               {phones.map((phone) => (
@@ -68,7 +68,7 @@ export default function Footer() {
         </p>
         <div className="flex flex-col gap-2 border-t border-limewash/15 py-6 text-sm text-limewash/55 sm:flex-row sm:justify-between">
           <p>© Abhinav Agro Farm. All rights reserved.</p>
-          <p>Home of Sahiwals Pride A2 dairy products</p>
+          <p>Home of Sahiwals Pride A2 Dairy Products</p>
         </div>
       </div>
     </footer>

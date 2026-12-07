@@ -49,8 +49,8 @@ const agriculturalActivities = [
   },
   {
     icon: LuBug,
-    title: "Honey bee farming",
-    description: "Explore beekeeping, pollination, and how honey is produced.",
+    title: "Beekeeping",
+    description: "Explore beekeeping, pollination, and honey production.",
   },
   {
     icon: LuEgg,
@@ -155,7 +155,7 @@ export function AgricultureSection() {
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Our signature concept"
-          title="Agriculture in Life Forms"
+          title="Agriculture in Many Forms"
           description="Discover. Experience. Learn. Grow. Experience the fascinating world of agriculture, where plants, animals, water, soil, and nature work together to sustain life."
           centered
         />

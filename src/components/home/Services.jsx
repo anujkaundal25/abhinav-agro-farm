@@ -15,7 +15,7 @@ import {
 function Products() {
   const services = [
     {
-      name: 'Agriculture in Life Forms',
+      name: 'Agriculture in Many Forms',
       icon: LuSprout,
       href: '#agriculture',
     },

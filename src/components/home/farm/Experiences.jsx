@@ -7,7 +7,7 @@ const experiences = [
     id: "organic-farm",
     title: "Organic farm",
     image: "/home/services/organic.webp",
-    text: "Walk through chemical-free fields, seasonal beds and fertile Sahaspur soil farmed the slow way.",
+    text: "Walk through chemical-free fields, seasonal beds, and fertile Sahaspur soil tended with care.",
     points: ["Chemical-free crops", "Seasonal produce", "Guided walks"],
   },
   {
@@ -22,7 +22,7 @@ const experiences = [
     title: "Swimming & rain dance",
     image: "/home/services/pool.webp",
     text: "Cool off in the outdoor pool, then enjoy the rain dance between farm activities.",
-    points: ["Outdoor pool", "Rain dance arena", "Kids' play area"],
+    points: ["Outdoor pool", "Rain dance arena", "Children's play area"],
   },
   {
     id: "yoga-retreats",
@@ -42,7 +42,7 @@ const experiences = [
     id: "parties",
     title: "Parties & birthdays",
     image: "/home/services/parties.webp",
-    text: "Celebrate birthdays, reunions, and get-togethers on the lawn with village food, tractor rides, and games for the kids.",
+    text: "Celebrate birthdays, reunions, and get-togethers on the lawn with village food, tractor rides, and games for children.",
     points: ["Private lawn setups", "Village food menus", "Tractor and horse rides"],
   },
 ];

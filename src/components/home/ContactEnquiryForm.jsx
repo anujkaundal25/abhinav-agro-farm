@@ -7,12 +7,12 @@ export default function ContactEnquiryForm() {
     event.preventDefault();
 
     const formData = new FormData(event.currentTarget);
-    const subject = `Abhinav Agro Farm enquiry: ${formData.get("enquiryType")}`;
+    const subject = `Abhinav Agro Farm Enquiry: ${formData.get("enquiryType")}`;
     const body = [
       `Name: ${formData.get("name")}`,
       `Email: ${formData.get("email")}`,
       `Phone: ${formData.get("phone") || "Not provided"}`,
-      `Enquiry type: ${formData.get("enquiryType")}`,
+      `Enquiry Type: ${formData.get("enquiryType")}`,
       "",
       "Message:",
       formData.get("message"),
@@ -26,7 +26,7 @@ export default function ContactEnquiryForm() {
       onSubmit={handleSubmit}
       className="self-start rounded-[28px] bg-paper p-6 shadow-[0_30px_60px_-40px_rgba(29,53,39,0.5)] sm:p-9"
     >
-      <h3 className="display text-3xl text-ink">Send an enquiry</h3>
+      <h3 className="display text-3xl text-ink">Send an Enquiry</h3>
       <p className="mt-2 text-sm leading-relaxed text-ink/65">
         Share a few details and your email app will open with a prepared message.
       </p>
@@ -64,17 +64,17 @@ export default function ContactEnquiryForm() {
           What are you interested in?
           <select
             name="enquiryType"
-            defaultValue="Farm day visit"
+            defaultValue="Farm Day Visit"
             className="mt-1.5 w-full rounded-xl border border-ink/20 bg-limewash/50 px-3 py-2.5 font-normal outline-none transition focus:border-ink focus:ring-2 focus:ring-mustard/60"
           >
-            <option>Farm day visit</option>
-            <option>Agricultural learning visit</option>
-            <option>Yoga or wellness retreat</option>
-            <option>Party or private event</option>
-            <option>Wedding or ceremony</option>
-            <option>Corporate group</option>
-            <option>Accommodation or farm stay</option>
-            <option>Farm products</option>
+              <option>Farm Day Visit</option>
+              <option>Agricultural Learning Visit</option>
+              <option>Yoga or Wellness Retreat</option>
+              <option>Party or Private Event</option>
+              <option>Wedding or Ceremony</option>
+              <option>Corporate Group</option>
+              <option>Accommodation or Farm Stay</option>
+              <option>Farm Products</option>
             <option>Other</option>
           </select>
         </label>
@@ -93,7 +93,7 @@ export default function ContactEnquiryForm() {
         type="submit"
         className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-7 py-3.5 font-semibold text-limewash transition-colors hover:bg-[#2a4a37]"
       >
-        Prepare email enquiry
+        Prepare Email Enquiry
         <FiArrowUpRight aria-hidden="true" className="h-4 w-4" />
       </button>
       <p className="mt-3 text-xs text-ink/55">

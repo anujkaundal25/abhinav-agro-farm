@@ -60,7 +60,7 @@ function AboutUs() {
             'Shooting Range for civilians and practice',
             'Swimming pool',
             'Yoga sessions',
-            'Rain dance and kids play',
+            'Rain dance and children’s play',
           ],
         },
       ],
@@ -85,7 +85,7 @@ function AboutUs() {
           heading: 'FRESH FARM PRODUCTS',
           items: [
             'Seasonal fruits and vegetables',
-            'A2 and Premium Cow Ghee',
+            'A2 and premium cow ghee',
             'Natural Honey',
             'Naturally grown Guava',
             'Pulses, Turmeric & Mustard Oil',
@@ -109,9 +109,9 @@ function AboutUs() {
       title: 'Milk Processing Unit',
       items: [
         'Handles fresh farm milk with a focus on quality, hygiene, freshness and safe processing.',
-        'Fresh milk is filtered and quality checked before chilling.',
+        'Fresh milk is filtered and quality-checked before chilling.',
         'The facility supports the farm’s A2 Cow Ghee production.',
-        'In-house Production: A2 and Premium Cow Ghee, Fresh Curd, Malai Paneer, Cow Butter, Milk, Whey Beverages and Yoghurt.',
+        'In-house production: A2 and premium cow ghee, fresh curd, malai paneer, cow butter, milk, whey beverages, and yoghurt.',
       ],
     },
     {
@@ -178,7 +178,7 @@ function AboutUs() {
     },
     {
       num: '11',
-      title: 'Kids Play & Knowledge Sharing',
+      title: 'Children’s Play & Knowledge Sharing',
       items: [
         'Safe and enjoyable space encouraging creativity, confidence, coordination, communication and teamwork.',
         'Experiential learning in dairy farming, organic agriculture, A2 Cow Ghee & milk processing, fisheries, mushroom farming, fruits & vegetables.',

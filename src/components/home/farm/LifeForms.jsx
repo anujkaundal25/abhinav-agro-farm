@@ -3,14 +3,14 @@
 import { useRef, useState } from "react";
 
 const units = [
-  { title: "Mushroom farming", kind: "Crops", text: "Growing rooms, conditions and harvesting." },
-  { title: "Dairy farming", kind: "Animals", text: "Cattle care, feeding, milking and dairy management." },
-  { title: "Fisheries", kind: "Water", text: "Pond management and how fish are raised." },
-  { title: "Vegetable farming", kind: "Crops", text: "Seasonal beds and natural growing practices." },
-  { title: "Mustard farming", kind: "Crops", text: "The crop cycle from sowing to oil." },
-  { title: "Honey bee farming", kind: "Insects", text: "Beekeeping, pollination and how honey is made." },
-  { title: "Poultry farming", kind: "Animals", text: "Bird care, farm routines and egg production." },
-  { title: "Goat farming", kind: "Animals", text: "Breeds, feeding and everyday animal husbandry." },
+  { title: "Mushroom Farming", kind: "Crops", text: "Growing rooms, cultivation conditions, and harvesting." },
+  { title: "Dairy Farming", kind: "Animals", text: "Cattle care, feeding, milking, and dairy management." },
+  { title: "Fisheries", kind: "Water", text: "Pond management and fish-rearing methods." },
+  { title: "Vegetable Farming", kind: "Crops", text: "Seasonal beds and natural growing practices." },
+  { title: "Mustard Farming", kind: "Crops", text: "The crop cycle from sowing to oil production." },
+  { title: "Beekeeping", kind: "Insects", text: "Beekeeping, pollination, and honey production." },
+  { title: "Poultry Farming", kind: "Animals", text: "Bird care, daily farm routines, and egg production." },
+  { title: "Goat Farming", kind: "Animals", text: "Breeds, feeding, and everyday animal husbandry." },
 ];
 
 export default function LifeForms() {
@@ -32,7 +32,7 @@ export default function LifeForms() {
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
         <div className="grid gap-6 md:grid-cols-[1.2fr_1fr] md:items-end">
           <h2 className="display text-[clamp(2.8rem,6vw,5.5rem)] text-ink">
-            Agriculture in life forms
+            Agriculture in Many Forms
           </h2>
           <p className="max-w-[46ch] text-lg leading-relaxed text-ink/70">
             Plants, animals, water, and soil work together here. Each unit is

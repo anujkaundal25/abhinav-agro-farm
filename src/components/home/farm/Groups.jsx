@@ -1,7 +1,7 @@
 const groups = [
-  { who: "Schools and colleges", what: "Hands-on agriculture lessons across crops, animals, water, and soil." },
+  { who: "Schools and Colleges", what: "Hands-on agriculture lessons across crops, animals, water, and soil." },
   { who: "Families", what: "Tractor and horse rides, village food, and a dip in the pool." },
-  { who: "Teams and clubs", what: "Open grounds for cricket and football, yoga mornings, and group picnics." },
+  { who: "Teams and Clubs", what: "Open grounds for cricket and football, yoga mornings, and group picnics." },
 ];
 
 const tiles = [
@@ -15,7 +15,7 @@ export default function Groups() {
     <section className="bg-limewash py-20 md:py-28">
       <div className="mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-6 lg:grid-cols-[1fr_1.25fr] lg:items-end lg:px-8">
         <div>
-          <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">Bring your people.</h2>
+          <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">Bring Your People Together.</h2>
           <dl className="mt-10 space-y-6">
             {groups.map((group) => (
               <div key={group.who} className="border-l-2 border-mustard pl-5">

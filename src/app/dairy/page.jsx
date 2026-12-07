@@ -27,7 +27,7 @@ const trustHighlights = [
   },
   {
     icon: GiButter,
-    label: "Churned with a wooden bilona",
+    label: "Churned with a Wooden Bilona",
   },
   {
     icon: LuLeaf,
@@ -44,7 +44,7 @@ const processSteps = [
     number: "01",
     title: "Meet the herd",
     subtitle: "Indigenous Sahiwal Care",
-    text: "Our indigenous Sahiwal cows are raised with attentive feeding, clean surroundings and everyday care.",
+    text: "Our indigenous Sahiwal cows are raised with attentive feeding, clean surroundings, and everyday care.",
     icon: GiCow,
     highlight: "100% Purebred Indigenous Herd",
     image: "/ghee-journey/1.webp",
@@ -62,9 +62,9 @@ const processSteps = [
     number: "03",
     title: "Set the curd",
     subtitle: "Earthenware Fermentation",
-    text: "Fresh milk is traditionally set into curd in clay pots, preserving a naturally rich taste.",
+    text: "Fresh milk is traditionally set into curd in clay pots, preserving its naturally rich taste.",
     icon: GiClayBrick,
-    highlight: "Curd cultured in traditional clay pots",
+    highlight: "Curd Cultured in Traditional Clay Pots",
     image: "/ghee-journey/3.webp",
   },
   {
@@ -73,7 +73,7 @@ const processSteps = [
     subtitle: "Slow Wooden Bilona",
     text: "The curd is churned slowly to separate fresh butter, just as it is done in traditional homes.",
     icon: GiButter,
-    highlight: "Traditional two-way Bilona churning",
+    highlight: "Traditional Two-Way Bilona Churning",
     image: "/ghee-journey/4.webp",
   },
   {
@@ -82,7 +82,7 @@ const processSteps = [
     subtitle: "Gentle Clarification",
     text: "Butter is gently clarified and filtered, then packed as aromatic A2 cow ghee under the Sahiwals Pride brand.",
     icon: FiSun,
-    highlight: "Rich, golden danedar texture",
+    highlight: "Rich, Golden, Grainy Texture",
     image: "/ghee-journey/5.webp",
   },
 ];
@@ -242,7 +242,7 @@ export function DairyHero() {
                 30 L
               </p>
               <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
-                Milk used to make ghee
+                Milk Used to Make Ghee
               </p>
             </div>
 
@@ -254,7 +254,7 @@ export function DairyHero() {
                 100%
               </p>
               <p className="mt-1 text-[11px] font-medium text-[#3b4f40] sm:text-xs">
-                Made using the Bilona method
+                Made Using the Bilona Method
               </p>
             </div>
           </div>

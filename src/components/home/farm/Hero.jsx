@@ -7,12 +7,12 @@ import Contours from "@/components/ui/Contours";
 // Positions are percentages of the drone photo as cropped below
 // (16:9, object-position center 30%).
 const spots = [
-  { id: "river", label: "Riverbank", note: "Tractor rides run out towards the river.", x: 69, y: 13 },
+  { id: "river", label: "Riverbank", note: "Tractor rides head toward the river.", x: 69, y: 13 },
   { id: "fields-west", label: "Crop fields", note: "Seasonal vegetables, mustard and pulses.", x: 11, y: 34 },
   { id: "dairy", label: "Dairy sheds", note: "Home of our Sahiwal cows and the milk unit.", x: 60, y: 46 },
   { id: "pond", label: "Fish pond", note: "See how pond fisheries are managed.", x: 80, y: 42 },
   { id: "poly", label: "Polyhouses", note: "Mushrooms and protected vegetable beds.", x: 40, y: 59 },
-  { id: "lawn", label: "Event lawn", note: "Open lawn for weddings, parties and games.", x: 66, y: 75 },
+  { id: "lawn", label: "Event Lawn", note: "Open lawn for weddings, parties, and games.", x: 66, y: 75 },
   { id: "fields-east", label: "Ploughed fields", note: "Walk the furrows between sowings.", x: 87, y: 84 },
 ];
 

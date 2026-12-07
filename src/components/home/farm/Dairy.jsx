@@ -1,9 +1,9 @@
 const steps = [
-  { name: "Sahiwal cow", text: "Indigenous cows raised on the farm, plus milk from small local farmers." },
-  { name: "Fresh milk", text: "Filtered, quality checked and chilled in our milk unit." },
+  { name: "Sahiwal Cow", text: "Indigenous cows raised on the farm, plus milk from small local farmers." },
+  { name: "Fresh Milk", text: "Filtered, quality-checked, and chilled in our milk unit." },
   { name: "Curd", text: "Set the traditional way, in clay pots." },
   { name: "Butter", text: "Churned from the curd to separate fresh butter." },
-  { name: "A2 ghee", text: "Slowly heated and clarified, then filtered and packed." },
+  { name: "A2 Ghee", text: "Slowly heated and clarified, then filtered and packed." },
 ];
 
 const products = [
@@ -21,7 +21,7 @@ export default function Dairy() {
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
         <div className="grid gap-6 md:grid-cols-[1.2fr_1fr] md:items-end">
           <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">
-            From our cows to your kitchen.
+            From Our Cows to Your Kitchen
           </h2>
           <p className="max-w-[46ch] text-lg leading-relaxed text-ink/70">
             Our dairy brand, Sahiwals Pride, makes A2 ghee by hand in five steps.
@@ -52,7 +52,7 @@ export default function Dairy() {
                   src={product.src}
                   alt={`Sahiwals Pride ${product.name}`}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                  className="h-full w-full object-contain p-3 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                 />
               </div>
               <p className="mt-3 font-medium text-ink">{product.name}</p>
@@ -64,7 +64,7 @@ export default function Dairy() {
           href="#visit"
           className="mt-10 inline-block font-semibold text-ink underline decoration-mustard decoration-2 underline-offset-[6px] hover:decoration-ink"
         >
-          Ask about buying farm products
+          Ask About Buying Farm Products
         </a>
       </div>
     </section>

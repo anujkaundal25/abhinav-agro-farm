@@ -46,9 +46,10 @@ export default function Intro() {
           </ul>
           </div>
           <p className="max-w-[34ch] text-[clamp(1.6rem,3vw,2.5rem)] font-medium leading-[1.2] tracking-[-0.01em] text-ink">
-            We are a working dairy and organic farm that opens its gates to
-            families, schools, and celebrations. Much of what you eat here,
-            from the ghee to the vegetables, comes from this land.
+            We are a working dairy and organic farm that welcomes families,
+            school groups, and visitors for special celebrations. Much of what
+            you enjoy here, from fresh vegetables to farm-made ghee, comes
+            straight from our farm.
           </p>
         </div>
       </div>

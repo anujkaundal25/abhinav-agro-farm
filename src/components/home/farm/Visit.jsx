@@ -15,7 +15,7 @@ export default function Visit() {
       <Contours className="pointer-events-none absolute inset-0 h-full w-full text-ink/[0.08]" />
       <div className="relative mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-6 lg:grid-cols-[1fr_1.15fr] lg:px-8">
         <div>
-          <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">Plan your visit.</h2>
+          <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">Plan Your Visit</h2>
           <p className="mt-5 max-w-[42ch] text-lg leading-relaxed text-ink/75">
             Tell us who is coming and what you would like to do. We will reply
             with timings, prices, and what to bring.

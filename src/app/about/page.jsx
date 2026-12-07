@@ -188,10 +188,10 @@ export default function Page() {
               ABOUT ABHINAV AGRO FARM
             </span>
             <h1 className="text-3xl sm:text-5xl font-bold leading-tight mb-6">
-              More Than a Farm. A World of Nature, Learning &amp; Experiences.
+              More Than a Farm: A World of Nature, Learning &amp; Experiences
             </h1>
             <p className="text-lg sm:text-xl text-emerald-50 mb-4 leading-relaxed">
-              Welcome to Abhinav Agro Farm in Sahaspur, Dehradun—a unique
+              Welcome to Abhinav Agro Farm in Sahaspur, Dehradun, a unique
               destination where agriculture, nature, adventure, traditional food,
               and village hospitality come together.
             </p>
@@ -233,7 +233,7 @@ export default function Page() {
               <div className="space-y-4 text-stone-600 leading-relaxed">
                 <p>
                   Abhinav Agro Farm was created with a vision to make
-                  agriculture more than something people simply read or hear
+                  agriculture more than simply something people read or hear
                   about. We believe the best way to understand farming is to
                   experience it firsthand.
                 </p>
@@ -244,7 +244,7 @@ export default function Page() {
                   processing.
                 </p>
                 <p>
-                  Beyond agriculture, we offer visitors an opportunity to enjoy
+                  Beyond agriculture, we offer visitors the opportunity to enjoy
                   countryside living through traditional village food, horse and
                   tractor rides, outdoor sports, swimming, yoga, and recreational
                   activities.
@@ -286,8 +286,8 @@ export default function Page() {
                 <h3 className="text-2xl font-bold mb-4">Our Vision</h3>
                 <p className="text-emerald-50 leading-relaxed text-lg">
                   To create a destination where agriculture becomes an
-                  experience, rural traditions are celebrated and people develop
-                  a deeper connection with nature, farming and sustainable
+                  experience, rural traditions are celebrated, and people develop
+                  a deeper connection with nature, farming, and sustainable
                   living.
                 </p>
               </div>
@@ -301,8 +301,8 @@ export default function Page() {
                 </h3>
                 <p className="text-stone-600 leading-relaxed text-lg">
                   To promote agricultural awareness, experiential learning,
-                  natural farm products and authentic village hospitality
-                  through meaningful activities, traditional practices and
+                  natural farm products, and authentic village hospitality
+                  through meaningful activities, traditional practices, and
                   memorable countryside experiences.
                 </p>
               </div>
@@ -375,19 +375,19 @@ export default function Page() {
           </div>
         </section>
 
-        {/* Section 5: Agriculture in Life Forms */}
+        {/* Section 5: Agriculture in Many Forms */}
         <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#1c6937] text-white">
           <div className="max-w-6xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-14">
               <span className="text-sm font-bold uppercase tracking-wider text-amber-300">
-                Agriculture in Life Forms
+                Agriculture in Many Forms
               </span>
               <h2 className="text-3xl sm:text-4xl font-bold mt-2 mb-4">
                 Discover. Experience. Learn. Grow.
               </h2>
               <p className="text-emerald-100 mb-2">
                 We believe agriculture is much more than growing crops. It is a
-                complete ecosystem where soil, plants, animals, water and people
+                complete ecosystem where soil, plants, animals, water, and people
                 work together.
               </p>
               <p className="text-emerald-200/90 text-sm">
@@ -443,7 +443,7 @@ export default function Page() {
                 Leave the City Behind. Embrace the Countryside.
               </h2>
               <p className="text-stone-600 mb-3 leading-relaxed">
-                Life feels different when surrounded by greenery, fresh air, and
+                Life feels different when surrounded by greenery, fresh air and
                 the simplicity of village living.
               </p>
               <p className="text-stone-600 mb-3 leading-relaxed">
