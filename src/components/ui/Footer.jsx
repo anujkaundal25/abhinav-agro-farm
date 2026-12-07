@@ -1,7 +1,7 @@
 import Contours from "@/components/ui/Contours";
 
 const explore = [
-  { label: "Farm Tour", href: "/#tour" },
+  { label: "Farm Tour", href: "/farm-tour" },
   { label: "Agriculture in Many Forms", href: "/#life-forms" },
   { label: "Experiences", href: "/#experiences" },
   { label: "Our Dairy", href: "#dairy" },
