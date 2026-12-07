@@ -247,7 +247,7 @@ export default function FarmTourPage() {
                 </div>
 
                 {/* Floating Stamp Card */}
-                <div className="mt-4 flex items-center justify-between rounded-2xl border border-limewash/15 bg-[#223c2e] px-5 py-3.5 sm:absolute sm:-bottom-6 sm:-left-6 sm:mt-0 sm:max-w-[270px] sm:shadow-xl">
+                <div className="mt-4 flex items-center justify-between rounded-2xl border border-limewash/15 bg-[#223c2e] px-5 py-3.5 sm:absolute sm:-top-10 sm:left-45 sm:mt-0 sm:max-w-[270px] sm:shadow-xl">
                   <div>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-mustard">
                       Prior Confirmation
