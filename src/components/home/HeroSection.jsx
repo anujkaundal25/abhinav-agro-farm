@@ -13,7 +13,7 @@ export default function HeroSection() {
             Sahaspur, Dehradun, Uttarakhand
           </p>
 
-          <h1 className="mt-5 text-3xl font-extrabold leading-[1.08] tracking-tight text-[#173c25] sm:mt-7 sm:text-5xl md:text-6xl 2xl:text-7xl">
+          <h1 className="hero-display mt-5 text-3xl leading-[1.08] tracking-tight text-[#173c25] sm:mt-7 sm:text-5xl md:text-6xl 2xl:text-7xl">
             Reconnect with Nature.
             <span className="mt-2 block text-[#1c6937]">
               Rediscover Village Life.

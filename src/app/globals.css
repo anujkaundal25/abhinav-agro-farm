@@ -50,6 +50,14 @@ h6 {
   line-height: 0.92;
 }
 
+.hero-display {
+  font-family: var(--font-hero), Impact, "Arial Narrow", sans-serif;
+  font-stretch: condensed;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.96;
+}
+
 ::selection {
   background: var(--mustard);
   color: var(--ink);

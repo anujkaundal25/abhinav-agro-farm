@@ -59,7 +59,7 @@ export default function Hero() {
           <FiMapPin aria-hidden="true" className="h-4 w-4 text-ink" />
           Sahaspur, Dehradun
         </p>
-        <h1 className="display mx-auto mt-6 max-w-[14ch] text-[clamp(3.2rem,9vw,7.5rem)] text-ink">
+        <h1 className="hero-display display mx-auto mt-6 max-w-[14ch] text-[clamp(3.2rem,9vw,7.5rem)] text-ink">
           Spend a day on a working farm.
         </h1>
         <p className="mx-auto mt-6 max-w-[56ch] text-lg leading-relaxed text-ink/75">

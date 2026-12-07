@@ -1,4 +1,4 @@
-import { Bricolage_Grotesque } from "next/font/google";
+import { Anton, Bricolage_Grotesque } from "next/font/google";
 import FloatingContactActions from "@/components/ui/FloatingContactActions";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import CustomCursor from "@/components/ui/CustomCursor";
@@ -8,6 +8,12 @@ const bricolage = Bricolage_Grotesque({
   variable: "--font-bricolage",
   subsets: ["latin"],
   axes: ["opsz", "wdth"],
+});
+
+const anton = Anton({
+  variable: "--font-hero",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 export const metadata = {
@@ -23,7 +29,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${bricolage.variable} h-full antialiased`}>
+    <html lang="en" className={`${bricolage.variable} ${anton.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         {children}
         <FloatingContactActions />

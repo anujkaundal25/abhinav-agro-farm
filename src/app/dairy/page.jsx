@@ -159,7 +159,7 @@ export function DairyHero() {
           </div>
 
           {/* Two-Tone Display Headline */}
-          <h1 className="mt-3.5 text-[#11331a] xl:mt-4">
+          <h1 className="hero-display mt-3.5 text-[#11331a] xl:mt-4">
             <span className="display block text-[clamp(2.6rem,4.4vw,4.35rem)] font-bold leading-[0.96] tracking-[-0.02em]">
               From the cow,
             </span>

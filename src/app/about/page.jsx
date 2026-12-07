@@ -183,7 +183,7 @@ export default function Page() {
                   <span>About Abhinav Agro Farm · Sahaspur, Dehradun</span>
                 </div>
 
-                <h1 className="display text-5xl text-ink">
+                <h1 className="hero-display display text-5xl text-ink">
                   More Than a Farm:{" "} <br />
                   <span className="text-[#1c6937]">
                     A World of Nature ,
@@ -191,7 +191,7 @@ export default function Page() {
                    <br /> Learning &amp; Experiences
                 </h1>
 
-                <p className="text-stone-600 mb-4 leading-relaxed">
+                <p className="text-stone-600 mb-4 mt-4 leading-relaxed">
                   Welcome to Abhinav Agro Farm in Sahaspur, Dehradun, a unique
                   destination where agriculture, nature, adventure, traditional
                   food, and village hospitality come together.

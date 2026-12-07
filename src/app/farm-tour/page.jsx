@@ -191,7 +191,7 @@ export default function FarmTourPage() {
                   <span>Guided Agro-Estate Walk</span>
                 </div>
 
-                <h1 className="display mt-6 max-w-[11ch] text-[clamp(3.3rem,7.5vw,6.75rem)] leading-[0.95]">
+                <h1 className="hero-display display mt-6 max-w-[11ch] text-[clamp(3.3rem,7.5vw,6.75rem)] leading-[0.95]">
                   Come see where farm life begins.
                 </h1>
 
