@@ -173,17 +173,6 @@ export default function FarmTourPage() {
           </svg>
 
           <div className="relative mx-auto max-w-[1320px] px-5 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-            {/* Field Journal Top Meta Strip */}
-            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-limewash/15 pb-5 text-xs uppercase tracking-[0.2em] text-limewash/70">
-              <span className="inline-flex items-center gap-2">
-                <FiCompass className="h-4 w-4 text-mustard" />
-                Field Journal · Sahaspur, Dehradun
-              </span>
-              <span className="inline-flex items-center gap-2">
-                <FiMapPin className="h-3.5 w-3.5 text-mustard" />
-                30.3912° N, 77.8075° E · Foothills Trail
-              </span>
-            </div>
 
             <div className="mt-10 grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
               <div>
