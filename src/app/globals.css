@@ -58,6 +58,38 @@ h6 {
   line-height: 0.96;
 }
 
+@media (max-width: 639px) {
+  h1 {
+    font-size: clamp(2.25rem, 10.5vw, 3rem) !important;
+    line-height: 1.02 !important;
+  }
+
+  h2:not([class~="text-sm"]) {
+    font-size: clamp(1.75rem, 8.5vw, 2.25rem) !important;
+    line-height: 1.08 !important;
+  }
+
+  h3:not([class~="text-xs"]):not([class~="text-sm"]) {
+    font-size: clamp(1.125rem, 5.5vw, 1.5rem) !important;
+    line-height: 1.2 !important;
+  }
+
+  h4 {
+    font-size: clamp(1rem, 4.8vw, 1.25rem) !important;
+    line-height: 1.25 !important;
+  }
+
+  h5,
+  h6 {
+    font-size: 1rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .hero-display {
+    line-height: 1.02;
+  }
+}
+
 ::selection {
   background: var(--mustard);
   color: var(--ink);

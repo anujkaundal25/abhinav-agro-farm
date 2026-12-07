@@ -183,9 +183,9 @@ export default function Page() {
                   <span>About Abhinav Agro Farm · Sahaspur, Dehradun</span>
                 </div>
 
-                <h1 className="hero-display display text-5xl text-ink">
+                <h1 className="hero-display display text-5xl leading-[1.08] text-ink">
                   More Than a Farm:{" "} <br />
-                  <span className="text-[#1c6937]">
+                  <span className="text-[#b27d1e]">
                     A World of Nature ,
                   </span>
                    <br /> Learning &amp; Experiences
