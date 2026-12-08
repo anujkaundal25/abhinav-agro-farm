@@ -48,21 +48,28 @@ h3,
 h4,
 h5,
 h6 {
-  /* font-family: var(--font-heading) !important;
-  letter-spacing: 3px;
-  font-weight: 200; */
-  font-family: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
+  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
   font-stretch: condensed;
   font-weight: 400;
   letter-spacing: -0.02em;
   line-height: 0.96;
 }
 
-/* Condensed, heavy display cut — Bricolage's wdth axis does the work. */
+h1 *,
+h2 *,
+h3 *,
+h4 *,
+h5 *,
+h6 * {
+  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
+  font-style: normal;
+}
+
+/* Shared display font for headings and highlighted heading text. */
 .display {
-  font-family: var(--font-bricolage), "Bricolage Fallback", "Arial Narrow", sans-serif;
-  font-stretch: 76%;
-  font-weight: 760;
+  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
+  font-stretch: condensed;
+  font-weight: 400;
   letter-spacing: -0.015em;
   line-height: 0.92;
 }
@@ -71,7 +78,7 @@ h6 {
   font-family: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
   font-stretch: condensed;
   font-weight: 400;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
   line-height: 0.96;
 }
 

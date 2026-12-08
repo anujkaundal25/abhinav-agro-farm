@@ -97,7 +97,7 @@ export default function ContactPage() {
                 <p className="text-base leading-relaxed text-limewash/75 sm:text-lg border-l-3 border-mustard pl-4">
                   Whether you’re organizing a relaxed family outing, an
                   educational school trip, or a private celebration under the
-                  trees, our team is ready to help craft your visit.
+                  trees, our team is ready to help craft your visit. 
                 </p>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
