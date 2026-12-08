@@ -598,79 +598,140 @@ export function MilkProcessSection() {
 }
 
 export function FarmProductsSection() {
+  const overlayProduct = products[products.length - 1];
+
   return (
     <section className="bg-[#f7f4e9] py-20 md:py-28">
       <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
+        {/* Section Header */}
         <div className="flex flex-col justify-between gap-6 border-b border-[#13421e]/15 pb-10 md:flex-row md:items-end">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#9b6b19]">
-              Sahiwals Pride
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#9b6b19]">
+              Sahiwal’s Pride
             </p>
-            <h2 className="display mt-3 text-[clamp(2.8rem,5.5vw,4.75rem)] leading-[0.98] text-[#11331a]">
+            <h2 className="display mt-3 text-[clamp(2.6rem,5vw,4.5rem)] leading-[0.98] tracking-tight text-[#11331a]">
               Made on the farm.
             </h2>
           </div>
-          <p className="max-w-[44ch] text-base leading-relaxed text-[#243829] md:text-lg">
-            Explore dairy and pantry products made or sourced with care at
-            Abhinav Agro Farm.
+          <p className="max-w-[42ch] text-base leading-relaxed text-[#243829]/85 md:text-lg">
+            Small-batch dairy and pantry staples crafted with care at Abhinav
+            Agro Farm.
           </p>
         </div>
 
-        {/* Bento Product Grid */}
-        <div className="mt-12 grid gap-6 md:grid-cols-12">
-          {products.map((product, index) => {
-            const spanClasses =
-              index === 0
-                ? "md:col-span-6 md:row-span-2"
-                : index === 1 || index === 2
-                  ? "md:col-span-3"
-                  : "md:col-span-4";
+        {/* Balanced Bento Grid */}
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-12">
+          {products.slice(0, -1).map((product, index) => {
+            const isHero = index === 0;
+            const gridPlacement = isHero
+              ? "sm:col-span-2 lg:col-span-6 lg:row-span-2"
+              : index <= 4
+                ? "lg:col-span-3"
+                : "lg:col-span-4";
 
             return (
               <article
                 key={product.src}
-                className={`group relative flex flex-col justify-between overflow-hidden rounded-[24px] border border-[#13421e]/12 bg-[#fcfaf2] p-4 transition-all duration-500 hover:border-[#13421e]/35 hover:shadow-[0_20px_40px_-20px_rgba(19,66,30,0.22)] ${spanClasses}`}
+                className={`group relative flex flex-col justify-between overflow-hidden rounded-[28px] border p-5 transition-all duration-500 ${gridPlacement} ${
+                  isHero
+                    ? "border-[#13421e] bg-[#13421e] text-[#fcfaf2] shadow-[0_24px_48px_-24px_rgba(17,51,26,0.45)]"
+                    : "border-[#13421e]/12 bg-[#fcfaf2] text-[#11331a] hover:-translate-y-1 hover:border-[#13421e]/30 hover:shadow-[0_20px_40px_-20px_rgba(19,66,30,0.18)]"
+                }`}
               >
-                {/* Bottom-to-Top Smooth Warm Hover Fill */}
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-0 bg-[#f4dc96]/35 transition-all duration-500 ease-out group-hover:h-full" />
+                {!isHero && (
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 origin-bottom scale-y-0 bg-gradient-to-t from-[#f4dc96]/45 via-[#f4dc96]/20 to-transparent transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-y-100"
+                  />
+                )}
 
+                {/* Product Visual Stage */}
                 <div className="relative">
                   <div
-                    className={`overflow-hidden rounded-[18px] bg-[#efe9d5] ${
-                      index === 0 ? "aspect-[4/4.35]" : "aspect-[4/3]"
+                    className={`relative flex items-center justify-center overflow-hidden rounded-[20px] ${
+                      isHero
+                        ? "aspect-[4/3.6] bg-[radial-gradient(circle_at_50%_45%,rgba(244,220,150,0.18),rgba(13,43,20,0.6))]"
+                        : "aspect-[4/3] bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]"
                     }`}
                   >
                     <img
                       src={product.src}
                       alt={product.name}
                       loading="lazy"
-                      className="h-full w-full object-contain p-3 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                      className={`h-full w-full object-contain transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 ${
+                        isHero ? "p-6 sm:p-8" : "p-4"
+                      }`}
                     />
                   </div>
 
-                  <span className="absolute left-3 top-3 rounded-full bg-[#fcfaf2]/95 px-3 py-1 text-xs font-semibold text-[#13421e] backdrop-blur-xs">
+                  <span
+                    className={`absolute left-3.5 top-3.5 rounded-full px-3 py-1 text-[11px] font-semibold tracking-wide backdrop-blur-md ${
+                      isHero
+                        ? "border border-[#f4dc96]/25 bg-[#11331a]/80 text-[#f4dc96]"
+                        : "border border-[#13421e]/10 bg-[#fcfaf2]/90 text-[#13421e]"
+                      }`}
+                  >
                     {product.tag}
                   </span>
                 </div>
 
-                <div className="relative mt-5 flex items-end justify-between gap-3 px-1 pb-1">
-                  <div>
+                <div
+                  className={`relative mt-5 flex items-end justify-between gap-4 pt-1 ${
+                    isHero ? "pr-36 sm:pr-44" : ""
+                  }`}
+                >
+                  <div className="min-w-0">
                     <h3
-                      className={`font-semibold text-[#11331a] ${
-                        index === 0 ? "text-2xl" : "text-lg"
+                      className={`font-semibold leading-snug tracking-tight ${
+                        isHero
+                          ? "text-2xl text-[#fcfaf2] sm:text-[1.75rem]"
+                          : "text-lg text-[#11331a]"
                       }`}
                     >
                       {product.name}
                     </h3>
-                    <p className="mt-1 text-sm text-[#3b4f40]">
+                    <p
+                      className={`mt-1 line-clamp-2 text-sm leading-relaxed ${
+                        isHero ? "text-[#fcfaf2]/75" : "text-[#3b4f40]"
+                      }`}
+                    >
                       {product.detail}
                     </p>
                   </div>
 
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#13421e]/20 bg-white text-[#13421e] transition-colors duration-300 group-hover:bg-[#13421e] group-hover:text-white">
-                    <FiArrowUpRight className="h-4 w-4" />
-                  </span>
+                  {!isHero && (
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#13421e]/15 bg-white text-[#13421e] transition-all duration-300 group-hover:border-[#13421e] group-hover:bg-[#13421e] group-hover:text-white">
+                      <FiArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </span>
+                  )}
                 </div>
+
+                {isHero && (
+                  <div className="absolute bottom-4 right-4 z-10 w-32 rounded-[18px] border border-[#13421e]/10 bg-[#fcfaf2] p-2.5 text-[#11331a] shadow-[0_16px_36px_-18px_rgba(0,0,0,0.35)] transition-transform duration-300 hover:scale-[1.03] sm:w-40">
+                    <div className="overflow-hidden rounded-xl bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]">
+                      <img
+                        src={overlayProduct.src}
+                        alt={overlayProduct.name}
+                        loading="lazy"
+                        className="aspect-[4/3] w-full object-contain p-2"
+                      />
+                    </div>
+                    <div className="mt-2 flex items-center justify-between gap-1">
+                      <div className="min-w-0">
+                        <p className="truncate text-[9px] font-semibold uppercase tracking-wide text-[#9b6b19]">
+                          {overlayProduct.tag}
+                        </p>
+                        <h3 className="truncate text-xs font-bold leading-tight">
+                          {overlayProduct.name}
+                        </h3>
+                        <p className="truncate text-[10px] text-[#3b4f40]">
+                          {overlayProduct.detail}
+                        </p>
+                      </div>
+                      <FiArrowUpRight className="h-4 w-4 shrink-0" />
+                    </div>
+                  </div>
+                )}
               </article>
             );
           })}
