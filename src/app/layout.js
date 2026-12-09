@@ -1,4 +1,4 @@
-import { Anton, Bricolage_Grotesque, Poppins } from "next/font/google";
+import { Anton, Bricolage_Grotesque, Kaushan_Script, Playfair_Display, Poppins } from "next/font/google";
 import FloatingContactActions from "@/components/ui/FloatingContactActions";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import Motion from "@/components/ui/Motion";
@@ -12,6 +12,18 @@ const bricolage = Bricolage_Grotesque({
 
 const anton = Anton({
   variable: "--font-hero",
+  subsets: ["latin"],
+  weight: "400",
+});
+
+const playfair = Playfair_Display({
+  variable: "--font-serif",
+  subsets: ["latin"],
+  weight: ["700", "800"],
+});
+
+const kaushan = Kaushan_Script({
+  variable: "--font-script",
   subsets: ["latin"],
   weight: "400",
 });
@@ -35,7 +47,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${anton.variable} ${poppins.variable} h-full antialiased`}>
+    <html lang="en" className={`${bricolage.variable} ${anton.variable} ${poppins.variable} ${playfair.variable} ${kaushan.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         {children}
         <FloatingContactActions />
