@@ -12,7 +12,7 @@ const links = [
   // { name: "Contact", href: "/contact", id: null },
 ];
 
-export default function Header() {
+export default function Header({ overlay = false }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState(null);
@@ -49,17 +49,26 @@ export default function Header() {
     };
   }, [open]);
 
+  // On the home page the header floats over the hero image until the page scrolls.
+  const onImage = overlay && !scrolled;
+
   return (
     <header
-      className={`sticky top-0 z-50 transition-[background-color,box-shadow] duration-300 ${
-        scrolled
-          ? "bg-limewash/85 shadow-[0_1px_0_rgba(29,53,39,0.1)] backdrop-blur-md"
-          : "bg-limewash"
+      className={`${overlay ? "fixed inset-x-0" : "sticky"} top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-300 ${
+        onImage
+          ? "bg-white/75 backdrop-blur-md"
+          : scrolled
+            ? "bg-limewash/85 shadow-[0_1px_0_rgba(29,53,39,0.1)] backdrop-blur-xl"
+            : "bg-limewash/85 backdrop-blur-md"
       }`}
     >
       <div className="mx-auto flex h-[76px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <a href="/" className="flex items-center gap-3" aria-label="Abhinav Agro Farm home">
-          <img src="/new-logo.webp" alt="" className="h-[58px] w-[58px] shrink-0 object-contain" />
+          <img
+            src="/new-logo.webp"
+            alt=""
+            className="h-[68px] w-[68px] shrink-0 rounded-full object-contain"
+          />
           {/* <span className="display text-[1.35rem] leading-[0.82] text-ink">
             Abhinav
             <span className="block text-[0.8rem] font-medium tracking-normal [font-stretch:100%] text-silt">
@@ -69,7 +78,7 @@ export default function Header() {
         </a>
 
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-7">
+          <ul className="flex items-center gap-3">
             {links.map((link) => {
               const isActive = link.id && link.id === active;
               return (
@@ -77,10 +86,8 @@ export default function Header() {
                   <a
                     href={link.href}
                     aria-current={isActive ? "true" : undefined}
-                    className={`block py-1.5 text-sm font-semibold transition-colors ${
-                      isActive
-                        ? "text-ink"
-                        : "text-ink/90 hover:text-ink"
+                    className={`block px-3 py-1.5 text-sm font-semibold transition-colors ${
+                      isActive ? "text-ink" : "text-ink/90 hover:text-ink"
                     }`}
                   >
                     {link.name}

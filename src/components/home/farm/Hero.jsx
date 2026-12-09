@@ -18,7 +18,33 @@ const spots = [
 
 export default function Hero() {
   const stageRef = useRef(null);
+  const heroRef = useRef(null);
   const [openSpot, setOpenSpot] = useState(null);
+
+  // Hero stays pinned; as the next section slides over it, the text drifts up
+  // and fades, the photo zooms in slightly, and the shade darkens.
+  useEffect(() => {
+    const hero = heroRef.current;
+    if (!hero) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const p = Math.min(1, Math.max(0, window.scrollY / hero.offsetHeight));
+      hero.style.setProperty("--hp", p.toFixed(4));
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
 
   useEffect(() => {
     const stage = stageRef.current;
@@ -51,35 +77,77 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="home" className="relative overflow-hidden bg-limewash">
+    <div className="relative">
+      {/* Full-screen hero: pinned with position: sticky, the next section scrolls over it. */}
+      <section
+        id="home"
+        ref={heroRef}
+        data-dark
+        className="sticky top-0 isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-ink px-5 pb-16 pt-28"
+      >
+        <img
+          src="/image/home-home-page.webp"
+          alt=""
+          className="absolute inset-0 -z-20 h-full w-full object-cover will-change-transform"
+          style={{
+            objectPosition: "50% 30%",
+            transform: "scale(calc(1 + var(--hp, 0) * 0.12))",
+          }}
+          fetchPriority="high"
+        />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/65 via-black/45 to-black/65" />
+        <div
+          className="absolute inset-0 -z-10 bg-black"
+          style={{ opacity: "calc(var(--hp, 0) * 0.55)" }}
+        />
+
+        <div
+          className="mx-auto max-w-4xl text-center text-white will-change-transform"
+          style={{
+            opacity: "calc(1 - var(--hp, 0) * 1.4)",
+            transform:
+              "translateY(calc(var(--hp, 0) * -90px)) scale(calc(1 - var(--hp, 0) * 0.08))",
+          }}
+        >
+          <p className="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-medium text-white ring-1 ring-white/30 backdrop-blur">
+            <FiMapPin aria-hidden="true" className="h-4 w-4 text-mustard" />
+            Sahaspur, Dehradun
+          </p>
+          <h1 className="hero-display display mx-auto mt-6 max-w-[14ch] text-[clamp(3.2rem,9vw,7.5rem)] text-white">
+            Spend a day on a working farm.
+          </h1>
+          <p className="mx-auto mt-6 max-w-[56ch] text-lg leading-relaxed text-white/85">
+            Walk through the dairy, the fish pond, and the vegetable beds, then
+            stay for village food, a swim, or a celebration under the open sky.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="#visit"
+              className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
+            >
+              Plan your visit
+            </a>
+            <a
+              href="#tour"
+              className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
+            >
+              Take the farm tour
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative z-10 overflow-hidden rounded-t-[2rem] bg-limewash pt-14 shadow-[0_-30px_60px_-20px_rgba(0,0,0,0.45)] sm:rounded-t-[3rem] sm:pt-20">
       <Contours className="pointer-events-none absolute inset-x-0 top-0 h-[640px] w-full text-ink/[0.09]" />
 
-      <div className="relative mx-auto max-w-4xl px-5 pb-12 pt-14 text-center sm:pt-20">
-        <p className="inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-1.5 text-sm font-medium text-silt ring-1 ring-ink/10">
-          <FiMapPin aria-hidden="true" className="h-4 w-4 text-ink" />
-          Sahaspur, Dehradun
-        </p>
-        <h1 className="hero-display display mx-auto mt-6 max-w-[14ch] text-[clamp(3.2rem,9vw,7.5rem)] text-ink">
-          Spend a day on a working farm.
-        </h1>
-        <p className="mx-auto mt-6 max-w-[56ch] text-lg leading-relaxed text-ink/75">
+      <div className="relative mx-auto max-w-3xl px-5 pb-10 text-center">
+        <h2 className="display text-[clamp(2.4rem,6vw,4.5rem)] text-ink">
+          The farm, seen from above.
+        </h2>
+        <p className="mx-auto mt-4 max-w-[56ch] text-lg leading-relaxed text-ink/75">
           Walk through the dairy, the fish pond, and the vegetable beds, then
           stay for village food, a swim, or a celebration under the open sky.
         </p>
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <a
-            href="#visit"
-            className="rounded-full bg-ink px-7 py-3.5 font-semibold text-limewash transition-colors hover:bg-[#2a4a37]"
-          >
-            Plan your visit
-          </a>
-          <a
-            href="#tour"
-            className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
-          >
-            Take the farm tour
-          </a>
-        </div>
       </div>
 
       {/* The farm, seen from above. Tilts like a map on a table, flattens on scroll. */}
@@ -151,6 +219,7 @@ export default function Hero() {
           ))}
         </ul>
       </div>
-    </section>
+      </section>
+    </div>
   );
 }

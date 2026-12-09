@@ -13,7 +13,7 @@ import Visit from "@/components/home/farm/Visit";
 export default function Home() {
   return (
     <>
-      <Header />
+      <Header overlay />
       <main>
         <Hero />
         <Intro />
