@@ -598,7 +598,11 @@ export function MilkProcessSection() {
 }
 
 export function FarmProductsSection() {
-  const overlayProduct = products[products.length - 1];
+  const [activeProductIndex, setActiveProductIndex] = useState(0);
+  const activeProduct = products[activeProductIndex];
+  const otherProducts = products.filter((_, index) => index !== activeProductIndex);
+  const previewProducts = otherProducts.slice(0, 4);
+  const overlayProduct = otherProducts[4];
 
   return (
     <section className="bg-[#f7f4e9] py-20 md:py-28">
@@ -619,122 +623,112 @@ export function FarmProductsSection() {
           </p>
         </div>
 
-        {/* Balanced Bento Grid */}
+        {/* Select a product to feature it in the large card. */}
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-12">
-          {products.slice(0, -1).map((product, index) => {
-            const isHero = index === 0;
-            const gridPlacement = isHero
-              ? "sm:col-span-2 lg:col-span-6 lg:row-span-2"
-              : index <= 4
-                ? "lg:col-span-3"
-                : "lg:col-span-4";
+          <article className="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#13421e] bg-[#13421e] p-5 text-[#fcfaf2] shadow-[0_24px_48px_-24px_rgba(17,51,26,0.45)] sm:col-span-2 lg:col-span-6 lg:row-span-2">
+            <div className="relative">
+              <div className="relative flex aspect-[4/3.6] items-center justify-center overflow-hidden rounded-[20px] bg-[radial-gradient(circle_at_50%_45%,rgba(244,220,150,0.18),rgba(13,43,20,0.6))]">
+                <img
+                  src={activeProduct.src}
+                  alt={activeProduct.name}
+                  loading="lazy"
+                  className="h-full w-full object-contain p-6 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02] sm:p-8"
+                />
+              </div>
 
-            return (
-              <article
-                key={product.src}
-                className={`group relative flex flex-col justify-between overflow-hidden rounded-[28px] border p-5 transition-all duration-500 ${gridPlacement} ${
-                  isHero
-                    ? "border-[#13421e] bg-[#13421e] text-[#fcfaf2] shadow-[0_24px_48px_-24px_rgba(17,51,26,0.45)]"
-                    : "border-[#13421e]/12 bg-[#fcfaf2] text-[#11331a] hover:-translate-y-1 hover:border-[#13421e]/30 hover:shadow-[0_20px_40px_-20px_rgba(19,66,30,0.18)]"
-                }`}
+              <span className="absolute left-3.5 top-3.5 rounded-full border border-[#f4dc96]/25 bg-[#11331a]/80 px-3 py-1 text-[11px] font-semibold tracking-wide text-[#f4dc96] backdrop-blur-md">
+                {activeProduct.tag}
+              </span>
+            </div>
+
+            <div className="relative mt-5 flex items-end justify-between gap-4 pt-1 pr-36 sm:pr-44">
+              <div className="min-w-0">
+                <h3 className="text-2xl font-semibold leading-snug tracking-tight text-[#fcfaf2] sm:text-[1.75rem]">
+                  {activeProduct.name}
+                </h3>
+                <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-[#fcfaf2]/75">
+                  {activeProduct.detail}
+                </p>
+              </div>
+            </div>
+
+            {overlayProduct && (
+              <button
+                type="button"
+                onClick={() => setActiveProductIndex(products.indexOf(overlayProduct))}
+                aria-label={`Feature ${overlayProduct.name}`}
+                className="absolute bottom-4 right-4 z-10 w-32 rounded-[18px] border border-[#13421e]/10 bg-[#fcfaf2] p-2.5 text-left text-[#11331a] shadow-[0_16px_36px_-18px_rgba(0,0,0,0.35)] transition-transform duration-300 hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f4dc96] sm:w-40"
               >
-                {!isHero && (
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 origin-bottom scale-y-0 bg-gradient-to-t from-[#f4dc96]/45 via-[#f4dc96]/20 to-transparent transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-y-100"
+                <div className="overflow-hidden rounded-xl bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]">
+                  <img
+                    src={overlayProduct.src}
+                    alt=""
+                    loading="lazy"
+                    className="aspect-[4/3] w-full object-contain p-2"
                   />
-                )}
+                </div>
+                <div className="mt-2 flex items-center justify-between gap-1">
+                  <div className="min-w-0">
+                    <p className="truncate text-[9px] font-semibold uppercase tracking-wide text-[#9b6b19]">
+                      {overlayProduct.tag}
+                    </p>
+                    <span className="block truncate text-xs font-bold leading-tight">
+                      {overlayProduct.name}
+                    </span>
+                    <span className="block truncate text-[10px] text-[#3b4f40]">
+                      {overlayProduct.detail}
+                    </span>
+                  </div>
+                  <FiArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" />
+                </div>
+              </button>
+            )}
+          </article>
 
-                {/* Product Visual Stage */}
+          <div className="grid gap-6 sm:col-span-2 sm:grid-cols-2 lg:col-span-6 lg:row-span-2">
+            {previewProducts.map((product) => (
+              <button
+                key={product.src}
+                type="button"
+                onClick={() => setActiveProductIndex(products.indexOf(product))}
+                aria-label={`Feature ${product.name}`}
+                className="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#13421e]/12 bg-[#fcfaf2] p-5 text-left text-[#11331a] transition-all duration-500 hover:-translate-y-1 hover:border-[#13421e]/30 hover:shadow-[0_20px_40px_-20px_rgba(19,66,30,0.18)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#13421e]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 origin-bottom scale-y-0 bg-gradient-to-t from-[#f4dc96]/45 via-[#f4dc96]/20 to-transparent transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-y-100"
+                />
+
                 <div className="relative">
-                  <div
-                    className={`relative flex items-center justify-center overflow-hidden rounded-[20px] ${
-                      isHero
-                        ? "aspect-[4/3.6] bg-[radial-gradient(circle_at_50%_45%,rgba(244,220,150,0.18),rgba(13,43,20,0.6))]"
-                        : "aspect-[4/3] bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]"
-                    }`}
-                  >
+                  <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[20px] bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]">
                     <img
                       src={product.src}
-                      alt={product.name}
+                      alt=""
                       loading="lazy"
-                      className={`h-full w-full object-contain transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 ${
-                        isHero ? "p-6 sm:p-8" : "p-4"
-                      }`}
+                      className="h-full w-full object-contain p-4 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                     />
                   </div>
-
-                  <span
-                    className={`absolute left-3.5 top-3.5 rounded-full px-3 py-1 text-[11px] font-semibold tracking-wide backdrop-blur-md ${
-                      isHero
-                        ? "border border-[#f4dc96]/25 bg-[#11331a]/80 text-[#f4dc96]"
-                        : "border border-[#13421e]/10 bg-[#fcfaf2]/90 text-[#13421e]"
-                      }`}
-                  >
+                  <span className="absolute left-3.5 top-3.5 rounded-full border border-[#13421e]/10 bg-[#fcfaf2]/90 px-3 py-1 text-[11px] font-semibold tracking-wide text-[#13421e] backdrop-blur-md">
                     {product.tag}
                   </span>
                 </div>
 
-                <div
-                  className={`relative mt-5 flex items-end justify-between gap-4 pt-1 ${
-                    isHero ? "pr-36 sm:pr-44" : ""
-                  }`}
-                >
-                  <div className="min-w-0">
-                    <h3
-                      className={`font-semibold leading-snug tracking-tight ${
-                        isHero
-                          ? "text-2xl text-[#fcfaf2] sm:text-[1.75rem]"
-                          : "text-lg text-[#11331a]"
-                      }`}
-                    >
+                <span className="relative mt-5 flex items-end justify-between gap-4 pt-1">
+                  <span className="min-w-0">
+                    <span className="block text-lg font-semibold leading-snug tracking-tight text-[#11331a]">
                       {product.name}
-                    </h3>
-                    <p
-                      className={`mt-1 line-clamp-2 text-sm leading-relaxed ${
-                        isHero ? "text-[#fcfaf2]/75" : "text-[#3b4f40]"
-                      }`}
-                    >
-                      {product.detail}
-                    </p>
-                  </div>
-
-                  {!isHero && (
-                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#13421e]/15 bg-white text-[#13421e] transition-all duration-300 group-hover:border-[#13421e] group-hover:bg-[#13421e] group-hover:text-white">
-                      <FiArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
-                  )}
-                </div>
-
-                {isHero && (
-                  <div className="absolute bottom-4 right-4 z-10 w-32 rounded-[18px] border border-[#13421e]/10 bg-[#fcfaf2] p-2.5 text-[#11331a] shadow-[0_16px_36px_-18px_rgba(0,0,0,0.35)] transition-transform duration-300 hover:scale-[1.03] sm:w-40">
-                    <div className="overflow-hidden rounded-xl bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]">
-                      <img
-                        src={overlayProduct.src}
-                        alt={overlayProduct.name}
-                        loading="lazy"
-                        className="aspect-[4/3] w-full object-contain p-2"
-                      />
-                    </div>
-                    <div className="mt-2 flex items-center justify-between gap-1">
-                      <div className="min-w-0">
-                        <p className="truncate text-[9px] font-semibold uppercase tracking-wide text-[#9b6b19]">
-                          {overlayProduct.tag}
-                        </p>
-                        <h3 className="truncate text-xs font-bold leading-tight">
-                          {overlayProduct.name}
-                        </h3>
-                        <p className="truncate text-[10px] text-[#3b4f40]">
-                          {overlayProduct.detail}
-                        </p>
-                      </div>
-                      <FiArrowUpRight className="h-4 w-4 shrink-0" />
-                    </div>
-                  </div>
-                )}
-              </article>
-            );
-          })}
+                    <span className="mt-1 block line-clamp-2 text-sm leading-relaxed text-[#3b4f40]">
+                      {product.detail}
+                    </span>
+                  </span>
+                  <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#13421e]/15 bg-white text-[#13421e] transition-all duration-300 group-hover:border-[#13421e] group-hover:bg-[#13421e] group-hover:text-white">
+                    <FiArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </span>
+                </span>
+              </button>
+            ))}
+          </div>
         </div>
       </div>
     </section>
