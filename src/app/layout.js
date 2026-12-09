@@ -19,7 +19,7 @@ const anton = Anton({
 const playfair = Playfair_Display({
   variable: "--font-serif",
   subsets: ["latin"],
-  weight: ["700", "800"],
+  weight: ["500", "700", "800"],
 });
 
 const kaushan = Kaushan_Script({
