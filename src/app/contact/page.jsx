@@ -34,7 +34,7 @@ const contactChannels = [
     label: "abhinavagrofarm@gmail.com",
     href: "mailto:abhinavagrofarm@gmail.com",
     description: "Send custom itineraries, school trip queries, or event briefs.",
-    accent: "bg-[#f4f1e6] text-ink border-ink/10",
+    accent: "bg-[#176b3a] text-limewash border-limewash/20",
     iconBg: "bg-mustard text-ink",
   },
   {
@@ -166,19 +166,19 @@ export default function ContactPage() {
                       >
                         <Icon aria-hidden="true" className="h-5 w-5" />
                       </span>
-                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 text-ink/60 transition-colors group-hover:border-ink group-hover:bg-ink group-hover:text-limewash">
+                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-current/15 text-current/60 transition-colors group-hover:border-ink group-hover:bg-ink group-hover:text-limewash">
                         <FiArrowUpRight className="h-4 w-4" />
                       </span>
                     </div>
 
                     <div className="relative z-10 mt-7">
-                      <p className="text-xs font-bold uppercase tracking-[0.16em] text-silt">
+                      <p className="text-xs font-bold uppercase tracking-[0.16em] text-current/75">
                         {eyebrow}
                       </p>
-                      <p className="mt-1.5 break-words text-xl font-bold tracking-tight text-ink sm:text-2xl">
+                      <p className="mt-1.5 break-words text-xl font-bold tracking-tight text-current sm:text-2xl">
                         {label}
                       </p>
-                      <p className="mt-2 text-sm leading-relaxed text-ink/70">
+                      <p className="mt-2 text-sm leading-relaxed text-current/75">
                         {description}
                       </p>
                     </div>

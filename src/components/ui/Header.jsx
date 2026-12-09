@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { FiMenu, FiPhone, FiX } from "react-icons/fi";
 
 const links = [
@@ -9,37 +10,22 @@ const links = [
   { name: "Farm Tour", href: "/farm-tour", id: "tour" },
   { name: "Our Dairy", href: "/dairy", id: null },
   { name: "Gallery", href: "/gallery", id: null },
-  // { name: "Contact", href: "/contact", id: null },
+  { name: "Contact", href: "/contact", id: null },
 ];
 
 export default function Header({ overlay = false }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [active, setActive] = useState(null);
+  const pathname = usePathname() || "/";
+
+  const isLinkActive = (href) =>
+    href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
 
   useEffect(() => {
-    const sections = links
-      .map((link) => link.id && document.getElementById(link.id))
-      .filter(Boolean);
-    const onScroll = () => {
-      setScrolled(window.scrollY > 12);
-
-      const activationPoint = window.innerHeight * 0.45;
-      let currentSection = sections[0]?.id ?? null;
-      for (const section of sections) {
-        if (section.getBoundingClientRect().top > activationPoint) break;
-        currentSection = section.id;
-      }
-      setActive(currentSection);
-    };
+    const onScroll = () => setScrolled(window.scrollY > 12);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   useEffect(() => {
@@ -80,17 +66,33 @@ export default function Header({ overlay = false }) {
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-3">
             {links.map((link) => {
-              const isActive = link.id && link.id === active;
+              const isActive = isLinkActive(link.href);
               return (
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    aria-current={isActive ? "true" : undefined}
-                    className={`block px-3 py-1.5 text-sm font-semibold transition-colors ${
-                      isActive ? "text-ink" : "text-ink/90 hover:text-ink"
+                    aria-current={isActive ? "page" : undefined}
+                    className={`group relative block px-3 py-1.5 text-sm font-semibold transition-colors ${
+                      isActive ? "text-[#176b3a]" : "text-ink/90 hover:text-ink"
                     }`}
                   >
                     {link.name}
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 60 8"
+                      preserveAspectRatio="none"
+                      className={`pointer-events-none absolute -bottom-1 left-2 h-2 w-[calc(100%-1rem)] text-[#176b3a] transition-opacity duration-300 ${
+                        isActive ? "opacity-100" : "opacity-0 group-hover:opacity-40"
+                      }`}
+                    >
+                      <path
+                        d="M2 5.5C14 2.5 30 2 58 4.5"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.5"
+                        strokeLinecap="round"
+                      />
+                    </svg>
                   </a>
                 </li>
               );
@@ -100,12 +102,12 @@ export default function Header({ overlay = false }) {
 
         <div className="flex items-center gap-2">
           <div className="hidden items-center gap-3 sm:flex">
-            <a
+            {/* <a
               href="/contact"
               className="rounded-full border border-ink/80 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-limewash"
             >
               Plan a Visit
-            </a>
+            </a> */}
             <a
               href="tel:+919259270520"
               className="inline-flex items-center gap-2 rounded-full bg-[#176b3a] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-ink"
@@ -153,7 +155,10 @@ export default function Header({ overlay = false }) {
                 <a
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="display block py-1 text-5xl text-limewash hover:text-mustard"
+                  aria-current={isLinkActive(link.href) ? "page" : undefined}
+                  className={`display block py-1 text-5xl hover:text-mustard ${
+                    isLinkActive(link.href) ? "text-mustard" : "text-limewash"
+                  }`}
                 >
                   {link.name}
                 </a>
