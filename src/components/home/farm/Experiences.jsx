@@ -92,7 +92,7 @@ const experiences = [
 ];
 
 export default function Experiences() {
-  const [active, setActive] = useState(experiences.length - 1);
+  const [active, setActive] = useState(0);
   const current = experiences[active];
 
   const onKeyDown = (event) => {
