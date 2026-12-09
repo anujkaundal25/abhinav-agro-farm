@@ -20,6 +20,7 @@ const playfair = Playfair_Display({
   variable: "--font-serif",
   subsets: ["latin"],
   weight: ["500", "700", "800"],
+  style: ["normal", "italic"],
 });
 
 const kaushan = Kaushan_Script({
