@@ -101,7 +101,7 @@ export default function Experiences() {
           </div>
 
           <div id="exp-panel" role="tabpanel" aria-labelledby={`exp-tab-${current.id}`}>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[26px] bg-[#2a4a37]" data-cursor="view">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[26px] bg-[#2a4a37]">
               {experiences.map((item, index) => (
                 <img
                   key={item.id}

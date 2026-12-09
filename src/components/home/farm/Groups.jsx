@@ -34,7 +34,7 @@ export default function Groups() {
 
         <div className="grid h-[460px] grid-cols-2 grid-rows-2 gap-3 sm:h-[560px]">
           {tiles.map((tile) => (
-            <div key={tile.src} data-cursor="view" className={`overflow-hidden rounded-[22px] ${tile.className}`}>
+            <div key={tile.src} className={`overflow-hidden rounded-[22px] ${tile.className}`}>
               <img
                 src={tile.src}
                 alt={tile.alt}

@@ -125,86 +125,6 @@ h6 * {
   border-radius: 6px;
 }
 
-/* ---------- Custom cursor (fine pointers only, toggled from JS) ---------- */
-html.has-cursor,
-html.has-cursor * {
-  cursor: none !important;
-}
-html.has-cursor input,
-html.has-cursor textarea,
-html.has-cursor select {
-  cursor: text !important;
-}
-html.has-cursor select {
-  cursor: pointer !important;
-}
-
-.cursor-dot,
-.cursor-ring {
-  position: fixed;
-  left: 0;
-  top: 0;
-  pointer-events: none;
-  z-index: 100;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-html.has-cursor .cursor-dot,
-html.has-cursor .cursor-ring {
-  opacity: 1;
-}
-html.has-cursor.cursor-hidden .cursor-dot,
-html.has-cursor.cursor-hidden .cursor-ring {
-  opacity: 0;
-}
-.cursor-dot {
-  width: 8px;
-  height: 8px;
-  margin: -4px 0 0 -4px;
-  border-radius: 999px;
-  background: var(--mustard);
-}
-.cursor-ring {
-  width: 38px;
-  height: 38px;
-  margin: -19px 0 0 -19px;
-}
-.cursor-ring > span {
-  display: grid;
-  place-items: center;
-  width: 100%;
-  height: 100%;
-  border-radius: 999px;
-  border: 1.5px solid color-mix(in srgb, var(--ink) 55%, transparent);
-  font-size: 11px;
-  font-weight: 650;
-  color: transparent;
-  transition:
-    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 0.25s ease,
-    border-color 0.25s ease,
-    color 0.2s ease;
-}
-html[data-cursor="link"] .cursor-ring > span {
-  transform: scale(1.5);
-  border-color: var(--mustard);
-  background: color-mix(in srgb, var(--mustard) 18%, transparent);
-}
-html[data-cursor="view"] .cursor-ring > span {
-  transform: scale(2.1);
-  border-color: var(--mustard);
-  background: var(--mustard);
-  color: var(--ink);
-  font-size: 6px;
-}
-html[data-cursor="view"] .cursor-dot,
-html[data-cursor="link"] .cursor-dot {
-  opacity: 0;
-}
-html.cursor-on-dark:not([data-cursor]) .cursor-ring > span {
-  border-color: color-mix(in srgb, var(--limewash) 60%, transparent);
-}
-
 /* ---------- Hero map ---------- */
 .map-stage {
   --p: 0;
@@ -339,4 +259,13 @@ html.cursor-on-dark:not([data-cursor]) .cursor-ring > span {
   .scroll-progress {
     display: none;
   }
+}
+
+/* Headings that should use the sans body font instead of the condensed display face. */
+:is(h1, h2, h3, h4, span).heading-sans,
+:is(h1, h2, h3, h4, span).heading-sans * {
+  font-family: var(--font-poppins), "Poppins Fallback", system-ui, sans-serif !important;
+  font-stretch: normal;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }

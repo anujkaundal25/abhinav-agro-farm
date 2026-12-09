@@ -1,7 +1,6 @@
 import { Anton, Bricolage_Grotesque, Poppins } from "next/font/google";
 import FloatingContactActions from "@/components/ui/FloatingContactActions";
 import SmoothScroll from "@/components/ui/SmoothScroll";
-import CustomCursor from "@/components/ui/CustomCursor";
 import Motion from "@/components/ui/Motion";
 import "./globals.css";
 
@@ -41,7 +40,6 @@ export default function RootLayout({ children }) {
         {children}
         <FloatingContactActions />
         <SmoothScroll />
-        <CustomCursor />
         <Motion />
       </body>
     </html>

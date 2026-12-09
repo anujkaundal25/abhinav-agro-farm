@@ -46,7 +46,7 @@ export default function Dairy() {
 
         <ul className="mt-20 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           {products.map((product) => (
-            <li key={product.src} data-cursor="view" className="group">
+            <li key={product.src} className="group">
               <div className="aspect-[4/5] overflow-hidden rounded-[20px] bg-limewash">
                 <img
                   src={product.src}

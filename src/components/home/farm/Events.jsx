@@ -11,7 +11,7 @@ export default function Events() {
   return (
     <section id="events" className="scroll-mt-24 bg-limewash py-20 md:py-28">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[30px]" data-cursor="view">
+        <div className="relative overflow-hidden rounded-[30px]">
           <img
             src="/image/home-services-weddings.webp"
             alt="A wedding set up on the farm lawn"
