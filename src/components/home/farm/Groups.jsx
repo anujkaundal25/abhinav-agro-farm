@@ -25,7 +25,7 @@ export default function Groups() {
             ))}
           </dl>
           <a
-            href="#visit"
+            href="/contact#enquiry"
             className="mt-10 inline-block rounded-full bg-ink px-7 py-3.5 font-semibold text-limewash transition-colors hover:bg-[#2a4a37]"
           >
             Ask about group visits

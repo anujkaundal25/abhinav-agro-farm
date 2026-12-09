@@ -212,7 +212,7 @@ export function DairyHero() {
             </a>
 
             <a
-              href="/#visit"
+              href="/contact#enquiry"
               className="inline-flex items-center gap-2 rounded-full border border-[#13421e]/40 bg-white/95 px-6 py-3 text-sm font-semibold text-[#13421e] backdrop-blur-xs transition-colors duration-300 hover:border-[#13421e] hover:bg-[#f4dc96]/40"
             >
               <FiCalendar className="h-4 w-4 text-[#13421e]" />
@@ -763,7 +763,7 @@ export function DairyVisitCta() {
             </div>
 
             <a
-              href="/#visit"
+              href="/contact#enquiry"
               className="inline-flex shrink-0 items-center gap-2.5 rounded-full bg-[#f4dc96] px-8 py-4 font-semibold text-[#13421e] transition-transform duration-300 hover:scale-[1.02]"
             >
               <span>Plan a farm visit</span>

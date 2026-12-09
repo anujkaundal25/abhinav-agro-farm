@@ -61,7 +61,7 @@ export default function Dairy() {
         </ul>
 
         <a
-          href="#visit"
+          href="/contact#enquiry"
           className="mt-10 inline-block font-semibold text-ink underline decoration-mustard decoration-2 underline-offset-[6px] hover:decoration-ink"
         >
           Ask About Buying Farm Products

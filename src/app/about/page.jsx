@@ -144,28 +144,7 @@ const VALUES = [
 ];
 
 export default function Page() {
-  const [modalType, setModalType] = useState(null);
-  const [submitted, setSubmitted] = useState(false);
   const [isMissionHovered, setIsMissionHovered] = useState(false);
-  const [formData, setFormData] = useState({
-    name: "",
-    phone: "",
-    groupType: "Families & Tourists",
-    date: "",
-    message: "",
-  });
-
-  const openModal = (type, group = "Families & Tourists") => {
-    setSubmitted(false);
-    setFormData((prev) => ({ ...prev, groupType: group }));
-    setModalType(type);
-  };
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
-
   return (
     <div className="min-h-screen bg-[#FAF9F5] text-stone-800">
       <Header />
@@ -202,18 +181,18 @@ export default function Page() {
                   people closer to nature and the roots of rural life.
                 </p> */}
                 <div className="flex flex-wrap items-center gap-4">
-                  <button
-                    onClick={() => openModal("visit")}
-                    className="px-7 py-3.5 bg-[#1c6937] text-white font-semibold rounded-xl hover:bg-[#15522a] transition flex items-center gap-2 cursor-pointer"
+                  <a
+                    href="/contact#enquiry"
+                    className="px-7 py-3.5 bg-[#1c6937] text-white font-semibold rounded-xl hover:bg-[#15522a] transition flex items-center gap-2"
                   >
                     Plan Your Visit <FiArrowRight />
-                  </button>
-                  <button
-                    onClick={() => openModal("contact")}
-                    className="px-7 py-3.5 bg-white border border-stone-300 text-stone-800 font-semibold rounded-xl hover:border-[#1c6937] hover:text-[#1c6937] transition cursor-pointer"
+                  </a>
+                  <a
+                    href="/contact"
+                    className="px-7 py-3.5 bg-white border border-stone-300 text-stone-800 font-semibold rounded-xl hover:border-[#1c6937] hover:text-[#1c6937] transition"
                   >
                     Contact Us
-                  </button>
+                  </a>
                 </div>
               </div>
 

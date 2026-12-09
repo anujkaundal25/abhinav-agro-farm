@@ -28,7 +28,7 @@ export default function Events() {
               We help you plan the setup, the menu, and the day.
             </p>
             <a
-              href="#visit"
+              href="/contact#enquiry"
               className="mt-7 inline-block w-fit rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
             >
               Enquire about your date

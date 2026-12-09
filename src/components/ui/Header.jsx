@@ -148,7 +148,7 @@ export default function Header({ overlay = false }) {
             </button>
           </div>
           <ul className="mt-12 space-y-2">
-            {[...links, { name: "Plan a visit", href: "/#visit" }].map((link) => (
+            {[...links, { name: "Plan a visit", href: "/contact" }].map((link) => (
               <li key={link.name}>
                 <a
                   href={link.href}

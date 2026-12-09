@@ -86,7 +86,7 @@ export default function Hero() {
         className="sticky top-0 isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-ink px-5 pb-16 pt-28"
       >
         <img
-          src="/image/home-home-page.webp"
+          src="/image/main-hero-section.webp"
           alt=""
           className="absolute inset-0 -z-20 h-full w-full object-cover will-change-transform"
           style={{
@@ -122,13 +122,13 @@ export default function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="#visit"
+              href="/contact#enquiry"
               className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
             >
               Plan your visit
             </a>
             <a
-              href="#tour"
+              href="/farm-tour"
               className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
             >
               Take the farm tour
@@ -150,7 +150,6 @@ export default function Hero() {
         </p>
       </div>
 
-      {/* The farm, seen from above. Tilts like a map on a table, flattens on scroll. */}
       <div id="tour" className="relative mx-auto max-w-[1320px] scroll-mt-24 px-3 pb-6 sm:px-6 lg:px-8">
         <div ref={stageRef} className="map-stage relative overflow-hidden rounded-[28px] bg-ink shadow-[0_40px_80px_-40px_rgba(29,53,39,0.55)]">
           <img
@@ -209,7 +208,6 @@ export default function Hero() {
           </p>
         </div>
 
-        {/* Small screens: legend instead of pins */}
         <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 px-2 sm:hidden">
           {spots.map((spot) => (
             <li key={spot.id} className="text-sm leading-snug">
