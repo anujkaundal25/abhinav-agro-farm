@@ -399,7 +399,7 @@ export default function Page() {
                       <div className="w-11 h-11 rounded-lg bg-amber-400/20 text-amber-300 group-hover:bg-[#1c6937]/10 group-hover:text-[#1c6937] flex items-center justify-center mb-4 transition-colors duration-500">
                         <Icon className="text-xl" />
                       </div>
-                      <h3 className="text-lg font-bold text-white group-hover:text-stone-900 mb-2 transition-colors duration-500">
+                      <h3 className="text-lg font-bold text-white leading-5 group-hover:text-stone-900 mb-2 transition-colors duration-500">
                         {item.title}
                       </h3>
                       <p className="text-emerald-100 group-hover:text-stone-600 text-sm leading-relaxed transition-colors duration-500">

@@ -51,7 +51,7 @@ h6 {
   font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
   font-stretch: condensed;
   font-weight: 400;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.038em;
   line-height: 0.96;
 }
 
