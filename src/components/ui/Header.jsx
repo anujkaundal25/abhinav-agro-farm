@@ -39,6 +39,7 @@ export default function Header({ overlay = false }) {
   const onImage = overlay && !scrolled;
 
   return (
+    <>
     <header
       className={`${overlay ? "fixed inset-x-0" : "sticky"} top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-300 ${
         onImage
@@ -129,47 +130,54 @@ export default function Header({ overlay = false }) {
         </div>
       </div>
 
-      {open && (
-        <div
-          id="mobile-menu"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Menu"
-          data-dark
-          className="fixed inset-0 z-50 flex flex-col bg-ink px-6 pb-10 pt-5 text-limewash lg:hidden"
-        >
-          <div className="flex items-center justify-between">
-            <span className="display text-2xl">Abhinav Agro Farm</span>
-            <button
-              type="button"
-              onClick={() => setOpen(false)}
-              className="grid h-11 w-11 place-items-center rounded-full bg-limewash text-ink"
-              aria-label="Close menu"
-            >
-              <FiX className="h-5 w-5" />
-            </button>
-          </div>
-          <ul className="mt-12 space-y-2">
-            {[...links, { name: "Plan a visit", href: "/contact" }].map((link) => (
-              <li key={link.name}>
-                <a
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  aria-current={isLinkActive(link.href) ? "page" : undefined}
-                  className={`display block py-1 text-5xl hover:text-mustard ${
-                    isLinkActive(link.href) ? "text-mustard" : "text-limewash"
-                  }`}
-                >
-                  {link.name}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <a href="tel:+919259270520" className="mt-auto text-lg text-sage">
-            Call +91 92592 70520
-          </a>
-        </div>
-      )}
     </header>
+    {open && (
+      <div
+        id="mobile-menu"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Menu"
+        data-dark
+        className="mobile-menu-enter fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-ink/85 px-6 pb-10 pt-5 text-limewash backdrop-blur-xl lg:hidden"
+      >
+        <div className="flex items-center justify-between">
+          <div className="grid h-16 w-16 place-items-center rounded-full bg-white/90 p-1.5 shadow-sm backdrop-blur-md">
+            <img
+              src="/new-logo.webp"
+              alt="Abhinav Agro Farm"
+              className="h-full w-full object-contain"
+            />
+          </div>
+          <button
+            type="button"
+            onClick={() => setOpen(false)}
+            className="grid h-11 w-11 place-items-center rounded-full bg-limewash text-ink"
+            aria-label="Close menu"
+          >
+            <FiX className="h-5 w-5" />
+          </button>
+        </div>
+        <ul className="mt-12 space-y-2">
+          {links.map((link) => (
+            <li key={link.name}>
+              <a
+                href={link.href}
+                onClick={() => setOpen(false)}
+                aria-current={isLinkActive(link.href) ? "page" : undefined}
+                className={`display block py-1 text-4xl hover:text-mustard sm:text-5xl ${
+                  isLinkActive(link.href) ? "text-mustard" : "text-limewash"
+                }`}
+              >
+                {link.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a href="tel:+919259270520" className="mt-auto text-lg text-sage">
+          Call +91 92592 70520
+        </a>
+      </div>
+    )}
+    </>
   );
 }
