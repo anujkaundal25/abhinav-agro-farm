@@ -42,9 +42,9 @@ export default function AboutHero() {
             <PiLeafFill aria-hidden="true" className="h-7 w-7 -rotate-12 text-[#5f9a2e]" />
           </div>
 
-          <h1 className="heading-serif mt-6 text-[clamp(2.4rem,4.6vw,4.1rem)] !leading-[1.08] text-[#173c25]">
+          <h1 className="display mt-6 text-[clamp(2.8rem,5.4vw,5rem)] !leading-[1] text-[#173c25]">
             More Than a Farm:
-            <span className="block italic !font-bold text-[#3f7a26]">
+            <span className="block text-[#3f7a26]">
               A World of Nature,
               <br />
               Learning &amp; Experiences
@@ -111,7 +111,7 @@ export default function AboutHero() {
             <div className="flex items-start gap-3">
               <PiLeafFill aria-hidden="true" className="mt-0.5 h-7 w-7 shrink-0 text-[#4f8a2b]" />
               <div>
-                <span className="heading-serif block text-lg !font-bold !leading-snug text-[#173c25]">
+                <span className="display block text-[1.35rem] !leading-tight tracking-[0.02em] text-[#173c25]">
                   Hands-on Countryside Living
                 </span>
                 <p className="mt-1 text-sm leading-relaxed text-[#1c3a1a]/80">

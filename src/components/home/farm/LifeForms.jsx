@@ -45,7 +45,7 @@ export default function LifeForms() {
       <div className="relative mx-auto grid max-w-[1320px] gap-12 px-5 pb-40 pt-20 sm:px-6 md:pt-28 lg:grid-cols-[0.85fr_1.4fr] lg:gap-10 lg:px-8">
         {/* Left: heading, copy, wooden sign */}
         <div className="relative lg:pt-6">
-          <h2 className="heading-sans text-[clamp(2.4rem,4vw,3.7rem)] font-extrabold whitespace-nowrap leading-[1.05] tracking-tight text-[#173c25]">
+          <h2 className="display text-[clamp(2.8rem,4.8vw,4.6rem)] whitespace-nowrap !leading-[1] text-[#173c25]">
             Agriculture in
             <span className="relative mt-2 block w-fit">
               <svg
@@ -61,7 +61,7 @@ export default function LifeForms() {
                 <path fill="#ffffff" opacity="0.12" d="M40 24 C140 18 260 17 380 24 L380 28 C260 22 140 23 40 30 Z" />
                 <path fill="#000000" opacity="0.1" d="M30 84 C130 92 260 92 390 80 L390 86 C260 98 130 98 30 90 Z" />
               </svg>
-              <span className="block px-2 pb-2 pt-1 italic text-white">Many Forms</span>
+              <span className="block px-3 pb-2 pt-1 text-white">Many Forms</span>
               <LuLeaf
                 aria-hidden="true"
                 className="absolute -right-12 -top-5 h-10 w-10 rotate-12 text-[#4f9a3a]"
@@ -80,7 +80,7 @@ export default function LifeForms() {
             <div className="absolute right-8 top-4 h-44 w-4 rounded-sm bg-gradient-to-r from-[#5a3a22] to-[#7a5233]" />
             <div className="relative -rotate-3 rounded-xl border-2 border-[#4a2f1a] bg-[repeating-linear-gradient(0deg,#7b5434_0px,#7b5434_10px,#6e4a2d_11px,#835a38_22px)] px-5 py-5 text-center shadow-[0_14px_24px_-10px_rgba(60,35,15,0.7)]">
               <LuLeaf className="mx-auto h-5 w-5 text-[#8bc34a]" />
-              <span className="heading-sans mt-1 block text-[1.35rem] font-bold leading-tight text-[#fbeed2] [text-shadow:0_1px_0_rgba(0,0,0,0.35)]">
+              <span className="display mt-1 block text-[1.6rem] !leading-tight tracking-[0.03em] text-[#fbeed2] [text-shadow:0_1px_0_rgba(0,0,0,0.35)]">
                 Abhinav
                 <br />Agro Farm
               </span>

@@ -96,7 +96,7 @@ export default function GallerySlider() {
             </p>
             <h2
               id="home-gallery-title"
-              className="heading-serif mt-3 text-[clamp(2.6rem,5vw,4.4rem)] !leading-[1.05] text-[#173c25]"
+              className="display mt-3 text-[clamp(2.8rem,5.4vw,4.8rem)] text-[#173c25]"
             >
               Moments at the Farm
             </h2>
@@ -108,7 +108,7 @@ export default function GallerySlider() {
           </div>
 
           <a
-            href="/gallery#gallery"
+            href="/gallery#gallery-panel"
             className="inline-flex shrink-0 items-center gap-2.5 rounded-full bg-[#f2be3b] px-7 py-3.5 text-base font-semibold text-[#173c25] shadow-[0_10px_20px_-10px_rgba(120,80,0,0.5)] transition-colors hover:bg-[#173c25] hover:text-[#f8f5ea]"
           >
             View Gallery
@@ -136,7 +136,7 @@ export default function GallerySlider() {
               className="w-[46%] shrink-0 rounded-[20px] bg-white p-1.5 shadow-[0_12px_26px_-16px_rgba(40,50,20,0.45)] ring-1 ring-black/5 sm:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]"
             >
               <a
-                href="/gallery#gallery"
+                href="/gallery#gallery-panel"
                 aria-label={`View gallery photo ${imageNumber}`}
                 className="block overflow-hidden rounded-[15px] focus-visible:outline-4 focus-visible:outline-offset-[-4px] focus-visible:outline-mustard"
               >

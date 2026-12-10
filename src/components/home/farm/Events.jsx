@@ -85,7 +85,7 @@ export default function Events() {
             />
 
             <div className="relative flex h-full min-h-[inherit] max-w-[560px] flex-col justify-end px-8 pb-14 pt-16 sm:ml-auto sm:justify-center sm:py-16 text-[#fbf3dc] sm:px-14 lg:min-h-0 lg:py-0 lg:pr-[2.5%]">
-              <h2 className="heading-serif lg:ml-20 text-[clamp(2.8rem,5.2vw,5rem)] !font-medium !leading-[1.02] [text-shadow:0_2px_12px_rgba(0,0,0,0.25)]">
+              <h2 className="display lg:ml-20 text-[clamp(3rem,5.6vw,5.6rem)] !leading-[0.98] [text-shadow:0_2px_12px_rgba(0,0,0,0.25)]">
                 Weddings &amp; Events Under the Open Sky.
               </h2>
 

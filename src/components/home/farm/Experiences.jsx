@@ -127,7 +127,7 @@ export default function Experiences() {
       <div className="relative mx-auto grid max-w-[1400px] gap-10 px-5 sm:px-6 lg:grid-cols-[0.8fr_0.86fr_1.45fr] lg:items-center lg:gap-8 lg:px-8">
         {/* 1. Heading */}
         <div className="text-center">
-          <h2 className="heading-serif text-[clamp(2.4rem,3.6vw,3.6rem)] !leading-[1.08] text-[#1c3a1a]">
+          <h2 className="display text-[clamp(2.8rem,4.2vw,4.4rem)] !leading-[1] text-[#1c3a1a]">
             Things to Do Between Milking and
             <span className="relative mx-auto mt-3 block w-fit">
               <svg

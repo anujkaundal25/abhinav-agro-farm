@@ -11,7 +11,6 @@ import Experiences from "@/components/home/farm/Experiences";
 import Dairy from "@/components/home/farm/Dairy";
 import Events from "@/components/home/farm/Events";
 import GallerySlider from "@/components/home/GallerySlider";
-import Visit from "@/components/home/farm/Visit";
 
 export default function Home() {
   return (
@@ -29,7 +28,6 @@ export default function Home() {
         <Dairy />
         <Events />
         <GallerySlider />
-        <Visit />
       </main>
       <Footer />
     </>
