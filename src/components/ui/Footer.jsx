@@ -1,4 +1,5 @@
 import Contours from "@/components/ui/Contours";
+import SocialLinks from "@/components/ui/SocialLinks";
 
 const explore = [
   { label: "Home", href: "/#home" },
@@ -29,6 +30,8 @@ export default function Footer() {
               Dehradun. We welcome families, school groups, and guests
               celebrating special occasions.
             </p>
+            <p className="mt-8 text-sm font-semibold text-mustard">Follow us</p>
+            <SocialLinks size="md" tone="light" className="mt-3" />
           </div>
 
           <div>

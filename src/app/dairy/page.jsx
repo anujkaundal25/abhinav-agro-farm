@@ -12,6 +12,7 @@ import {
 } from "react-icons/fi";
 import { GiCow, GiClayBrick, GiButter } from "react-icons/gi";
 import { LuLeaf, LuFlaskConicalOff } from "react-icons/lu";
+import { FaWhatsapp } from "react-icons/fa6";
 import Header from "@/components/ui/Header";
 import Footer from "@/components/ui/Footer";
 import Contours from "@/components/ui/Contours";
@@ -87,44 +88,115 @@ const processSteps = [
   },
 ];
 
+// Full product range. Photos are the farm's real product photos, except
+// ghee, honey, and jaggery, which still use their pack shots.
+const productCategories = ["All", "Milk & Butter", "Curd & Paneer", "Ghee", "Oils & Pantry"];
+
 const products = [
   {
+    src: "/products/sahiwals-pride-milk.webp",
+    name: "A2 Sahiwal Milk",
+    brand: "Sahiwals Pride",
+    size: "Glass bottle",
+    category: "Milk & Butter",
+    detail: "Fresh milk from our indigenous Sahiwal cows, chilled and sealed in glass the same day.",
+    tags: ["A2", "Farm fresh"],
+    bg: "#000000",
+  },
+  {
+    src: "/products/sahiwals-pride-butter.webp",
+    name: "White Butter",
+    brand: "Sahiwals Pride",
+    size: "Fresh block",
+    category: "Milk & Butter",
+    detail: "Soft makhan churned from curd, the way it is made at home in the village.",
+    tags: ["Hand churned"],
+  },
+  {
     src: "/image/products-1.webp",
-    name: "A2 cow ghee",
-    detail: "Slowly clarified",
-    tag: "Flagship Craft",
+    name: "A2 Desi Cow Ghee",
+    brand: "Sahiwals Pride",
+    size: "Glass jar",
+    category: "Ghee",
+    detail: "Our flagship: curd churned by bilona, then slowly clarified into golden, grainy ghee.",
+    tags: ["A2", "Bilona method"],
+    bg: "#ffffff",
+    contain: true,
+    featured: true,
   },
   {
-    src: "/image/products-2.webp",
-    name: "A2 Sahiwal milk",
-    detail: "Fresh from the farm",
-    tag: "Daily Harvest",
+    src: "/products/paneer.webp",
+    name: "Fresh Paneer",
+    brand: "pbay",
+    size: "200 g pack",
+    category: "Curd & Paneer",
+    detail: "Soft, fresh paneer for sabzi, tikka, and parathas. High in protein and calcium.",
+    tags: ["Fresh daily"],
   },
   {
-    src: "/image/products-3.webp",
-    name: "Curd, paneer & butter",
-    detail: "Traditional dairy",
-    tag: "Artisanal",
+    src: "/products/fresh-dahi.webp",
+    name: "Fresh Dahi",
+    brand: "pbay",
+    size: "Single cup",
+    category: "Curd & Paneer",
+    detail: "Thick, set curd made from pasteurised milk and active cultures.",
+    tags: ["Probiotic"],
+  },
+  {
+    src: "/products/diet-dahi.webp",
+    name: "Diet Dahi",
+    brand: "pbay",
+    size: "5 kg bulk pack",
+    category: "Curd & Paneer",
+    detail: "Low-fat curd from skimmed milk, in a bulk pack for families, hotels, and events.",
+    tags: ["Low fat", "Bulk"],
+  },
+  {
+    src: "/products/black-mustard-oil.webp",
+    name: "Black Mustard Oil",
+    brand: "Cultivator Farms",
+    size: "1 litre",
+    category: "Oils & Pantry",
+    detail: "Cold-pressed from A1 grade black mustard seeds. Strong, pungent, and traditional.",
+    tags: ["Cold pressed", "No preservatives"],
+    bg: "#ffffff",
+  },
+  {
+    src: "/products/yellow-mustard-oil.webp",
+    name: "Yellow Mustard Oil",
+    brand: "Cultivator Farms",
+    size: "1 litre",
+    category: "Oils & Pantry",
+    detail: "Cold-pressed from yellow mustard seeds, with a milder taste for everyday cooking.",
+    tags: ["Cold pressed", "No pesticides"],
+    bg: "#ffffff",
   },
   {
     src: "/image/products-4.webp",
-    name: "Natural honey",
-    detail: "Raw and pure",
-    tag: "Farm Pantry",
-  },
-  {
-    src: "/image/products-5.webp",
-    name: "Mustard oil",
-    detail: "Wood-pressed",
-    tag: "Cold-Pressed",
+    name: "Natural Honey",
+    brand: "Sahiwals Pride",
+    size: "Glass jar",
+    category: "Oils & Pantry",
+    detail: "Raw honey from the hives on our farm, collected and bottled with care.",
+    tags: ["Raw"],
+    bg: "#ffffff",
+    contain: true,
   },
   {
     src: "/image/products-6.webp",
     name: "Jaggery",
-    detail: "Naturally made",
-    tag: "Chemical-Free",
+    brand: "Sahiwals Pride",
+    size: "Jar",
+    category: "Oils & Pantry",
+    detail: "Naturally made gur, a chemical-free sweetener for chai, sweets, and cooking.",
+    tags: ["Chemical free"],
+    bg: "#ffffff",
+    contain: true,
   },
 ];
+
+const orderLink = (name) =>
+  `https://wa.me/919259270520?text=${encodeURIComponent(`Hi! I would like to order ${name} from Abhinav Agro Farm.`)}`;
 
 export function DairyHero() {
   return (
@@ -598,136 +670,139 @@ export function MilkProcessSection() {
 }
 
 export function FarmProductsSection() {
-  const [activeProductIndex, setActiveProductIndex] = useState(0);
-  const activeProduct = products[activeProductIndex];
-  const otherProducts = products.filter((_, index) => index !== activeProductIndex);
-  const previewProducts = otherProducts.slice(0, 4);
-  const overlayProduct = otherProducts[4];
+  const [category, setCategory] = useState("All");
+  const featured = products.find((product) => product.featured);
+  const shown = products.filter((product) => category === "All" || product.category === category);
 
   return (
-    <section className="bg-[#f7f4e9] py-20 md:py-28">
+    <section id="products" className="scroll-mt-24 bg-[#f7f4e9] py-20 md:py-28">
       <div className="mx-auto max-w-[1280px] px-5 sm:px-6 lg:px-8">
-        {/* Section Header */}
+        {/* Header */}
         <div className="flex flex-col justify-between gap-6 border-b border-[#13421e]/15 pb-10 md:flex-row md:items-end">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#9b6b19]">
-              Sahiwal’s Pride
+              Our products
             </p>
             <h2 className="display mt-3 text-[clamp(2.6rem,5vw,4.5rem)] leading-[0.98] tracking-tight text-[#11331a]">
-              Made on the farm.
+              Everything we make on the farm.
             </h2>
           </div>
           <p className="max-w-[42ch] text-base leading-relaxed text-[#243829]/85 md:text-lg">
-            Small-batch dairy and pantry staples crafted with care at Abhinav
-            Agro Farm.
+            Milk, butter, and ghee from our Sahiwal cows, fresh curd and paneer,
+            and cold-pressed mustard oil. Order on WhatsApp or pick up at the farm.
           </p>
         </div>
 
-        {/* Select a product to feature it in the large card. */}
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-12">
-          <article className="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#13421e] bg-[#13421e] p-5 text-[#fcfaf2] shadow-[0_24px_48px_-24px_rgba(17,51,26,0.45)] sm:col-span-2 lg:col-span-6 lg:row-span-2">
-            <div className="relative">
-              <div className="relative flex aspect-[4/3.6] items-center justify-center overflow-hidden rounded-[20px] bg-[radial-gradient(circle_at_50%_45%,rgba(244,220,150,0.18),rgba(13,43,20,0.6))]">
-                <img
-                  src={activeProduct.src}
-                  alt={activeProduct.name}
-                  loading="lazy"
-                  className="h-full w-full object-contain p-6 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02] sm:p-8"
-                />
-              </div>
-
-              <span className="absolute left-3.5 top-3.5 rounded-full border border-[#f4dc96]/25 bg-[#11331a]/80 px-3 py-1 text-[11px] font-semibold tracking-wide text-[#f4dc96] backdrop-blur-md">
-                {activeProduct.tag}
-              </span>
+        {/* Featured: ghee */}
+        {featured && (
+          <article className="relative mt-12 grid overflow-hidden rounded-[32px] bg-[#13421e] text-[#fcfaf2] md:grid-cols-[1fr_1.1fr]">
+            <div className="relative flex items-center justify-center bg-[radial-gradient(circle_at_50%_45%,rgba(244,220,150,0.35),rgba(13,43,20,0.2))] p-8">
+              <img src={featured.src} alt={`${featured.brand} ${featured.name}`} loading="lazy" className="max-h-[380px] w-auto object-contain drop-shadow-[0_30px_40px_rgba(0,0,0,0.35)]" />
             </div>
-
-            <div className="relative mt-5 flex items-end justify-between gap-4 pt-1 pr-36 sm:pr-44">
-              <div className="min-w-0">
-                <h3 className="text-2xl font-semibold leading-snug tracking-tight text-[#fcfaf2] sm:text-[1.75rem]">
-                  {activeProduct.name}
-                </h3>
-                <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-[#fcfaf2]/75">
-                  {activeProduct.detail}
-                </p>
+            <div className="flex flex-col justify-center p-8 sm:p-12">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#f4dc96]">Flagship · {featured.brand}</p>
+              <h3 className="display mt-3 text-[clamp(2.4rem,4vw,3.6rem)] text-white">{featured.name}</h3>
+              <p className="mt-4 max-w-[46ch] text-lg leading-relaxed text-[#fcfaf2]/80">{featured.detail}</p>
+              <ul className="mt-6 flex flex-wrap gap-2">
+                {["Indigenous Sahiwal cows", "Clay-pot curd", "Wooden bilona", "Zero additives"].map((item) => (
+                  <li key={item} className="rounded-full border border-[#f4dc96]/30 px-3.5 py-1.5 text-sm text-[#f4dc96]">{item}</li>
+                ))}
+              </ul>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a
+                  href={orderLink(featured.name)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#f4dc96] px-7 py-3.5 font-semibold text-[#13421e] transition-colors hover:bg-[#f8e7b3]"
+                >
+                  <FaWhatsapp aria-hidden="true" className="h-5 w-5" />
+                  Order ghee
+                </a>
+                <a href="#milk-process" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-3.5 font-semibold text-white transition-colors hover:bg-white/10">
+                  How it is made
+                </a>
               </div>
             </div>
-
-            {overlayProduct && (
-              <button
-                type="button"
-                onClick={() => setActiveProductIndex(products.indexOf(overlayProduct))}
-                aria-label={`Feature ${overlayProduct.name}`}
-                className="absolute bottom-4 right-4 z-10 w-32 rounded-[18px] border border-[#13421e]/10 bg-[#fcfaf2] p-2.5 text-left text-[#11331a] shadow-[0_16px_36px_-18px_rgba(0,0,0,0.35)] transition-transform duration-300 hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f4dc96] sm:w-40"
-              >
-                <div className="overflow-hidden rounded-xl bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]">
-                  <img
-                    src={overlayProduct.src}
-                    alt=""
-                    loading="lazy"
-                    className="aspect-[4/3] w-full object-contain p-2"
-                  />
-                </div>
-                <div className="mt-2 flex items-center justify-between gap-1">
-                  <div className="min-w-0">
-                    <p className="truncate text-[9px] font-semibold uppercase tracking-wide text-[#9b6b19]">
-                      {overlayProduct.tag}
-                    </p>
-                    <span className="block truncate text-xs font-bold leading-tight">
-                      {overlayProduct.name}
-                    </span>
-                    <span className="block truncate text-[10px] text-[#3b4f40]">
-                      {overlayProduct.detail}
-                    </span>
-                  </div>
-                  <FiArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" />
-                </div>
-              </button>
-            )}
           </article>
+        )}
 
-          <div className="grid gap-6 sm:col-span-2 sm:grid-cols-2 lg:col-span-6 lg:row-span-2">
-            {previewProducts.map((product) => (
+        {/* Filters */}
+        <div role="group" aria-label="Filter products" className="mt-14 flex flex-wrap gap-2">
+          {productCategories.map((item) => {
+            const count = item === "All" ? products.length : products.filter((product) => product.category === item).length;
+            const active = category === item;
+            return (
               <button
-                key={product.src}
+                key={item}
                 type="button"
-                onClick={() => setActiveProductIndex(products.indexOf(product))}
-                aria-label={`Feature ${product.name}`}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-[#13421e]/12 bg-[#fcfaf2] p-5 text-left text-[#11331a] transition-all duration-500 hover:-translate-y-1 hover:border-[#13421e]/30 hover:shadow-[0_20px_40px_-20px_rgba(19,66,30,0.18)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#13421e]"
+                onClick={() => setCategory(item)}
+                aria-pressed={active}
+                className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${
+                  active ? "bg-[#13421e] text-white" : "bg-white text-[#13421e] ring-1 ring-[#13421e]/15 hover:bg-[#fcfaf2]"
+                }`}
               >
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 origin-bottom scale-y-0 bg-gradient-to-t from-[#f4dc96]/45 via-[#f4dc96]/20 to-transparent transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-y-100"
-                />
-
-                <div className="relative">
-                  <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[20px] bg-[radial-gradient(circle_at_50%_40%,#f8f4e6,#ebe3cc)]">
-                    <img
-                      src={product.src}
-                      alt=""
-                      loading="lazy"
-                      className="h-full w-full object-contain p-4 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
-                    />
-                  </div>
-                  <span className="absolute left-3.5 top-3.5 rounded-full border border-[#13421e]/10 bg-[#fcfaf2]/90 px-3 py-1 text-[11px] font-semibold tracking-wide text-[#13421e] backdrop-blur-md">
-                    {product.tag}
-                  </span>
-                </div>
-
-                <span className="relative mt-5 flex items-end justify-between gap-4 pt-1">
-                  <span className="min-w-0">
-                    <span className="block text-lg font-semibold leading-snug tracking-tight text-[#11331a]">
-                      {product.name}
-                    </span>
-                    <span className="mt-1 block line-clamp-2 text-sm leading-relaxed text-[#3b4f40]">
-                      {product.detail}
-                    </span>
-                  </span>
-                  <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[#13421e]/15 bg-white text-[#13421e] transition-all duration-300 group-hover:border-[#13421e] group-hover:bg-[#13421e] group-hover:text-white">
-                    <FiArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </span>
-                </span>
+                {item} <span className={active ? "text-[#f4dc96]" : "text-[#13421e]/50"}>{count}</span>
               </button>
-            ))}
+            );
+          })}
+        </div>
+
+        {/* All products */}
+        <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {shown.map((product) => (
+            <li
+              key={product.src}
+              className="group flex flex-col overflow-hidden rounded-[24px] bg-[#fcfaf2] ring-1 ring-[#13421e]/10 transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_24px_44px_-24px_rgba(19,66,30,0.35)]"
+            >
+              <div className="relative aspect-[4/5] overflow-hidden" style={{ backgroundColor: product.bg ?? "#ebe3cc" }}>
+                <img
+                  src={product.src}
+                  alt={`${product.brand} ${product.name}, ${product.size}`}
+                  loading="lazy"
+                  className={`h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 ${product.contain ? "object-contain p-6" : "object-cover"}`}
+                />
+                <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-[#13421e] shadow-sm backdrop-blur">
+                  {product.brand}
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col p-5">
+                <div className="flex items-baseline justify-between gap-3">
+                  <h3 className="text-xl font-semibold !leading-tight text-[#11331a]">{product.name}</h3>
+                  <span className="shrink-0 text-xs font-medium text-[#3b4f40]/70">{product.size}</span>
+                </div>
+                <p className="mt-2 text-sm leading-relaxed text-[#3b4f40]">{product.detail}</p>
+                <ul className="mb-5 mt-3 flex flex-wrap gap-1.5">
+                  {product.tags.map((tag) => (
+                    <li key={tag} className="rounded-full bg-[#e8efdb] px-2.5 py-0.5 text-[11px] font-semibold text-[#2f6b1f]">{tag}</li>
+                  ))}
+                </ul>
+                <a
+                  href={orderLink(product.name)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-auto inline-flex items-center justify-center gap-2 rounded-full border border-[#13421e]/15 bg-white px-4 py-2.5 text-sm font-semibold text-[#13421e] transition-colors hover:border-[#25d366] hover:bg-[#25d366] hover:text-white"
+                >
+                  <FaWhatsapp aria-hidden="true" className="h-4 w-4" />
+                  Order on WhatsApp
+                </a>
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        {/* Ordering info */}
+        <div className="mt-12 grid gap-4 rounded-[24px] bg-white/70 p-6 ring-1 ring-[#13421e]/10 sm:grid-cols-3 sm:p-8">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9b6b19]">Customer care</p>
+            <a href="tel:+917300616260" className="mt-1 block text-lg font-semibold text-[#11331a] hover:underline">73006 16260</a>
+          </div>
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9b6b19]">Pick up</p>
+            <p className="mt-1 text-[#11331a]">At the farm in Sahaspur, Dehradun. Ask us about delivery.</p>
+          </div>
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9b6b19]">FSSAI licensed</p>
+            <p className="mt-1 text-[#11331a]">Lic. No. 12623005000326</p>
           </div>
         </div>
       </div>

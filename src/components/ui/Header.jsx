@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { FiArrowUpRight, FiChevronDown, FiMenu, FiPhone, FiX } from "react-icons/fi";
+import { FiArrowUpRight, FiChevronDown, FiMail, FiMapPin, FiMenu, FiPhone, FiX } from "react-icons/fi";
+import SocialLinks from "@/components/ui/SocialLinks";
 import { experiences } from "@/data/experiences";
 
 const links = [
@@ -61,6 +62,48 @@ export default function Header({ overlay = false }) {
             : "bg-limewash/85 backdrop-blur-md"
       }`}
     >
+      {/* Top bar: contact details and social links. Folds away once the page scrolls. */}
+      <div
+        data-dark
+        className={`grid bg-ink text-limewash transition-[grid-template-rows] duration-300 ease-out ${
+          scrolled ? "grid-rows-[0fr]" : "grid-rows-[1fr]"
+        }`}
+      >
+        <div className="overflow-hidden" inert={scrolled || undefined}>
+          <div className="mx-auto flex h-10 max-w-[1200px] items-center justify-between gap-4 px-4 text-[13px] sm:px-6 lg:px-8">
+            <ul className="flex min-w-0 items-center gap-x-5">
+              <li className="hidden md:block">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Abhinav%20Agro%20Farm%2C%20Sahaspur%2C%20Dehradun%2C%20Uttarakhand"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-limewash/85 hover:text-white"
+                >
+                  <FiMapPin aria-hidden="true" className="h-3.5 w-3.5 text-mustard" />
+                  Sahaspur, Dehradun, Uttarakhand
+                </a>
+              </li>
+              <li>
+                <a href="tel:+919259270520" className="inline-flex items-center gap-1.5 text-limewash/85 hover:text-white">
+                  <FiPhone aria-hidden="true" className="h-3.5 w-3.5 text-mustard" />
+                  +91 92592 70520
+                </a>
+              </li>
+              <li className="hidden lg:block">
+                <a href="mailto:abhinavagrofarm@gmail.com" className="inline-flex items-center gap-1.5 text-limewash/85 hover:text-white">
+                  <FiMail aria-hidden="true" className="h-3.5 w-3.5 text-mustard" />
+                  abhinavagrofarm@gmail.com
+                </a>
+              </li>
+            </ul>
+            <div className="flex shrink-0 items-center gap-3">
+              <span className="hidden text-limewash/60 sm:inline">Follow us</span>
+              <SocialLinks size="sm" tone="light" />
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div className="mx-auto flex h-[76px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <a href="/" className="flex items-center gap-3" aria-label="Abhinav Agro Farm home">
           <img
@@ -232,9 +275,12 @@ export default function Header({ overlay = false }) {
             </li>
           ))}
         </ul>
-        <a href="tel:+919259270520" className="mt-auto text-lg text-sage">
-          Call +91 92592 70520
-        </a>
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-4 pt-10">
+          <a href="tel:+919259270520" className="text-lg text-sage">
+            Call +91 92592 70520
+          </a>
+          <SocialLinks size="md" tone="light" />
+        </div>
       </div>
     )}
     </>

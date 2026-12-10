@@ -84,7 +84,7 @@ export default function Hero() {
         id="home"
         ref={heroRef}
         data-dark
-        className="sticky top-0 isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-ink px-5 pb-16 pt-28"
+        className="sticky top-0 isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-ink px-5 pb-16 pt-36"
       >
         <img
           src="/image/main-hero-section.webp"
