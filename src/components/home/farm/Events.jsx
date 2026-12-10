@@ -1,5 +1,5 @@
 import { FaCheck } from "react-icons/fa6";
-import { LuArrowRight, LuBedDouble, LuCalendarHeart, LuGraduationCap } from "react-icons/lu";
+import { LuArrowRight, LuBedDouble, LuCalendarHeart, LuTrees } from "react-icons/lu";
 
 const occasions = [
   "Destination weddings",
@@ -86,7 +86,7 @@ export default function Events() {
 
             <div className="relative flex h-full min-h-[inherit] max-w-[560px] flex-col justify-end px-8 pb-14 pt-16 sm:ml-auto sm:justify-center sm:py-16 text-[#fbf3dc] sm:px-14 lg:min-h-0 lg:py-0 lg:pr-[2.5%]">
               <h2 className="heading-serif lg:ml-20 text-[clamp(2.8rem,5.2vw,5rem)] !font-medium !leading-[1.02] [text-shadow:0_2px_12px_rgba(0,0,0,0.25)]">
-                Celebrate Under the Open Sky.
+                Weddings &amp; Events Under the Open Sky.
               </h2>
 
               {/* Golden sprig */}
@@ -107,7 +107,7 @@ export default function Events() {
                 href="/contact#enquiry"
                 className="mt-8 lg:ml-20 inline-flex w-fit items-center gap-3 rounded-full bg-[#f2be3b] px-7 py-3.5 font-semibold text-[#1c3a1a] shadow-[0_10px_20px_-10px_rgba(0,0,0,0.5)] transition-colors hover:bg-[#f6cd5e]"
               >
-                Enquire about your date
+                Get Event Package &amp; Pricing
                 <LuArrowRight aria-hidden="true" className="h-5 w-5" />
               </a>
             </div>
@@ -135,28 +135,94 @@ export default function Events() {
             </ul>
           </div>
 
-          <div id="education" className="flex scroll-mt-24 flex-col md:border-l md:border-[#1c3a1a]/12 md:px-8">
-            <InfoHeading Icon={LuGraduationCap}>School &amp; College Visits</InfoHeading>
+          <div className="flex flex-col md:border-l md:border-[#1c3a1a]/12 md:px-8">
+            <InfoHeading Icon={LuTrees}>Lawns &amp; Event Space</InfoHeading>
             <p className="mt-6 leading-relaxed text-[#1c3a1a]/90">
-              Students see dairy, fish, mushroom, and vegetable farming up
-              close, with demonstrations designed for groups.
+              A large open lawn with gazebos, garden paths, and tented areas,
+              with room for a mandap, stage, dining, and parking.
             </p>
             <Greenhouse className="mt-auto w-full max-w-[340px] self-center pt-8" />
           </div>
 
           <div id="stay" className="flex scroll-mt-24 flex-col md:border-l md:border-[#1c3a1a]/12 md:pl-8">
-            <InfoHeading Icon={LuBedDouble}>Stay the Night</InfoHeading>
+            <InfoHeading Icon={LuBedDouble}>Stay for Guests</InfoHeading>
             <p className="mt-6 leading-relaxed text-[#1c3a1a]/90">
-              Ask us about rooms, availability, dining, and group arrangements
-              for a weekend on the farm.
+              Rooms on the property for family and guests, with farm-cooked
+              meals and a pool. Ask us about availability for your dates.
             </p>
             <Farmhouse className="mt-auto w-full max-w-[300px] self-center pt-8" />
+          </div>
+        </div>
+
+        {/* Real photos of the property */}
+        <div className="mt-14">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h3 className="display text-[clamp(2rem,3.4vw,2.8rem)] text-ink">See the Venue</h3>
+            <p className="max-w-[44ch] text-ink/70">
+              The property, the garden, the event space, and the rooms, just as
+              they are.
+            </p>
+          </div>
+          <ul className="mt-6 grid auto-rows-[220px] grid-cols-2 gap-3 md:auto-rows-[240px] md:grid-cols-4">
+            {venuePhotos.map((photo) => (
+              <li
+                key={photo.src}
+                className={`group relative overflow-hidden rounded-[20px] bg-[#e8e4d2] ${photo.className ?? ""}`}
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                />
+                <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-sm font-semibold text-ink backdrop-blur">
+                  {photo.label}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="mt-10 flex flex-col items-start gap-5 rounded-[28px] bg-ink px-7 py-8 text-limewash sm:flex-row sm:items-center sm:justify-between sm:px-10">
+          <div>
+            <p className="display text-[clamp(1.8rem,3vw,2.4rem)] text-white">
+              Planning a wedding or an event?
+            </p>
+            <p className="mt-2 max-w-[52ch] text-limewash/75">
+              Tell us the date and number of guests. We will send packages,
+              menus, and pricing.
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-3">
+            <a
+              href="/farm-tour/events-weddings"
+              className="rounded-full border border-white/30 px-7 py-3.5 font-semibold text-white transition-colors hover:bg-white/10"
+            >
+              Explore the venue
+            </a>
+            <a
+              href="/contact#enquiry"
+              className="inline-flex items-center gap-3 rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
+            >
+              Get Event Package &amp; Pricing
+              <LuArrowRight aria-hidden="true" className="h-5 w-5" />
+            </a>
           </div>
         </div>
       </div>
     </section>
   );
 }
+
+const venuePhotos = [
+  { src: "/gallery/6.jpeg", alt: "The open event lawn with tents and a garden bench", label: "Event lawn", className: "col-span-2 row-span-2" },
+  { src: "/gallery/7.jpeg", alt: "A screened gazebo with seating on the lawn", label: "Gazebo" },
+  { src: "/image/home-services-resort.webp", alt: "A guest room with sofas and a bed", label: "Guest rooms" },
+  { src: "/gallery/3.jpeg", alt: "Garden walkway lined with flowering plants", label: "Gardens" },
+  { src: "/image/home-services-pool.webp", alt: "The swimming pool", label: "Pool" },
+  { src: "/gallery/9.jpeg", alt: "The farmhouse building and front garden", label: "Farmhouse", className: "col-span-2" },
+  { src: "/gallery/14.jpeg", alt: "Open grounds beside the polyhouses", label: "Open grounds", className: "col-span-2" },
+];
 
 // Icon in a soft green circle, serif title, and a leafy brush underline.
 function InfoHeading({ Icon, children }) {

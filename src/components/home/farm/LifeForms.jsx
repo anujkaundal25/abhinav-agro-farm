@@ -2,15 +2,16 @@ import { TbMushroom, TbFish } from "react-icons/tb";
 import { LuMilk, LuSprout, LuFlower2, LuLeaf } from "react-icons/lu";
 import { GiBee, GiChicken, GiGoat } from "react-icons/gi";
 
+// Real farm photos where we have them; fisheries, mustard and beekeeping still use stock images.
 const units = [
-  { title: "Mushroom Farming", text: "Growing rooms, cultivation conditions, and harvesting.", Icon: TbMushroom, tint: "#fbe9de", color: "#e0956b" },
-  { title: "Dairy Farming", href: "/dairy", text: "Cattle care, feeding, milking, and dairy management.", Icon: LuMilk, tint: "#e4edf7", color: "#5b8fc9" },
-  { title: "Fisheries", text: "Pond management and fish-rearing methods.", Icon: TbFish, tint: "#dcf1f5", color: "#3aa6c0" },
-  { title: "Vegetable Farming", text: "Seasonal beds and natural growing practices.", Icon: LuSprout, tint: "#e3f1df", color: "#3f8a3a" },
-  { title: "Mustard Farming", text: "The crop cycle from sowing to oil production.", Icon: LuFlower2, tint: "#fbf3cf", color: "#d4ac12" },
-  { title: "Beekeeping", text: "Beekeeping, pollination, and honey production.", Icon: GiBee, tint: "#fcecd2", color: "#d9951c" },
-  { title: "Poultry Farming", text: "Bird care, daily farm routines, and egg production.", Icon: GiChicken, tint: "#fbe3e1", color: "#d0473f" },
-  { title: "Goat Farming", text: "Breeds, feeding, and everyday animal husbandry.", Icon: GiGoat, tint: "#f0e6f7", color: "#9a5cc6" },
+  { title: "Mushroom Farming", image: "/gallery/23.jpeg", text: "Growing rooms, cultivation conditions, and harvesting.", Icon: TbMushroom, tint: "#fbe9de", color: "#e0956b" },
+  { title: "Dairy Farming", image: "/gallery/17.jpeg", href: "/dairy", text: "Cattle care, feeding, milking, and dairy management.", Icon: LuMilk, tint: "#e4edf7", color: "#5b8fc9" },
+  { title: "Fisheries", image: "/agriculture/3.webp", text: "Pond management and fish-rearing methods.", Icon: TbFish, tint: "#dcf1f5", color: "#3aa6c0" },
+  { title: "Vegetable Farming", image: "/gallery/15.jpeg", text: "Seasonal beds and natural growing practices.", Icon: LuSprout, tint: "#e3f1df", color: "#3f8a3a" },
+  { title: "Mustard Farming", image: "/agriculture/5.webp", text: "The crop cycle from sowing to oil production.", Icon: LuFlower2, tint: "#fbf3cf", color: "#d4ac12" },
+  { title: "Beekeeping", image: "/agriculture/6.webp", text: "Beekeeping, pollination, and honey production.", Icon: GiBee, tint: "#fcecd2", color: "#d9951c" },
+  { title: "Poultry Farming", image: "/gallery/4.jpeg", text: "Bird care, daily farm routines, and egg production.", Icon: GiChicken, tint: "#fbe3e1", color: "#d0473f" },
+  { title: "Goat Farming", image: "/gallery/19.jpeg", text: "Breeds, feeding, and everyday animal husbandry.", Icon: GiGoat, tint: "#f0e6f7", color: "#9a5cc6" },
 ];
 
 export default function LifeForms() {
@@ -89,7 +90,7 @@ export default function LifeForms() {
 
         {/* Right: the units */}
         <ul className="space-y-3">
-          {units.map(({ title, text, Icon, tint, color, href = "/farm-tour#farm-stops" }, index) => (
+          {units.map(({ title, image, text, Icon, tint, color, href = "/farm-tour#farm-stops" }) => (
             <li key={title}>
               <a
                 href={href}
@@ -97,7 +98,7 @@ export default function LifeForms() {
                 className="group grid grid-cols-[110px_1fr] items-center overflow-hidden rounded-[999px] bg-white/85 p-1.5 pr-4 shadow-[0_10px_30px_-14px_rgba(23,60,37,0.45)] ring-1 ring-white backdrop-blur-sm transition-[translate,box-shadow] duration-300 hover:-translate-x-1.5 hover:shadow-[0_18px_40px_-14px_rgba(23,60,37,0.55)] sm:grid-cols-[150px_1fr_64px] md:grid-cols-[170px_minmax(0,1fr)_minmax(0,1.15fr)_64px] md:pr-3">
                 <div className="h-[74px] overflow-hidden sm:h-[78px]" style={{ clipPath: "url(#lf-swoosh)" }}>
                   <img
-                    src={`/agriculture/${index + 1}.webp`}
+                    src={image}
                     alt={title}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"

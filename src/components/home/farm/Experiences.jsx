@@ -27,7 +27,7 @@ const experiences = [
     id: "organic-farm",
     title: "Organic Farm",
     Icon: PiPlantFill,
-    image: "/image/home-services-organic.webp",
+    image: "/gallery/16.jpeg",
     features: [
       { Icon: LuSprout, text: "Walk through chemical-free fields and seasonal beds." },
       { Icon: LuCarrot, text: "Pick seasonal produce grown in fertile Sahaspur soil." },
@@ -60,7 +60,7 @@ const experiences = [
     id: "yoga-retreats",
     title: "Yoga Retreats",
     Icon: GrYoga,
-    image: "/image/home-services-yoga.webp",
+    image: "/gallery/6.jpeg",
     features: [
       { Icon: LuSunrise, text: "Morning pranayama on the lawn at sunrise." },
       { Icon: LuWind, text: "Guided meditation with the hills on the horizon." },
@@ -71,7 +71,7 @@ const experiences = [
     id: "sports",
     title: "Sports",
     Icon: FaFutbol,
-    image: "/image/home-services-sports.webp",
+    image: "/gallery/14.jpeg",
     features: [
       { Icon: FaFutbol, text: "Open green grounds for cricket and football." },
       { Icon: LuTrophy, text: "Friendly matches, team days, and tournaments." },
@@ -82,7 +82,7 @@ const experiences = [
     id: "parties",
     title: "Parties & Birthdays",
     Icon: FaCakeCandles,
-    image: "/image/home-services-parties.webp",
+    image: "/gallery/7.jpeg",
     features: [
       { Icon: FaPeopleGroup, text: "Celebrate birthdays, reunions, and get-togethers on the farm." },
       { Icon: FaTractor, text: "Fun activities with village food, tractor rides, and games for children." },

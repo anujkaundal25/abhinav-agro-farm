@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { FiMapPin } from "react-icons/fi";
 import Contours from "@/components/ui/Contours";
+import { experiences } from "@/data/experiences";
 
 // Positions are percentages of the drone photo as cropped below
 // (16:9, object-position center 30%).
@@ -113,27 +114,38 @@ export default function Hero() {
             <FiMapPin aria-hidden="true" className="h-4 w-4 text-mustard" />
             Sahaspur, Dehradun
           </p>
-          <h1 className="hero-display display mx-auto mt-6 max-w-[14ch] text-[clamp(3.2rem,9vw,7.5rem)] text-white">
-            Spend a day on a working farm.
+          <h1 className="hero-display display mx-auto mt-6 max-w-[16ch] text-[clamp(3.2rem,8.4vw,7rem)] text-white">
+            Beyond the City,{" "}
+            <span className="text-mustard">Closer to Nature.</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-[56ch] text-lg leading-relaxed text-white/85">
-            Walk through the dairy, the fish pond, and the vegetable beds, then
-            stay for village food, a swim, or a celebration under the open sky.
+          <p className="mx-auto mt-6 max-w-[58ch] text-lg leading-relaxed text-white/85">
+            Experience authentic village life, farm activities, traditional
+            food, nature, and unforgettable moments with your family.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href="/contact#enquiry"
-              className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
+              className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
             >
               Plan your visit
             </a>
             <a
-              href="/farm-tour"
-              className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
+              href="#activities"
+              className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
             >
-              Take the farm tour
+              See farm activities
             </a>
           </div>
+          <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/80">
+            {experiences.map((item, i) => (
+              <li key={item.slug} className="flex items-center gap-5">
+                {i > 0 && <span aria-hidden="true" className="h-1 w-1 rounded-full bg-mustard" />}
+                <a href={item.href} className="underline-offset-4 hover:text-white hover:underline">
+                  {item.title}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

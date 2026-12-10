@@ -199,12 +199,28 @@ export default function Motion() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let cleanupReveals = () => {};
     let cleanupMagnetic = () => {};
-    const id = requestAnimationFrame(() => {
+    let cancelled = false;
+    let idleId = 0;
+    let rafId = 0;
+    const start = () => {
+      if (cancelled) return;
       cleanupReveals = setupReveals();
       cleanupMagnetic = setupMagnetic();
-    });
+    };
+    // React hydrates the page in chunks. Adding reveal classes before a
+    // component hydrates causes a hydration mismatch, so wait until the page
+    // has loaded and the main thread is idle.
+    const whenIdle = () => {
+      if ("requestIdleCallback" in window) idleId = window.requestIdleCallback(start, { timeout: 1500 });
+      else rafId = requestAnimationFrame(start);
+    };
+    if (document.readyState === "complete") whenIdle();
+    else window.addEventListener("load", whenIdle, { once: true });
     return () => {
-      cancelAnimationFrame(id);
+      cancelled = true;
+      window.removeEventListener("load", whenIdle);
+      if (idleId) window.cancelIdleCallback(idleId);
+      cancelAnimationFrame(rafId);
       cleanupReveals();
       cleanupMagnetic();
     };
