@@ -65,7 +65,6 @@ const verticals = [
     src: "/gallery/27.jpeg",
     alt: "Milk cans and steel vats in the milk processing unit",
     position: "50% 50%",
-    extra: { label: "Explore Sahiwals Pride", href: "https://www.sahiwalspride.com" },
   },
 ];
 
@@ -93,40 +92,29 @@ export default function Verticals() {
             <li key={item.title} className={`relative ${item.wide ? "sm:col-span-2" : ""}`}>
               <a
                 href={item.href}
-                className="group relative isolate flex h-full min-h-[460px] flex-col justify-end overflow-hidden rounded-[24px] bg-ink p-6 pb-7 text-white shadow-[0_24px_50px_-30px_rgba(29,53,39,0.7)]"
+                className="group relative isolate flex h-full min-h-[270px] flex-col justify-end overflow-hidden rounded-[20px] p-5 pb-6 text-white shadow-[0_24px_50px_-30px_rgba(29,53,39,0.7)] sm:min-h-[300px] lg:min-h-[270px]"
               >
                 <img
                   src={item.src}
                   alt={item.alt}
                   loading="lazy"
-                  className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                  className="absolute inset-0 -z-20 h-full w-full object-cover brightness-110 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
                   style={{ objectPosition: item.position }}
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0f2117] from-25% via-[#0f2117]/70 via-55% to-transparent"
+                  className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgba(15,33,23,0.88)_0%,rgba(15,33,23,0.38)_38%,rgba(15,33,23,0.04)_72%,transparent_100%)]"
                 />
                 <span className="absolute left-6 top-5 text-sm font-semibold text-white/80">
                   0{index + 1}
                 </span>
                 <LuArrowUpRight
                   aria-hidden="true"
-                  className="absolute right-5 top-5 h-10 w-10 rounded-full bg-white/15 p-2.5 backdrop-blur transition-colors group-hover:bg-mustard group-hover:text-ink"
+                  className="absolute right-4 top-4 h-9 w-9 rounded-full bg-white/15 p-2.5 backdrop-blur transition-colors group-hover:bg-mustard group-hover:text-ink"
                 />
-                <h3 className="display text-[1.9rem] text-white">{item.title}</h3>
-                <span className="mt-1.5 text-sm font-semibold text-mustard">{item.tagline}</span>
-                <p className={`mt-3 max-w-[56ch] text-sm leading-relaxed text-white/80 ${item.extra ? "pb-9" : ""}`}>{item.text}</p>
+                <h3 className="display max-w-[16ch] text-[1.55rem] leading-[1.02] text-white">{item.title}</h3>
+                <span className="mt-1.5 text-xs font-semibold leading-snug text-mustard sm:text-sm">{item.tagline}</span>
               </a>
-              {item.extra && (
-                <a
-                  href={item.extra.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="absolute bottom-6 left-6 text-sm font-semibold text-white underline decoration-mustard decoration-2 underline-offset-4 hover:text-mustard"
-                >
-                  {item.extra.label}
-                </a>
-              )}
             </li>
           ))}
         </ul>

@@ -237,7 +237,7 @@ function ExperienceSections() {
                   <LuLeaf aria-hidden="true" className="h-3.5 w-3.5" />
                   {current.eyebrow}
                 </span>
-                <span className="font-mono text-sm font-bold text-stone-400">
+                <span className="text-sm font-bold text-stone-400">
                   {current.number} / 09
                 </span>
               </div>

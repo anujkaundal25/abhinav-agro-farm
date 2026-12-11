@@ -235,7 +235,7 @@ export function DairyHero() {
             <span className="display block text-[clamp(2.6rem,4.4vw,4.35rem)] font-bold leading-[0.96] tracking-[-0.02em]">
               From the cow,
             </span>
-            <span className="relative mt-0.5 inline-flex items-center font-serif italic text-[clamp(2.8rem,4.6vw,4.55rem)] font-semibold leading-[0.96] text-[#9b6b19]">
+            <span className="relative mt-0.5 inline-flex items-center text-[clamp(2.8rem,4.6vw,4.55rem)] leading-[0.96] text-[#9b6b19]">
               by hand.
               <svg
                 viewBox="0 0 220 24"
@@ -449,8 +449,8 @@ export function DairyPhilosophy() {
           </span>
         </div>
 
-        {/* Serif Headline with Curved Yellow Swoosh */}
-        <h2 className="mt-5 font-serif text-[clamp(2.1rem,4.1vw,3.45rem)] font-bold leading-[1.12] tracking-[-0.02em] text-[#0f2916]">
+        {/* Headline with Curved Yellow Swoosh */}
+        <h2 className="mt-5 text-[clamp(2.1rem,4.1vw,3.45rem)] leading-[1.08] text-[#0f2916]">
           We turn farm-fresh milk into real dairy products with careful hands and
           an{" "}
           <span className="relative inline-block">
@@ -557,7 +557,7 @@ export function MilkProcessSection() {
             </p>
             <h2 className="display mt-4 text-[clamp(2.8rem,5.2vw,4.75rem)] leading-[0.98] text-white">
               Five steps to{" "}
-              <span className="font-serif italic font-normal text-[#f0cf75]">
+              <span className="text-[#f0cf75]">
                 golden ghee.
               </span>
             </h2>

@@ -153,12 +153,6 @@ export default function Packages() {
                         <FaWhatsapp aria-hidden="true" className="h-4 w-4" />
                         Book this package
                       </a>
-                      <a
-                        href={pkg.href}
-                        className="text-sm font-semibold text-limewash underline decoration-mustard decoration-2 underline-offset-4 hover:text-white"
-                      >
-                        See the details
-                      </a>
                     </div>
                   </div>
                 </li>

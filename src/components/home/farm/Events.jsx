@@ -235,7 +235,7 @@ function InfoHeading({ Icon, children }) {
         <Icon aria-hidden="true" className="h-8 w-8" />
       </span>
       <div className="min-w-0">
-        <h3 className="heading-serif text-[1.5rem] !font-bold !leading-tight text-[#173c25] xl:text-[1.6rem]">{children}</h3>
+        <h3 className="heading-serif text-[1.5rem] !leading-tight text-[#173c25] xl:text-[1.6rem]">{children}</h3>
         <svg aria-hidden="true" viewBox="0 0 240 22" className="mt-1 h-5 w-full max-w-[240px] text-[#6aa33a]">
           <path fill="currentColor" d="M2 14 C60 8 140 8 206 11 C140 11 70 13 4 17 Z" />
           <path fill="currentColor" d="M206 11 C212 2 226 0 236 3 C230 11 218 14 206 11 Z" />

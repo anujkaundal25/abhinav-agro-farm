@@ -299,28 +299,22 @@ h6 * {
   }
 }
 
-/* Headings that should use the sans body font instead of the condensed display face. */
+/* One typeface system site-wide: legacy heading variants now use the same
+   display face (Anton) as every other heading, so no section looks different. */
 :is(h1, h2, h3, h4, span).heading-sans,
-:is(h1, h2, h3, h4, span).heading-sans * {
-  font-family: var(--font-poppins), "Poppins Fallback", system-ui, sans-serif !important;
-  font-stretch: normal;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-}
-
-/* Headings in the bold serif face (e.g. "Bring Your People Together."). */
+:is(h1, h2, h3, h4, span).heading-sans *,
 :is(h1, h2, h3, h4, span).heading-serif,
 :is(h1, h2, h3, h4, span).heading-serif * {
-  font-family: var(--font-serif), Georgia, "Times New Roman", serif !important;
-  font-stretch: normal;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
+  font-stretch: condensed;
+  font-weight: 400 !important;
+  font-style: normal;
+  letter-spacing: 0.03em;
 }
 
-/* Brush-script word inside a serif heading (e.g. "Sunset."). */
-.heading-serif .script-word,
+/* Formerly a brush script: now simply follows the surrounding text's font. */
 .script-word {
-  font-family: var(--font-script), "Brush Script MT", cursive !important;
-  font-weight: 400;
-  letter-spacing: 0;
+  font-family: inherit !important;
+  font-style: normal;
+  letter-spacing: inherit;
 }

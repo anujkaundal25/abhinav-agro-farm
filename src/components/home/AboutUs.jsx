@@ -228,7 +228,7 @@ function AboutUs() {
           {/* RIGHT COLUMN: Layout & Brochure Content */}
           <div className="lg:col-span-6 lg:pl-4">
             <div className="mb-3">
-              <span className="inline-flex items-center gap-1.5 text-[#5a3b22] font-serif italic text-lg font-semibold">
+              <span className="inline-flex items-center gap-1.5 text-[#5a3b22] text-sm font-semibold uppercase tracking-[0.14em]">
                 <LuLeaf
                   aria-hidden="true"
                   className="w-5 h-5 text-[#1c6937] fill-[#1c6937]"

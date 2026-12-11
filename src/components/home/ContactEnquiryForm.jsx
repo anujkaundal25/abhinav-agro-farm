@@ -44,7 +44,7 @@ export default function ContactEnquiryForm() {
           <FaEnvelope aria-hidden="true" className="h-6 w-6" />
         </span>
         <div>
-          <h3 className="heading-serif text-[clamp(1.7rem,2.6vw,2.2rem)] !font-bold !leading-tight text-[#173c25]">
+          <h3 className="heading-serif text-[clamp(1.7rem,2.6vw,2.2rem)] !leading-tight text-[#173c25]">
             Send an Enquiry
           </h3>
           <p className="mt-1 text-sm leading-relaxed text-[#1c3a1a]/70">
