@@ -63,7 +63,7 @@ export const experiences = [
       "A full day of hands-on learning on a working farm. Students see dairy, mushroom, poultry, and vegetable farming up close, try traditional food preparation, and go home with a participation certificate.",
     hero: [
       { src: "/gallery/17.jpeg", alt: "Cows feeding in the dairy shed", caption: "The Sahiwal dairy" },
-      { src: "/gallery/23.jpeg", alt: "The mushroom polyhouse", caption: "Mushroom polyhouse" },
+      { src: "/orignal/2.webp", alt: "The mushroom polyhouse", caption: "Mushroom polyhouse" },
       { src: "/gallery/1.jpeg", alt: "A white rabbit eating fresh greens", caption: "Lunch for the rabbits" },
     ],
     pass: [
@@ -76,7 +76,7 @@ export const experiences = [
     day: [
       { when: "Arrival", title: "Welcome and safety briefing", text: "Students are split into small groups, each with a farm guide, and learn the rules for moving around the animals.", src: "/gallery/9.jpeg", alt: "The farmhouse and front garden" },
       { when: "Lesson 1", title: "Dairy farming", text: "How Sahiwal cows are fed, cared for, and milked, and how milk is chilled and tested in the milk unit.", src: "/gallery/27.jpeg", alt: "Milk cans and steel vats in the milk processing unit" },
-      { when: "Lesson 2", title: "Mushrooms and vegetables", text: "Inside the polyhouse: growing conditions, harvesting, and natural methods in the vegetable beds.", src: "/gallery/23.jpeg", alt: "The mushroom polyhouse" },
+      { when: "Lesson 2", title: "Mushrooms and vegetables", text: "Inside the polyhouse: growing conditions, harvesting, and natural methods in the vegetable beds.", src: "/orignal/2.webp", alt: "The mushroom polyhouse" },
       { when: "Lesson 3", title: "Animal care", text: "Feeding and caring for goats, poultry, rabbits, and horses, and what each animal gives the farm.", src: "/gallery/4.jpeg", alt: "Hens feeding in the poultry unit" },
       { when: "Lesson 4", title: "Traditional food preparation", text: "Curd setting, butter churning, and chulha cooking in clay pots, followed by lunch.", src: "/gallery/11.jpeg", alt: "Clay pots on a mud stove" },
       { when: "Wrap-up", title: "Tractor tour and certificates", text: "A tractor trolley ride around the farm units, then a participation certificate for every student.", src: "/gallery/20.jpeg", alt: "Tractors in the farm shed" },
