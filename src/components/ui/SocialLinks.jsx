@@ -1,4 +1,4 @@
-import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa6";
+import { FaFacebookF, FaInstagram, FaWhatsapp, FaYoutube } from "react-icons/fa6";
 
 // Social profiles. Set `href` once a profile is live; without one the icon
 // shows as disabled ("coming soon").
@@ -6,6 +6,7 @@ export const socials = [
   { name: "Instagram", Icon: FaInstagram, href: "https://www.instagram.com/abhinavagrofarm2026/" },
   { name: "Facebook", Icon: FaFacebookF, href: null },
   { name: "WhatsApp", Icon: FaWhatsapp, href: "https://wa.me/919259270520" },
+  { name: "YouTube", Icon: FaYoutube, href: "#" },
 ];
 
 const sizes = {
