@@ -85,7 +85,7 @@ export default function Education() {
             {/* Participation certificate */}
             <figure
               aria-label="Sample participation certificate"
-              className="relative z-10 mx-auto -mt-16 w-[88%] max-w-[380px] -rotate-2 rounded-[6px] bg-[#fffaf0] p-2 shadow-[0_30px_50px_-24px_rgba(40,30,10,0.6)] sm:-mt-24"
+              className="relative z-10 mx-auto -mt-16 w-[88%] max-w-[380px] rotate-2 rounded-[6px] bg-[#fffaf0] p-2 shadow-[0_30px_50px_-24px_rgba(40,30,10,0.6)] sm:-mt-24"
             >
               <div className="rounded-[3px] border-2 border-double border-[#b88a2a] px-6 py-6 text-center">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8a6a22]">

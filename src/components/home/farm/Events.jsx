@@ -30,12 +30,12 @@ const TORN_EDGE = tornEdge();
 
 export default function Events() {
   return (
-    <section id="events" className="scroll-mt-24 bg-limewash py-20 md:py-28">
+    <section id="stay" className="scroll-mt-24 bg-limewash py-20 md:py-28">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
         {/* Torn-paper banner: photo with a watercolour wash behind the text */}
         <div className="drop-shadow-[0_18px_30px_rgba(40,50,20,0.28)]">
           <div
-            className="relative isolate min-h-[660px] overflow-hidden bg-[#f6efdc] sm:min-h-[600px] lg:aspect-[2.05/1] lg:min-h-0"
+            className="relative isolate min-h-[660px] overflow-hidden bg-[#f6efdc] sm:min-h-[600px] lg:min-h-[640px]"
             style={{ clipPath: "url(#torn-edge)" }}
           >
             <img
@@ -84,9 +84,10 @@ export default function Events() {
               className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1d4a22] from-45% via-[#1d4a22]/80 via-60% to-transparent to-80% sm:hidden"
             />
 
-            <div className="relative flex h-full min-h-[inherit] max-w-[560px] flex-col justify-end px-8 pb-14 pt-16 sm:ml-auto sm:justify-center sm:py-16 text-[#fbf3dc] sm:px-14 lg:min-h-0 lg:py-0 lg:pr-[2.5%]">
-              <h2 className="display lg:ml-20 text-[clamp(3rem,5.6vw,5.6rem)] !leading-[0.98] [text-shadow:0_2px_12px_rgba(0,0,0,0.25)]">
-                Weddings &amp; Events Under the Open Sky.
+            <div className="relative flex h-full min-h-[inherit] max-w-[600px] flex-col justify-end px-8 pb-14 pt-16 sm:ml-auto sm:justify-center sm:py-16 text-[#fbf3dc] sm:px-14 lg:py-20 lg:pr-[2.5%]">
+              <h2 className="display lg:ml-20 text-[clamp(2.8rem,4.6vw,4.4rem)] !leading-[1] [text-shadow:0_2px_12px_rgba(0,0,0,0.25)]">
+                <span className="block text-[0.42em] tracking-[0.06em] text-[#f2be3b]">Stay &amp; Celebrate</span>
+                Rooms, Lawns &amp; the Open Sky.
               </h2>
 
               {/* Golden sprig */}
@@ -100,8 +101,9 @@ export default function Events() {
               </svg>
 
               <p className="mt-6 lg:ml-20 max-w-[42ch] text-base leading-relaxed text-[#fbf3dc]/90 sm:text-lg">
-                Enjoy a wide lawn, views of the hills, and farm food on the table.
-                We help you plan the setup, the menu, and the day.
+                Stay a night or two in our countryside rooms, or bring everyone
+                together for a wedding, birthday, or team day. We help with the
+                rooms, the menu, and the setup.
               </p>
               <a
                 href="/contact#enquiry"
@@ -122,8 +124,18 @@ export default function Events() {
         </svg>
 
         <div className="mt-14 grid gap-12 rounded-[28px] bg-[#f8f5e6] px-6 py-10 md:grid-cols-3 md:gap-0 md:px-4">
+          <div className="flex flex-col md:pr-8">
+            <InfoHeading Icon={LuBedDouble}>Stay for Guests</InfoHeading>
+            <p className="mt-6 leading-relaxed text-[#1c3a1a]/90">
+              Countryside rooms on the property for weekend getaways, families,
+              and wedding guests, with farm-cooked meals and a pool. Ask us
+              about availability for your dates.
+            </p>
+            <Farmhouse className="mt-auto w-full max-w-[300px] self-center pt-8" />
+          </div>
+
           {/* We host */}
-          <div className="md:pr-8">
+          <div className="md:border-l md:border-[#1c3a1a]/12 md:px-8">
             <InfoHeading Icon={LuCalendarHeart}>We Host</InfoHeading>
             <ul className="mt-6 space-y-2.5">
               {occasions.map((occasion) => (
@@ -135,7 +147,7 @@ export default function Events() {
             </ul>
           </div>
 
-          <div className="flex flex-col md:border-l md:border-[#1c3a1a]/12 md:px-8">
+          <div className="flex flex-col md:border-l md:border-[#1c3a1a]/12 md:pl-8">
             <InfoHeading Icon={LuTrees}>Lawns &amp; Event Space</InfoHeading>
             <p className="mt-6 leading-relaxed text-[#1c3a1a]/90">
               A large open lawn with gazebos, garden paths, and tented areas,
@@ -143,21 +155,12 @@ export default function Events() {
             </p>
             <Greenhouse className="mt-auto w-full max-w-[340px] self-center pt-8" />
           </div>
-
-          <div id="stay" className="flex scroll-mt-24 flex-col md:border-l md:border-[#1c3a1a]/12 md:pl-8">
-            <InfoHeading Icon={LuBedDouble}>Stay for Guests</InfoHeading>
-            <p className="mt-6 leading-relaxed text-[#1c3a1a]/90">
-              Rooms on the property for family and guests, with farm-cooked
-              meals and a pool. Ask us about availability for your dates.
-            </p>
-            <Farmhouse className="mt-auto w-full max-w-[300px] self-center pt-8" />
-          </div>
         </div>
 
         {/* Real photos of the property */}
         <div className="mt-14">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h3 className="display text-[clamp(2rem,3.4vw,2.8rem)] text-ink">See the Venue</h3>
+            <h3 className="display text-[clamp(2rem,3.4vw,2.8rem)] text-ink">See the Rooms &amp; Venue</h3>
             <p className="max-w-[44ch] text-ink/70">
               The property, the garden, the event space, and the rooms, just as
               they are.
@@ -186,11 +189,11 @@ export default function Events() {
         <div className="mt-10 flex flex-col items-start gap-5 rounded-[28px] bg-ink px-7 py-8 text-limewash sm:flex-row sm:items-center sm:justify-between sm:px-10">
           <div>
             <p className="display text-[clamp(1.8rem,3vw,2.4rem)] text-white">
-              Planning a wedding or an event?
+              Planning a stay, a wedding, or an event?
             </p>
             <p className="mt-2 max-w-[52ch] text-limewash/75">
-              Tell us the date and number of guests. We will send packages,
-              menus, and pricing.
+              Tell us the date and number of guests. We will send room
+              availability, packages, menus, and pricing.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-3">

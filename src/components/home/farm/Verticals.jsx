@@ -1,56 +1,61 @@
 import { LuArrowUpRight } from "react-icons/lu";
 
-// The four ways people use the farm. Every photo here is a real photo of the property.
+// The four main ways people use the farm. Every photo here is a real photo of the property.
 const verticals = [
   {
-    title: "Farm Tourism",
-    audience: "Families and tourists",
-    text: "A day of tractor rides, animals, fields, and open air.",
+    title: "Family Days",
+    audience: "Families and friends",
+    text: "Tractor rides, animals, village lunch, and the pool.",
     href: "/farm-tour/farm-tourism",
     src: "/image/Open-air-farm-life.webp",
     alt: "A visitor riding a horse across the farm's green field",
     position: "50% 55%",
   },
   {
-    title: "Educational Visits",
+    title: "Farm Stays",
+    audience: "Couples, families, and groups",
+    text: "Countryside rooms, farm-cooked meals, and quiet evenings.",
+    href: "#stay",
+    src: "/image/home-services-resort.webp",
+    alt: "A guest room at the farm with sofas and a bed",
+    position: "50% 50%",
+  },
+  {
+    title: "School Trips",
     audience: "Schools and colleges",
-    text: "Practical farming lessons with a participation certificate.",
+    text: "Hands-on farming lessons with a participation certificate.",
     href: "/farm-tour/educational-visits",
     src: "/gallery/17.jpeg",
     alt: "Cows feeding in the farm's dairy shed",
     position: "50% 50%",
   },
   {
-    title: "Events & Weddings",
-    audience: "Celebrations and corporate events",
+    title: "Celebrations",
+    audience: "Weddings, birthdays, and team days",
     text: "An open lawn, gazebos, and rooms for your guests.",
     href: "/farm-tour/events-weddings",
     src: "/gallery/2.jpeg",
     alt: "The event lawn with a gazebo and white tents",
     position: "40% 50%",
   },
-  {
-    title: "Village Experiences",
-    audience: "Anyone who misses the village",
-    text: "Chulha food in clay pots and slow country days.",
-    href: "/farm-tour/village-experiences",
-    src: "/gallery/11.jpeg",
-    alt: "Clay pots simmering on a traditional mud stove",
-    position: "50% 60%",
-  },
 ];
 
 export default function Verticals() {
   return (
-    <section id="ways-to-visit" className="scroll-mt-24 bg-limewash pb-20 md:pb-28">
+    <section id="experiences" className="scroll-mt-24 pb-20 pt-16 md:pb-28 md:pt-24">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
         <div className="grid gap-6 md:grid-cols-[1.1fr_1fr] md:items-end">
-          <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">
-            Four Ways to Spend Time on the Farm
-          </h2>
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-silt">
+              Something for everyone
+            </p>
+            <h2 className="display mt-3 text-[clamp(2.6rem,5vw,4.5rem)] text-ink">
+              Explore Our Experiences
+            </h2>
+          </div>
           <p className="max-w-[46ch] text-lg leading-relaxed text-ink/70">
-            Come for a family day, bring your class, celebrate a wedding, or
-            just slow down and live the village way for a while.
+            Come for a family day, stay the night, bring your class, or
+            celebrate with everyone you love, on a real working farm.
           </p>
         </div>
 
@@ -86,6 +91,17 @@ export default function Verticals() {
             </li>
           ))}
         </ul>
+
+        <p className="mt-8 text-ink/70">
+          Want it slower?{" "}
+          <a
+            href="/farm-tour/village-experiences"
+            className="font-semibold text-ink underline decoration-mustard decoration-2 underline-offset-4 hover:decoration-ink"
+          >
+            Spend a village day cooking on the chulha
+          </a>
+          .
+        </p>
       </div>
     </section>
   );

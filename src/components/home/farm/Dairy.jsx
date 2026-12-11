@@ -6,6 +6,13 @@ const steps = [
   { name: "A2 Ghee", text: "Slowly heated and clarified, then filtered and packed." },
 ];
 
+// Traditional food served on the farm. Real photos.
+const food = [
+  { src: "/gallery/11.jpeg", alt: "Food simmering in clay pots on a mud stove", title: "Cooked on the chulha", text: "Village meals cooked slowly over a wood fire in mitti ke bartan." },
+  { src: "/gallery/16.jpeg", alt: "Rows of leafy vegetables in the organic beds", title: "Picked from our beds", text: "Seasonal vegetables grown without chemicals, a few steps from the kitchen." },
+  { src: "/gallery/27.jpeg", alt: "Milk cans and steel vats in the milk processing unit", title: "Milk, curd & makhan", text: "Fresh from our Sahiwal cows: lassi, curd set in clay, and hand-churned butter." },
+];
+
 // Real product photos sent by the farm. Ghee uses its pack shot until a photo arrives.
 const products = [
   { src: "/products/sahiwals-pride-milk.webp", name: "A2 Sahiwal Milk", detail: "Sahiwals Pride, glass bottle", bg: "bg-black" },
@@ -20,19 +27,49 @@ const products = [
 
 export default function Dairy() {
   return (
-    <section id="dairy" className="scroll-mt-24 bg-paper py-20 md:py-28">
+    <section id="farm-to-table" className="scroll-mt-24 bg-paper py-20 md:py-28">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-8">
         <div className="grid gap-6 md:grid-cols-[1.2fr_1fr] md:items-end">
-          <h2 className="display text-[clamp(2.6rem,5vw,4.5rem)] text-ink">
-            From Our Cows to Your Kitchen
-          </h2>
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-silt">
+              Traditional food &amp; Sahiwals Pride
+            </p>
+            <h2 className="display mt-3 text-[clamp(2.6rem,5vw,4.5rem)] text-ink">
+              From Farm to Table
+            </h2>
+          </div>
           <p className="max-w-[46ch] text-lg leading-relaxed text-ink/70">
-            Our dairy brand, Sahiwals Pride, makes A2 ghee by hand in five steps.
-            Visitors can watch each one at the milk processing unit.
+            What you eat here grows here. Meals come from our fields and our
+            cows, and the same dairy goes home with you under our own brand,
+            Sahiwals Pride.
           </p>
         </div>
 
-        <div className="relative mt-16">
+        <ul className="mt-12 grid gap-5 md:grid-cols-3">
+          {food.map((item) => (
+            <li key={item.title} className="group relative isolate flex aspect-[4/3] flex-col justify-end overflow-hidden rounded-[22px] bg-ink p-6 text-white">
+              <img
+                src={item.src}
+                alt={item.alt}
+                loading="lazy"
+                className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+              />
+              <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0f2117]/90 via-[#0f2117]/30 to-transparent" />
+              <h3 className="display text-[1.8rem] text-white">{item.title}</h3>
+              <p className="mt-1.5 max-w-[40ch] text-sm leading-relaxed text-white/85">{item.text}</p>
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-20 flex flex-wrap items-end justify-between gap-4">
+          <h3 className="display text-[clamp(2rem,3.4vw,2.8rem)] text-ink">How We Make A2 Ghee</h3>
+          <p className="max-w-[44ch] text-ink/70">
+            Five steps, done by hand. Visitors can watch each one at the milk
+            processing unit.
+          </p>
+        </div>
+
+        <div className="relative mt-12">
         <div aria-hidden="true" className="furrow absolute left-0 right-0 top-[22px] hidden lg:block" />
         <ol className="relative grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
           {steps.map((step, index) => (
