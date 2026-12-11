@@ -133,7 +133,7 @@ export default function Hero() {
               href="#activities"
               className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
             >
-              See farm activities
+              Explore More
             </a>
           </div>
           <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/80">

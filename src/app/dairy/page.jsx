@@ -113,7 +113,7 @@ const products = [
     tags: ["Hand churned"],
   },
   {
-    src: "/image/products-1.webp",
+    src: "/products/ghee.webp",
     name: "A2 Desi Cow Ghee",
     brand: "Sahiwals Pride",
     size: "Glass jar",
