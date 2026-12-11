@@ -10,9 +10,10 @@ import FarmFriends from "@/components/home/farm/FarmFriends";
 import Events from "@/components/home/farm/Events";
 import TraditionalFood from "@/components/home/farm/TraditionalFood";
 import Dairy from "@/components/home/farm/Dairy";
-import Reviews from "@/components/home/farm/Reviews";
+// import Reviews from "@/components/home/farm/Reviews";
 import FarmMap from "@/components/home/farm/FarmMap";
 import GallerySlider from "@/components/home/GallerySlider";
+import GoogleReviews from "@/components/home/GoogleReviews";
 
 // Hidden sections: kept in the code but not shown on the homepage.
 // To show one again, uncomment its import here and its tag below.
@@ -48,8 +49,9 @@ export default function Home() {
         {/* 08 From farm to table: traditional food preparation, then Sahiwals Pride */}
         <TraditionalFood />
         <Dairy />
+        <GoogleReviews />
         {/* 09 Guest stories & reviews */}
-        <Reviews />
+        {/* <Reviews /> */}
         {/* 10 Explore the farm: aerial map and gallery */}
         <FarmMap />
         <GallerySlider />

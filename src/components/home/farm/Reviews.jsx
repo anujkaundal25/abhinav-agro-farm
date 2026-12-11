@@ -41,6 +41,16 @@ export default function Reviews() {
           </p>
         </div>
 
+        <div className="mt-12 overflow-hidden rounded-[24px] bg-paper ring-1 ring-ink/10">
+          <iframe
+            src="https://widgets.sociablekit.com/google-reviews/iframe/25735120"
+            title="Google reviews"
+            frameBorder="0"
+            width="100%"
+            height="1000"
+          />
+        </div>
+
         {reviews.length > 0 ? (
           <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {reviews.map((review) => (
