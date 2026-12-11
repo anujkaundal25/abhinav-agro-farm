@@ -10,7 +10,7 @@ function GoogleReviews() {
         style={{
           border: 'none',
           width: '100%',
-          height: '1000px',
+          height: '620px', // widget content is ~600px tall on desktop and mobile
           display: 'block',
         }}
       />
