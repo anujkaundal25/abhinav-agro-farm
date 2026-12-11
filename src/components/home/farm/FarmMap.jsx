@@ -51,7 +51,7 @@ export default function FarmMap() {
   }, []);
 
   return (
-    <section id="explore" className="relative isolate scroll-mt-24 overflow-hidden bg-limewash pt-20 md:pt-28">
+    <section id="explore" className="relative isolate scroll-mt-24 overflow-hidden bg-limewash pt-20 md:pt-10">
       <Contours className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[640px] w-full text-ink/[0.09]" />
 
       <div className="relative mx-auto max-w-4xl px-5 pb-12 text-center">
