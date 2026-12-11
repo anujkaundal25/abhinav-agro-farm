@@ -84,13 +84,13 @@ export default function Hero({ children }) {
               href="#experiences"
               className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
             >
-              Explore Experiences
+              Plan Your Visit
             </a>
             <a
               href="/contact#enquiry"
               className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
             >
-              Plan Your Visit
+              Explore more
             </a>
           </div>
           <ul className="mx-auto mt-8 hidden sm:flex max-w-3xl flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/80">
