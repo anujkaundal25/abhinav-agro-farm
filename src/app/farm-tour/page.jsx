@@ -70,8 +70,8 @@ const farmStops = [
       "Step inside temperature-regulated dark rooms to see mycelium fruiting blocks and delicate hand-harvesting techniques.",
     bestTime: "11:00 AM – 2:00 PM",
     duration: "20 mins",
-    image: "/image/agriculture-1.webp",
-    alt: "Mushroom cultivation",
+    image: "/orignal/2.webp",
+    alt: "Mushrooms growing on bamboo racks",
     coords: { x: 72, y: 68 },
   },
   {

@@ -54,12 +54,18 @@ export default function FarmMap() {
     <section id="explore" className="relative isolate scroll-mt-24 overflow-hidden bg-limewash pt-20 md:pt-28">
       <Contours className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[640px] w-full text-ink/[0.09]" />
 
-      <div className="relative mx-auto max-w-3xl px-5 pb-10 text-center">
-        <p className="text-sm font-semibold uppercase tracking-[0.14em] text-silt">The farm from above</p>
-        <h2 className="display mt-3 text-[clamp(2.4rem,6vw,4.5rem)] text-ink">Explore the Farm</h2>
-        <p className="mx-auto mt-4 max-w-[56ch] text-lg leading-relaxed text-ink/75">
-          Walk through the dairy, the fish pond, and the vegetable beds, then
-          stay for village food, a swim, or a celebration under the open sky.
+      <div className="relative mx-auto max-w-4xl px-5 pb-12 text-center">
+        <p className="text-sm font-semibold uppercase tracking-[0.14em] text-silt">Explore the Farm</p>
+        <h2 className="display mt-3 text-[clamp(2.4rem,6vw,4.5rem)] text-ink">The Farm Seen from Above</h2>
+        <p className="mt-4 text-[clamp(1.3rem,2.4vw,1.8rem)] text-[#3f7d22]">
+          <span className="heading-serif">&ldquo;Under the Same Sky, Closer to Nature.&rdquo;</span>
+        </p>
+        <p className="mx-auto mt-4 max-w-[60ch] text-lg leading-relaxed text-ink/75">
+          A living dairy and organic farm where families, schools, tourists and
+          corporate groups come to experience authentic farm life. From fresh
+          vegetables to A2 ghee made in clay pots, almost everything you enjoy
+          here comes straight from our land, bringing you closer to the roots of
+          nature and sustainable living.
         </p>
       </div>
 

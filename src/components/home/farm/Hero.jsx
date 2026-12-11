@@ -39,7 +39,7 @@ export default function Hero({ children }) {
         id="home"
         ref={heroRef}
         data-dark
-        className="sticky top-0 isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-ink px-5 pb-16 pt-36"
+        className="sticky top-0 isolate flex min-h-[100svh] items-center justify-center overflow-hidden bg-ink px-5 pb-20 pt-32 sm:pt-36"
       >
         <img
           src="/image/main-hero-section.webp"
@@ -69,29 +69,31 @@ export default function Hero({ children }) {
             <FiMapPin aria-hidden="true" className="h-4 w-4 text-mustard" />
             Sahaspur, Dehradun
           </p>
-          <h1 className="hero-display display mx-auto mt-6 max-w-[16ch] text-[clamp(3.2rem,8.4vw,7rem)] text-white">
-            Beyond the City,{" "}
-            <span className="text-mustard">Closer to Nature.</span>
+          <h1 className="hero-display display mx-auto mt-6 max-w-[20ch] text-[clamp(2.8rem,6.4vw,5.6rem)] text-white">
+            Where Nature Meets Learning and Experience the{" "}
+            <span className="text-mustard">Roots of Life.</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-[58ch] text-lg leading-relaxed text-white/85">
-            Experience authentic village life, farm activities, traditional
-            food, nature, and unforgettable moments with your family.
+          <p className="mx-auto mt-5 max-w-[64ch] text-base leading-relaxed text-white/85 sm:mt-6 sm:text-lg">
+            Welcome to Abhinav Agro Farm, where authentic farming, experiential
+            learning and unforgettable countryside experiences come together.
+            Discover the beauty of rural life through agriculture, animal
+            husbandry, farm activities and nature-based adventures.
           </p>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <a
-              href="/contact#enquiry"
-              className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
-            >
-              Plan your visit
-            </a>
+          <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <a
               href="#experiences"
+              className="rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
+            >
+              Explore Experiences
+            </a>
+            <a
+              href="/contact#enquiry"
               className="rounded-full bg-white px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-limewash"
             >
-              Explore More
+              Plan Your Visit
             </a>
           </div>
-          <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/80">
+          <ul className="mx-auto mt-8 hidden sm:flex max-w-3xl flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/80">
             {experiences.map((item, i) => (
               <li key={item.slug} className="flex items-center gap-5">
                 {i > 0 && <span aria-hidden="true" className="h-1 w-1 rounded-full bg-mustard" />}

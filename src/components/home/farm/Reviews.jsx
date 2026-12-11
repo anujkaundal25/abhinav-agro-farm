@@ -13,7 +13,7 @@ const reviews = [];
 const moments = [
   { src: "/image/home-services-pool.webp", alt: "Children playing in the farm's swimming pool", caption: "Afternoons in the pool" },
   { src: "/image/Open-air-farm-life.webp", alt: "A visitor riding a horse across the farm's green field", caption: "First horse ride" },
-  { src: "/gallery/19.jpeg", alt: "A goat eating from a feeding tray", caption: "Feeding time" },
+  { src: "/orignal/5.webp", alt: "A school group gathered for a photo at the farm", caption: "A school trip to remember" },
 ];
 
 function Stars({ rating }) {

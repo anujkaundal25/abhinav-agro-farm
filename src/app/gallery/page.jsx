@@ -10,12 +10,15 @@ import Header from "@/components/ui/Header";
 // grid; `src` is the full photo shown in the viewer.
 const g = (n) => ({ src: `/gallery/${n}.jpeg`, thumb: `/gallery/thumbs/${n}.webp` });
 const im = (name) => ({ src: `/image/${name}.webp`, thumb: `/gallery/thumbs/${name}.webp` });
+const og = (n) => ({ src: `/orignal/${n}.webp`, thumb: `/gallery/thumbs/orignal-${n}.webp` });
 
 const photos = [
   { ...im("main-hero-section"), category: "Aerial Views", caption: "The farm from above, with fields stretching to the hills" },
   { ...g(2), category: "Lawns & Events", caption: "The event lawn with its gazebo and tents" },
+  { ...og(5), category: "Learning & Training", caption: "A school group on their farm visit" },
   { ...g(17), category: "Dairy & Kitchen", caption: "Our Sahiwal cows at feeding time" },
   { ...g(1), category: "Animals", caption: "A white rabbit with fresh greens" },
+  { ...og(1), category: "Tractors", caption: "Our tractor collection in the shed" },
   { ...g(20), category: "Tractors", caption: "The tractor shed" },
   { ...g(16), category: "Fields & Polyhouses", caption: "Seasonal vegetable beds" },
   { ...g(11), category: "Dairy & Kitchen", caption: "Slow cooking in clay pots on the chulha" },
@@ -23,6 +26,8 @@ const photos = [
   { ...g(9), category: "Stay & Play", caption: "The farmhouse and front garden" },
   { ...g(13), category: "Animals", caption: "A horse grazing by the trees" },
   { ...g(23), category: "Fields & Polyhouses", caption: "The mushroom polyhouse" },
+  { ...og(2), category: "Fields & Polyhouses", caption: "Mushrooms growing on bamboo racks" },
+  { ...og(4), category: "Learning & Training", caption: "Students with fresh greens in the polyhouse" },
   { ...g(7), category: "Lawns & Events", caption: "A screened gazebo for small gatherings" },
   { ...g(27), category: "Dairy & Kitchen", caption: "Inside the milk processing unit" },
   { ...g(12), category: "Animals", caption: "Ducks out for a walk" },
@@ -31,6 +36,8 @@ const photos = [
   { ...g(5), category: "Animals", caption: "Roosters in the poultry yard" },
   { ...im("home-services-pool"), category: "Stay & Play", caption: "Children in the swimming pool" },
   { ...g(6), category: "Lawns & Events", caption: "Open lawn ready for a celebration" },
+  { ...og(3), category: "Lawns & Events", caption: "The lawn lit up for an evening event" },
+  { ...og(6), category: "Learning & Training", caption: "Hands-on training at the compost beds" },
   { ...g(18), category: "Dairy & Kitchen", caption: "Fodder time in the dairy shed" },
   { ...g(15), category: "Fields & Polyhouses", caption: "Fruit trees along the farm path" },
   { ...g(10), category: "Animals", caption: "A sun conure in the aviary" },
@@ -41,6 +48,7 @@ const photos = [
   { ...im("home-services-resort"), category: "Stay & Play", caption: "A guest room at the farm" },
   { ...g(4), category: "Animals", caption: "Hens in the poultry unit" },
   { ...g(14), category: "Fields & Polyhouses", caption: "Open ground beside the polyhouses" },
+  { ...og(7), category: "Learning & Training", caption: "Interns learning vermicomposting" },
   { ...g(22), category: "Animals", caption: "A monkey in its enclosure" },
   { ...g(25), category: "Stay & Play", caption: "The play area by the farmhouse" },
   { ...g(28), category: "Animals", caption: "Pigeons in the dovecote" },
@@ -55,6 +63,7 @@ const categories = [
   "Fields & Polyhouses",
   "Tractors",
   "Lawns & Events",
+  "Learning & Training",
   "Stay & Play",
 ];
 

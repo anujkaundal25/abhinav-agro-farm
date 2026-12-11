@@ -8,7 +8,7 @@ const activities = [
   {
     title: "Tractor Trolley Rides",
     text: "Ride through the fields in a tractor trolley, the way the village gets around.",
-    src: "/gallery/20.jpeg",
+    src: "/orignal/1.webp",
     alt: "A row of tractors in the farm's tractor shed",
     Icon: FaTractor,
     className: "lg:col-span-2 lg:row-span-2",
@@ -29,8 +29,8 @@ const activities = [
     Icon: GiCow,
   },
   {
-    title: "Milk & Ghee Making",
-    text: "Watch milk being chilled, set into curd, and slowly turned into A2 ghee.",
+    title: "Ghee Prepared in Mitti ki Handi",
+    text: "Watch the butter being slowly simmered in traditional clay pots to produce aromatic, golden A2 cow ghee.",
     src: "/gallery/27.jpeg",
     alt: "Milk cans and steel vats inside the milk processing unit",
     Icon: LuMilk,

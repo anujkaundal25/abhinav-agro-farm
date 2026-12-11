@@ -3,20 +3,13 @@ const steps = [
   { name: "Fresh Milk", text: "Filtered, quality-checked, and chilled in our milk unit." },
   { name: "Curd", text: "Set the traditional way, in clay pots." },
   { name: "Butter", text: "Churned from the curd to separate fresh butter." },
-  { name: "A2 Ghee", text: "Slowly heated and clarified, then filtered and packed." },
+  { name: "A2 Ghee", text: "Slowly simmered in a mitti ki handi until golden, then filtered and packed." },
 ];
 
-// Traditional food served on the farm. Real photos.
-const food = [
-  { src: "/gallery/11.jpeg", alt: "Food simmering in clay pots on a mud stove", title: "Cooked on the chulha", text: "Village meals cooked slowly over a wood fire in mitti ke bartan." },
-  { src: "/gallery/16.jpeg", alt: "Rows of leafy vegetables in the organic beds", title: "Picked from our beds", text: "Seasonal vegetables grown without chemicals, a few steps from the kitchen." },
-  { src: "/gallery/27.jpeg", alt: "Milk cans and steel vats in the milk processing unit", title: "Milk, curd & makhan", text: "Fresh from our Sahiwal cows: lassi, curd set in clay, and hand-churned butter." },
-];
-
-// Real product photos sent by the farm. Ghee uses its pack shot until a photo arrives.
+// Real product photos sent by the farm.
 const products = [
   { src: "/products/sahiwals-pride-milk.webp", name: "A2 Sahiwal Milk", detail: "Sahiwals Pride, glass bottle", bg: "bg-black" },
-  { src: "/image/products-1.webp", name: "A2 Desi Cow Ghee", detail: "Sahiwals Pride, bilona method", fit: "object-contain p-4", bg: "bg-white" },
+  { src: "/products/ghee.webp", name: "A2 Desi Sahiwal Cow Ghee", detail: "Sahiwals Pride, made in mitti ki handi", fit: "object-contain p-4", bg: "bg-[#f6ecd2]" },
   { src: "/products/sahiwals-pride-butter.webp", name: "White Butter", detail: "Sahiwals Pride, fresh churned" },
   { src: "/products/paneer.webp", name: "Fresh Paneer", detail: "pbay, 200 g pack" },
   { src: "/products/fresh-dahi.webp", name: "Fresh Dahi", detail: "pbay, single cup" },
@@ -32,52 +25,36 @@ export default function Dairy() {
         <div className="grid gap-6 md:grid-cols-[1.2fr_1fr] md:items-end">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-silt">
-              Traditional food &amp; Sahiwals Pride
+              Fresh from our fields &amp; Sahiwal herd
             </p>
             <h2 className="display mt-3 text-[clamp(2.6rem,5vw,4.5rem)] text-ink">
               From Farm to Table
             </h2>
           </div>
           <p className="max-w-[46ch] text-lg leading-relaxed text-ink/70">
-            What you eat here grows here. Meals come from our fields and our
-            cows, and the same dairy goes home with you under our own brand,
-            Sahiwals Pride.
+            What you eat here grows here: seasonal vegetables from our
+            chemical-free beds and dairy from our own Sahiwal cows. The same
+            goodness goes home with you under our brand, Sahiwals Pride.
           </p>
         </div>
 
-        <ul className="mt-12 grid gap-5 md:grid-cols-3">
-          {food.map((item) => (
-            <li key={item.title} className="group relative isolate flex aspect-[4/3] flex-col justify-end overflow-hidden rounded-[22px] bg-ink p-6 text-white">
-              <img
-                src={item.src}
-                alt={item.alt}
-                loading="lazy"
-                className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
-              />
-              <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0f2117]/90 via-[#0f2117]/30 to-transparent" />
-              <h3 className="display text-[1.8rem] text-white">{item.title}</h3>
-              <p className="mt-1.5 max-w-[40ch] text-sm leading-relaxed text-white/85">{item.text}</p>
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-20 flex flex-wrap items-end justify-between gap-4">
-          <h3 className="display text-[clamp(2rem,3.4vw,2.8rem)] text-ink">How We Make A2 Ghee</h3>
-          <p className="max-w-[44ch] text-ink/70">
-            Five steps, done by hand. Visitors can watch each one at the milk
-            processing unit.
+        <div className="mt-14 flex flex-wrap items-end justify-between gap-4">
+          <h3 className="display text-[clamp(2rem,3.4vw,2.8rem)] text-ink">From Our Sahiwal Cows to Your Table</h3>
+          <p className="max-w-[48ch] text-ink/70">
+            Five steps, done by hand at our milk processing unit. Visitors can
+            watch every one.
           </p>
         </div>
 
-        <div className="relative mt-12">
-        <div aria-hidden="true" className="furrow absolute left-0 right-0 top-[22px] hidden lg:block" />
-        <ol className="relative grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
+        <div className="relative mt-10">
+          <div aria-hidden="true" className="furrow absolute left-0 right-0 top-[22px] hidden lg:block" />
+          <ol className="relative grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6">
           {steps.map((step, index) => (
             <li key={step.name} className="relative">
               <span className="relative grid h-11 w-11 place-items-center rounded-full bg-mustard text-lg font-bold text-ink ring-8 ring-paper">
                 {index + 1}
               </span>
-              <h3 className="mt-5 text-xl font-semibold text-ink">{step.name}</h3>
+              <h3 className="heading-sans mt-5 text-xl text-ink">{step.name}</h3>
               <p className="mt-1.5 max-w-[28ch] leading-relaxed text-ink/65">{step.text}</p>
             </li>
           ))}
@@ -109,17 +86,39 @@ export default function Dairy() {
           ))}
         </ul>
 
-        <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <a
-            href="/contact#enquiry"
-            className="rounded-full bg-ink px-7 py-3.5 font-semibold text-limewash transition-colors hover:bg-[#2a4a37]"
-          >
-            Order Farm Products
-          </a>
-          <a href="tel:+917300616260" className="font-semibold text-ink underline decoration-mustard decoration-2 underline-offset-[6px] hover:decoration-ink">
-            Customer care: 73006 16260
-          </a>
+        {/* Sahiwals Pride brand band */}
+        <div className="mt-14 flex flex-col gap-6 rounded-[28px] bg-[#f6ecd2] px-7 py-8 sm:px-10 lg:flex-row lg:items-center lg:justify-between">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-silt">Our dairy brand</p>
+            <p className="display mt-2 text-[clamp(1.9rem,3vw,2.5rem)] text-ink">Sahiwals Pride</p>
+            <p className="mt-2 max-w-[56ch] text-ink/70">
+              Sahiwal cow milk, traditional A2 ghee, and farm-fresh dairy,
+              bringing authentic dairy goodness to your table.
+            </p>
+          </div>
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            <a
+              href="https://www.sahiwalspride.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-full bg-mustard px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-[#ecc25a]"
+            >
+              Visit sahiwalspride.com
+            </a>
+            <a
+              href="/contact#enquiry"
+              className="inline-flex items-center justify-center rounded-full bg-ink px-7 py-3.5 font-semibold text-limewash transition-colors hover:bg-[#2a4a37]"
+            >
+              Order Farm Products
+            </a>
+          </div>
         </div>
+        <p className="mt-5 text-ink/70">
+          Customer care:{" "}
+          <a href="tel:+917300616260" className="font-semibold text-ink underline decoration-mustard decoration-2 underline-offset-[6px] hover:decoration-ink">
+            73006 16260
+          </a>
+        </p>
       </div>
     </section>
   );

@@ -4,7 +4,7 @@ import { GiBee, GiChicken, GiGoat } from "react-icons/gi";
 
 // Real farm photos where we have them; fisheries, mustard and beekeeping still use stock images.
 const units = [
-  { title: "Mushroom Farming", image: "/gallery/23.jpeg", text: "Growing rooms, cultivation conditions, and harvesting.", Icon: TbMushroom, tint: "#fbe9de", color: "#e0956b" },
+  { title: "Mushroom Farming", image: "/orignal/2.webp", text: "Growing rooms, cultivation conditions, and harvesting.", Icon: TbMushroom, tint: "#fbe9de", color: "#e0956b" },
   { title: "Dairy Farming", image: "/gallery/17.jpeg", href: "/dairy", text: "Cattle care, feeding, milking, and dairy management.", Icon: LuMilk, tint: "#e4edf7", color: "#5b8fc9" },
   { title: "Fisheries", image: "/agriculture/3.webp", text: "Pond management and fish-rearing methods.", Icon: TbFish, tint: "#dcf1f5", color: "#3aa6c0" },
   { title: "Vegetable Farming", image: "/gallery/15.jpeg", text: "Seasonal beds and natural growing practices.", Icon: LuSprout, tint: "#e3f1df", color: "#3f8a3a" },

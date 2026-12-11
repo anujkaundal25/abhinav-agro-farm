@@ -28,7 +28,7 @@ export default function DayAtFarm() {
 
         <div className="relative mt-14">
           <div aria-hidden="true" className="furrow absolute left-0 right-0 top-[22px] hidden lg:block" />
-          <ol className="-mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-5 [&::-webkit-scrollbar]:hidden">
+          <ol className="-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-5 [&::-webkit-scrollbar]:hidden">
             {day.map((step, index) => (
               <li key={step.title} className="relative w-[78%] shrink-0 snap-start sm:w-auto">
                 <div className="flex items-center gap-3">

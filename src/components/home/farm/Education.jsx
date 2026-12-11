@@ -72,10 +72,10 @@ export default function Education() {
           <div className="relative">
             <div className="grid h-[420px] grid-cols-2 grid-rows-2 gap-3 sm:h-[520px]">
               <div className="row-span-2 overflow-hidden rounded-[22px]">
-                <img src="/gallery/23.jpeg" alt="The mushroom polyhouse" loading="lazy" className="h-full w-full object-cover" />
+                <img src="/orignal/2.webp" alt="Mushrooms growing on bamboo racks" loading="lazy" className="h-full w-full object-cover" />
               </div>
               <div className="overflow-hidden rounded-[22px]">
-                <img src="/gallery/1.jpeg" alt="A white rabbit eating fresh greens" loading="lazy" className="h-full w-full object-cover" />
+                <img src="/orignal/4.webp" alt="Students holding fresh greens in the polyhouse" loading="lazy" className="h-full w-full object-cover" />
               </div>
               <div className="overflow-hidden rounded-[22px]">
                 <img src="/gallery/27.jpeg" alt="Inside the milk processing unit" loading="lazy" className="h-full w-full object-cover" />

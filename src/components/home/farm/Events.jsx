@@ -224,7 +224,7 @@ const venuePhotos = [
   { src: "/gallery/3.jpeg", alt: "Garden walkway lined with flowering plants", label: "Gardens" },
   { src: "/image/home-services-pool.webp", alt: "The swimming pool", label: "Pool" },
   { src: "/gallery/9.jpeg", alt: "The farmhouse building and front garden", label: "Farmhouse", className: "col-span-2" },
-  { src: "/gallery/14.jpeg", alt: "Open grounds beside the polyhouses", label: "Open grounds", className: "col-span-2" },
+  { src: "/orignal/3.webp", alt: "The event lawn lit up for an evening celebration", label: "Evening events", className: "col-span-2" },
 ];
 
 // Icon in a soft green circle, serif title, and a leafy brush underline.

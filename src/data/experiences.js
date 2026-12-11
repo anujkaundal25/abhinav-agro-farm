@@ -21,7 +21,7 @@ export const experiences = [
       "Bring the family to a working farm at the foot of the hills. Ride a tractor trolley through the fields, feed the animals, eat village food, and let the children run on open grass all day.",
     hero: [
       { src: "/image/Open-air-farm-life.webp", alt: "A visitor riding a horse across the farm's green field", caption: "Horse rides on the lawn" },
-      { src: "/gallery/20.jpeg", alt: "Tractors lined up in the farm's tractor shed", caption: "Our tractor fleet" },
+      { src: "/orignal/1.webp", alt: "Tractors lined up in the farm's tractor shed", caption: "Our tractor fleet" },
       { src: "/gallery/12.jpeg", alt: "Ducks walking across the farmyard", caption: "Morning duck parade" },
     ],
     pass: [
@@ -32,7 +32,7 @@ export const experiences = [
     ],
     dayTitle: "How a farm day unfolds",
     day: [
-      { when: "Morning", title: "Tractor trolley ride", text: "Climb aboard and ride through the fields past the dairy sheds, polyhouses, and fish pond.", src: "/gallery/21.jpeg", alt: "Tractors in the farm shed" },
+      { when: "Morning", title: "Tractor trolley ride", text: "Climb aboard and ride through the fields past the dairy sheds, polyhouses, and fish pond.", src: "/orignal/1.webp", alt: "Tractors lined up in the farm's tractor shed" },
       { when: "Late morning", title: "Meet the animals", text: "Feed the cows and goats, say hello to the rabbits, ducks, and horses, and learn how each one is looked after.", src: "/gallery/19.jpeg", alt: "A goat eating from a feeding tray" },
       { when: "Midday", title: "Village lunch", text: "Simple, filling food cooked slowly on a chulha in mitti ke bartan, with fresh farm milk and curd.", src: "/gallery/11.jpeg", alt: "Food simmering in clay pots on a mud stove" },
       { when: "Afternoon", title: "Pool, swings, and horse rides", text: "Cool off in the pool, play on the lawn, or take a gentle horse ride with our team.", src: "/image/home-services-pool.webp", alt: "Children playing in the farm's swimming pool" },
@@ -64,7 +64,7 @@ export const experiences = [
     hero: [
       { src: "/gallery/17.jpeg", alt: "Cows feeding in the dairy shed", caption: "The Sahiwal dairy" },
       { src: "/orignal/2.webp", alt: "The mushroom polyhouse", caption: "Mushroom polyhouse" },
-      { src: "/gallery/1.jpeg", alt: "A white rabbit eating fresh greens", caption: "Lunch for the rabbits" },
+      { src: "/orignal/4.webp", alt: "Students holding fresh greens in the polyhouse", caption: "Learning in the polyhouse" },
     ],
     pass: [
       { label: "For", value: "Schools & colleges" },
@@ -74,14 +74,14 @@ export const experiences = [
     ],
     dayTitle: "The day's lesson plan",
     day: [
-      { when: "Arrival", title: "Welcome and safety briefing", text: "Students are split into small groups, each with a farm guide, and learn the rules for moving around the animals.", src: "/gallery/9.jpeg", alt: "The farmhouse and front garden" },
+      { when: "Arrival", title: "Welcome and safety briefing", text: "Students are split into small groups, each with a farm guide, and learn the rules for moving around the animals.", src: "/orignal/5.webp", alt: "A school group gathered for a photo at the farm" },
       { when: "Lesson 1", title: "Dairy farming", text: "How Sahiwal cows are fed, cared for, and milked, and how milk is chilled and tested in the milk unit.", src: "/gallery/27.jpeg", alt: "Milk cans and steel vats in the milk processing unit" },
       { when: "Lesson 2", title: "Mushrooms and vegetables", text: "Inside the polyhouse: growing conditions, harvesting, and natural methods in the vegetable beds.", src: "/orignal/2.webp", alt: "The mushroom polyhouse" },
       { when: "Lesson 3", title: "Animal care", text: "Feeding and caring for goats, poultry, rabbits, and horses, and what each animal gives the farm.", src: "/gallery/4.jpeg", alt: "Hens feeding in the poultry unit" },
-      { when: "Lesson 4", title: "Traditional food preparation", text: "Curd setting, butter churning, and chulha cooking in clay pots, followed by lunch.", src: "/gallery/11.jpeg", alt: "Clay pots on a mud stove" },
-      { when: "Wrap-up", title: "Tractor tour and certificates", text: "A tractor trolley ride around the farm units, then a participation certificate for every student.", src: "/gallery/20.jpeg", alt: "Tractors in the farm shed" },
+      { when: "Lesson 4", title: "Traditional Food Preparation", text: "Curd setting, butter churning, and chulha cooking in clay pots, then slowly preparing golden A2 cow ghee in a mitti ki handi.", src: "/gallery/11.jpeg", alt: "Clay pots on a mud stove" },
+      { when: "Wrap-up", title: "Tractor tour and certificates", text: "A tractor trolley ride around the farm units, then a participation certificate for every student.", src: "/orignal/1.webp", alt: "Tractors lined up in the farm's tractor shed" },
     ],
-    gallery: ["/gallery/18.jpeg", "/gallery/16.jpeg", "/gallery/19.jpeg", "/gallery/12.jpeg", "/gallery/14.jpeg", "/gallery/5.jpeg", "/gallery/15.jpeg"],
+    gallery: ["/orignal/5.webp", "/orignal/6.webp", "/gallery/18.jpeg", "/orignal/7.webp", "/gallery/16.jpeg", "/orignal/2.webp", "/gallery/19.jpeg"],
     bring: ["School ID and a packed water bottle", "Closed shoes and a cap", "A notebook for the activity sheet", "A teacher list with student numbers"],
     know: ["We plan the programme around your syllabus", "Each group gets a farm guide", "Space for buses to park on the property", "Call us for per-student pricing"],
     faqs: [
@@ -120,9 +120,9 @@ export const experiences = [
       { when: "Step 1", title: "Tell us your date", text: "Share the occasion, the date, and the number of guests on call, WhatsApp, or the form.", src: "/gallery/6.jpeg", alt: "The open event lawn" },
       { when: "Step 2", title: "Visit the venue", text: "Walk the lawn, the gardens, and the rooms with us, and picture where everything goes.", src: "/gallery/3.jpeg", alt: "Garden walkway lined with plants" },
       { when: "Step 3", title: "Get your package", text: "We send a package with the setup, menu, rooms, and pricing for your guest count.", src: "/gallery/7.jpeg", alt: "A gazebo with seating" },
-      { when: "The day", title: "Celebrate", text: "Our team handles the space, the food, and the details, so your family can enjoy the day.", src: "/gallery/2.jpeg", alt: "The event lawn with a gazebo and tents" },
+      { when: "The day", title: "Celebrate", text: "Our team handles the space, the food, and the details, so your family can enjoy the day.", src: "/orignal/3.webp", alt: "The event lawn lit up for an evening celebration" },
     ],
-    gallery: ["/gallery/6.jpeg", "/gallery/9.jpeg", "/gallery/3.jpeg", "/image/home-services-pool.webp", "/gallery/14.jpeg", "/gallery/25.jpeg", "/image/home-services-resort.webp"],
+    gallery: ["/gallery/6.jpeg", "/orignal/3.webp", "/gallery/3.jpeg", "/image/home-services-pool.webp", "/gallery/9.jpeg", "/gallery/25.jpeg", "/image/home-services-resort.webp"],
     occasions: ["Destination weddings", "Haldi, mehendi, and sangeet", "Engagements and ring ceremonies", "Birthdays and anniversaries", "Family reunions", "Corporate days and offsites"],
     bring: ["Your guest count and date", "Any theme or décor ideas", "Food preferences and restrictions", "How many guests need rooms"],
     know: ["Book early for wedding season dates", "Site visits are welcome by appointment", "Menus use produce from the farm", "Ask us for a package and pricing"],
@@ -165,7 +165,7 @@ export const experiences = [
       { when: "Afternoon", title: "Walk the fields", text: "Wander the vegetable beds and orchards, and pick what is in season.", src: "/gallery/16.jpeg", alt: "Rows of vegetables in the organic beds" },
       { when: "Sunset", title: "Evenings in the open", text: "Sit out on the lawn as the farm quietens down and the hills turn gold.", src: "/gallery/6.jpeg", alt: "The open lawn at the farm" },
     ],
-    gallery: ["/gallery/12.jpeg", "/gallery/13.jpeg", "/gallery/19.jpeg", "/gallery/4.jpeg", "/gallery/21.jpeg", "/gallery/15.jpeg", "/gallery/28.jpeg"],
+    gallery: ["/gallery/12.jpeg", "/gallery/13.jpeg", "/gallery/19.jpeg", "/gallery/4.jpeg", "/orignal/1.webp", "/gallery/15.jpeg", "/gallery/28.jpeg"],
     bring: ["Clothes you don't mind getting dusty", "An appetite for home-style food", "A hat for the fields", "Time. Don't rush this one."],
     know: ["Tell us ahead if you want to cook", "Meals are simple, vegetarian village food", "Can be combined with a farm stay", "Call or WhatsApp us for prices"],
     faqs: [
