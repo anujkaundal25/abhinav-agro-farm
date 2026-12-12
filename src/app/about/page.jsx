@@ -156,43 +156,39 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <span className="text-sm font-bold uppercase tracking-wider text-[#1c6937]">
-                Our Story
+                Meet the Founder
               </span>
               <h2 className="text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-6">
-                Bringing People Closer to Agriculture &amp; Nature
+                A Vision to Bring People Closer to Nature
               </h2>
               <div className="space-y-4 text-stone-600 leading-relaxed">
                 <p>
-                  Abhinav Agro Farm was created with a vision to make
-                  agriculture more than simply something people read or hear
-                  about. We believe the best way to understand farming is to
-                  experience it firsthand.
+                  Behind Abhinav Agro Farm is a vision to create a place where agriculture, nature, and rural traditions come together. Driven by a passion for farming and a love for countryside living, our founder set out to build more than just a farm — a destination where people can learn, explore, and reconnect with nature.
                 </p>
                 <p>
-                  Our farm brings together different aspects of agriculture,
-                  including dairy farming, cattle care, organic vegetable
-                  cultivation, fisheries, mushroom farming, and traditional milk
-                  processing.
+                  With a commitment to promoting agricultural awareness and preserving traditional farming practices, the founder has shaped Abhinav Agro Farm into a place that offers authentic rural experiences, sustainable farming activities, and memorable moments for visitors of all ages.
                 </p>
                 <p>
-                  Beyond agriculture, we offer visitors the opportunity to enjoy
-                  countryside living through traditional village food, horse and
-                  tractor rides, outdoor sports, swimming, yoga, and
-                  recreational activities.
+                  The vision is simple: to make agriculture an experience, inspire a connection with nature, and share the beauty of village life with everyone.
                 </p>
-                <p className="font-medium text-stone-800">
+                <p className="font-medium text-stone-800 border-l-5 border-[#1c6937] pl-4">
                   Whether you are a student, a family, a tourist, or a group
                   looking for a refreshing getaway, Abhinav Agro Farm welcomes
                   you to experience something meaningful and memorable.
                 </p>
               </div>
             </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200">
+            <div className="relative rounded-2xl overflow-hidden shadow-lg border border-stone-200">
               <img
-                src="/image/about.webp"
+                src="/founder-image.webp"
                 alt="Countryside at Abhinav Agro Farm"
-                className="w-full h-[400px] object-cover"
+                className="w-full h-[600px] object-cover"
               />
+              <div className="absolute bottom-2 left-2 flex items-center gap-3 rounded-xl border-l-5 border-[#123b28] bg-[#f3f1ea] px-8 py-4 text-[#123b28] shadow-xl">
+                <h3 className="text-lg tracking-wide sm:text-xl">
+                  Founder Name
+                </h3>
+              </div>
             </div>
           </div>
         </section>
