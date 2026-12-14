@@ -288,6 +288,12 @@ export default function Header({ overlay = false }) {
 }
 // Farm Tour item with a dropdown: one photo tile per way to visit, plus the full tour.
 function TourMenu({ link, isActive, open, onOpen, onCloseSoon, onClose, onToggle }) {
+  const [previewImage, setPreviewImage] = useState(null);
+
+  useEffect(() => {
+    if (!open) setPreviewImage(null);
+  }, [open]);
+
   return (
     <li
       className="relative"
@@ -350,6 +356,8 @@ function TourMenu({ link, isActive, open, onOpen, onCloseSoon, onClose, onToggle
                 <li key={item.slug}>
                   <a
                     href={item.href}
+                    onMouseEnter={() => setPreviewImage(item.menuPreviewImage || item.hero[0].src)}
+                    onFocus={() => setPreviewImage(item.menuPreviewImage || item.hero[0].src)}
                     className="group/item flex items-center gap-4 rounded-2xl p-2.5 transition-colors hover:bg-limewash focus-visible:bg-limewash"
                   >
                     <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl">
@@ -375,7 +383,7 @@ function TourMenu({ link, isActive, open, onOpen, onCloseSoon, onClose, onToggle
             data-dark
             className="group/feat relative isolate flex flex-col justify-end overflow-hidden rounded-[22px] p-6 text-white"
           >
-            <img src="/image/home-home-page.webp" alt="" className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover/feat:scale-105" />
+            <img src={previewImage || "/image/home-home-page.webp"} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover/feat:scale-105" />
             <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0f2117] via-[#0f2117]/50 to-transparent" />
             <span className="w-fit rounded-full bg-mustard px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-ink">Full farm tour</span>
             <span className="display mt-3 text-[2rem] leading-none">See the whole farm on one map</span>
