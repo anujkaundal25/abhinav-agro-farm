@@ -414,7 +414,7 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200 order-2 md:order-1">
               <img
-                src="/image/about-page-village-life.webp"
+                src="/orignal/6.webp"
                 alt="Traditional village life"
                 className="w-full h-[420px] object-cover"
               />
@@ -445,7 +445,7 @@ export default function Page() {
               <h3 className="font-bold text-stone-900 mb-3">
                 Our experiences include:
               </h3>
-              <ul className="space-y-2.5">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2.5">
                 {VILLAGE_EXPERIENCES.map((exp, idx) => (
                   <li
                     key={idx}
