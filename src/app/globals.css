@@ -8,6 +8,7 @@
   --silt: #6b5b45;
   --paper: #ffffff;
   --font-heading: var(--font-lobster), "Lobster Fallback", cursive;
+  --font-h1: var(--font-playfair), "Playfair Display Fallback", serif;
 }
 
 @theme inline {
@@ -21,6 +22,7 @@
   --color-foreground: var(--ink);
   --font-sans: var(--font-poppins), "Poppins Fallback", system-ui, sans-serif;
   --font-heading: var(--font-lobster), "Lobster Fallback", cursive;
+  --font-h1: var(--font-playfair), "Playfair Display Fallback", serif;
 }
 
 html {
@@ -54,6 +56,14 @@ h6 {
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.02;
+}
+
+h1,
+h1 * {
+  font-family: var(--font-h1) !important;
+  font-weight: 400 !important;
+  font-style: normal;
+  letter-spacing: 0;
 }
 
 h1 *,
@@ -300,8 +310,18 @@ h6 * {
   }
 }
 
-/* One typeface system site-wide: legacy heading variants now use Lobster
-   as every other heading, so no section looks different. */
+/* Legacy heading variants keep their existing behavior, with H1 using Playfair. */
+h1.heading-sans,
+h1.heading-sans *,
+h1.heading-serif,
+h1.heading-serif * {
+  font-family: var(--font-h1) !important;
+  font-stretch: normal;
+  font-weight: 400 !important;
+  font-style: normal;
+  letter-spacing: 0;
+}
+
 :is(h1, h2, h3, h4, span).heading-sans,
 :is(h1, h2, h3, h4, span).heading-sans *,
 :is(h1, h2, h3, h4, span).heading-serif,
