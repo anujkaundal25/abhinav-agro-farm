@@ -141,6 +141,32 @@ const VALUES = [
     desc: "We create opportunities to relax, explore, and enjoy the outdoors.",
   },
 ];
+const experiences = [
+  {
+    icon: "👨‍👩‍👧‍👦",
+    title: "Families & Tourists",
+    description:
+      "Enjoy a refreshing countryside experience with nature, farm activities, traditional food and outdoor recreation.",
+  },
+  {
+    icon: "🎓",
+    title: "Schools & Colleges",
+    description:
+      "Participate in practical agricultural learning, animal husbandry and skill-based educational activities aligned with NEP 2020.",
+  },
+  {
+    icon: "🤝",
+    title: "Corporate Groups",
+    description:
+      "Experience team outings, outdoor activities and refreshing getaways away from the routine workplace.",
+  },
+  {
+    icon: "💐",
+    title: "Weddings & Celebrations",
+    description:
+      "Discover a beautiful countryside setting for gatherings, celebrations and special occasions.",
+  },
+];
 
 export default function Page() {
   const [isMissionHovered, setIsMissionHovered] = useState(false);
@@ -159,22 +185,25 @@ export default function Page() {
                 Meet the Founder
               </span>
               <h2 className="text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-6">
-                A Vision to Bring People Closer to Nature
+                About Abhinav Agro Farm
               </h2>
               <div className="space-y-4 text-stone-600 leading-relaxed">
                 <p>
-                  Behind Abhinav Agro Farm is a vision to create a place where agriculture, nature, and rural traditions come together. Driven by a passion for farming and a love for countryside living, our founder set out to build more than just a farm — a destination where people can learn, explore, and reconnect with nature.
+                  <strong className="text-stone-800">
+                    Where Agriculture Meets Nature, Learning &amp; Experiences
+                  </strong>
                 </p>
                 <p>
-                  With a commitment to promoting agricultural awareness and preserving traditional farming practices, the founder has shaped Abhinav Agro Farm into a place that offers authentic rural experiences, sustainable farming activities, and memorable moments for visitors of all ages.
+                  Nestled in the beautiful surroundings of Sahaspur, Dehradun, Abhinav Agro Farm is a unique destination where agriculture, nature, traditional farming and memorable experiences come together.
                 </p>
                 <p>
-                  The vision is simple: to make agriculture an experience, inspire a connection with nature, and share the beauty of village life with everyone.
+                  Our vision is to reconnect people with the roots of agriculture and rural life by creating a space where visitors can learn, explore, experience and enjoy the beauty of nature.
                 </p>
-                <p className="font-medium text-stone-800 border-l-5 border-[#1c6937] pl-4">
-                  Whether you are a student, a family, a tourist, or a group
-                  looking for a refreshing getaway, Abhinav Agro Farm welcomes
-                  you to experience something meaningful and memorable.
+                <p>
+                  At Abhinav Agro Farm, we believe that farming is not just about growing crops; it is about understanding life, nurturing nature, respecting animals and building a sustainable future.
+                </p>
+                <p>
+                  From dairy farming, mushroom cultivation, vegetable farming and fisheries to traditional A2 cow ghee preparation, our farm offers an opportunity to experience the practical side of agriculture. Visitors can also enjoy interactions with farm animals, horse riding, tractor rides, outdoor games, rain dance and authentic village-style food.
                 </p>
               </div>
             </div>
@@ -186,9 +215,57 @@ export default function Page() {
               />
               <div className="absolute bottom-2 left-2 flex items-center gap-3 rounded-xl border-l-5 border-[#123b28] bg-[#f3f1ea] px-8 py-4 text-[#123b28] shadow-xl">
                 <h3 className="text-lg tracking-wide sm:text-xl">
-                  Founder Name
+                  Mr Param Veer Sirohi
                 </h3>
               </div>
+            </div>
+          </div>
+        </section>
+    <section className="mx-auto max-w-5xl rounded-2xl bg-[#faf7f2] px-6 py-12 text-center text-[#2c2c2c]">
+      <div className="mb-9">
+        <h2 className="mb-2 font-serif text-2xl font-bold text-[#2d4c2b] sm:text-3xl">
+          More Than a Farm – An Experience for Everyone
+        </h2>
+        <p className="text-base text-[#4a4a4a] sm:text-lg">
+          We welcome visitors from all walks of life:
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        {experiences.map((item) => (
+          <div
+            key={item.title}
+            className="rounded-xl border-[1.5px] border-[#d5c5ab] bg-[#f6efe4] px-6 py-7 transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#2d4c2b]/10"
+          >
+            <div className="mb-3 text-4xl" aria-hidden="true">
+              {item.icon}
+            </div>
+            <h3 className="mb-2.5 text-xl font-semibold text-[#1f1f1f]">
+              {item.title}
+            </h3>
+            <p className="text-[0.96rem] leading-relaxed text-[#444]">
+              {item.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+        <section className="px-4 sm:px-6 lg:px-8 pb-16 md:pb-24">
+          <div className="mx-auto max-w-5xl rounded-xl border border-stone-200 border-l-4 border-l-[#1c6937] bg-white px-6 py-8 sm:px-10 sm:py-10 shadow-sm">
+            <h2 className="mb-5 text-2xl sm:text-3xl font-bold text-[#2d4c2b]">
+              Our Commitment
+            </h2>
+            <div className="space-y-4 text-stone-600 leading-relaxed">
+              <p>
+                At Abhinav Agro Farm, we are committed to promoting agricultural awareness, experiential education, rural traditions and a deeper connection with nature.
+              </p>
+              <p>
+                We aim to make agriculture interesting and accessible for the younger generation while providing visitors with an opportunity to enjoy authentic farm life.
+              </p>
+              <p className="font-semibold text-stone-800">
+                Abhinav Agro Farm – Learn Farming. Experience Nature. Grow the Future.
+              </p>
             </div>
           </div>
         </section>

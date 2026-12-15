@@ -162,7 +162,7 @@ export const experiences = [
     ],
     dayTitle: "A village day, start to finish",
     day: [
-      { when: "Sunrise", title: "Milking time", text: "See the Sahiwal cows being fed and milked, and taste milk fresh from the farm.", src: "/gallery/17.jpeg", alt: "Cows in the dairy shed" },
+      { when: "Sunrise", title: "Milking time", text: "See the Sahiwal cows being fed and milked, and taste milk fresh from the farm.", src: "/orignal/9.webp", alt: "Cows in the dairy shed" },
       { when: "Morning", title: "Churn your own makhan", text: "Set curd, churn it by hand, and watch butter turn into golden A2 ghee.", src: "/gallery/27.jpeg", alt: "The milk processing unit" },
       { when: "Noon", title: "Cook on the chulha", text: "Help cook a village meal in clay pots over a wood fire, then eat together.", src: "/gallery/11.jpeg", alt: "Clay pots on a mud stove" },
       { when: "Afternoon", title: "Walk the fields", text: "Wander the vegetable beds and orchards, and pick what is in season.", src: "/gallery/16.jpeg", alt: "Rows of vegetables in the organic beds" },

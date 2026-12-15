@@ -16,6 +16,8 @@ const photos = [
   { ...im("main-hero-section"), category: "Aerial Views", caption: "The farm from above, with fields stretching to the hills" },
   { ...g(2), category: "Lawns & Events", caption: "The event lawn with its gazebo and tents" },
   { ...og(5), category: "Learning & Training", caption: "A school group on their farm visit" },
+  { ...og(9), category: "Dairy & Kitchen", caption: "Our indigenous Sahiwal cows in the dairy shed" },
+  { ...og(10), category: "Dairy & Kitchen", caption: "Young Sahiwal calves grazing on the farm" },
   { ...g(17), category: "Dairy & Kitchen", caption: "Our Sahiwal cows at feeding time" },
   { ...g(1), category: "Animals", caption: "A white rabbit with fresh greens" },
   { ...og(1), category: "Tractors", caption: "Our tractor collection in the shed" },

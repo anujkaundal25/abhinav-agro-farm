@@ -48,7 +48,7 @@ const processSteps = [
     text: "Our indigenous Sahiwal cows are raised with attentive feeding, clean surroundings, and everyday care.",
     icon: GiCow,
     highlight: "100% Purebred Indigenous Herd",
-    image: "/image/ghee-journey-1.webp",
+    image: "/orignal/9.webp",
   },
   {
     number: "02",
@@ -57,7 +57,7 @@ const processSteps = [
     text: "Milk is collected hygienically, filtered, and quality-checked before it enters our milk unit.",
     icon: FiDroplet,
     highlight: "Zero Preservatives or Additives",
-    image: "/image/ghee-journey-2.webp",
+    image: "/orignal/10.webp",
   },
   {
     number: "03",
@@ -420,7 +420,7 @@ export function DairyPhilosophy() {
       {/* LEFT: Dairy Photo */}
       <div className="relative mx-auto w-full max-w-[480px]">
         <img
-          src="/image/dairy-image.webp"
+          src="/orignal/11.webp"
           alt="Fresh milk, butter, curd, and dairy products on a farm"
           className="h-auto w-full object-contain drop-shadow-sm"
         />
