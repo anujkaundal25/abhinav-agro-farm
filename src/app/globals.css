@@ -339,3 +339,9 @@ h1.heading-serif * {
   font-style: normal;
   letter-spacing: inherit;
 }
+
+h1 span {
+  font-family: var(--font-h1) !important;
+  font-weight: 400 !important;
+  font-style: normal;
+}
