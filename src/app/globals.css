@@ -7,6 +7,7 @@
   --sage: #a9bfa8;
   --silt: #6b5b45;
   --paper: #ffffff;
+  --font-heading: var(--font-lobster), "Lobster Fallback", cursive;
 }
 
 @theme inline {
@@ -18,8 +19,8 @@
   --color-paper: var(--paper);
   --color-background: var(--limewash);
   --color-foreground: var(--ink);
-  --font-sans: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
-  --font-heading: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
+  --font-sans: var(--font-poppins), "Poppins Fallback", system-ui, sans-serif;
+  --font-heading: var(--font-lobster), "Lobster Fallback", cursive;
 }
 
 html {
@@ -48,11 +49,11 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
-  font-stretch: condensed;
+  font-family: var(--font-heading), "Lobster Fallback", cursive !important;
+  font-stretch: normal;
   font-weight: 400;
-  letter-spacing: 0.038em;
-  line-height: 0.96;
+  letter-spacing: 0;
+  line-height: 1.02;
 }
 
 h1 *,
@@ -61,25 +62,25 @@ h3 *,
 h4 *,
 h5 *,
 h6 * {
-  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
+  font-family: var(--font-heading), "Lobster Fallback", cursive !important;
   font-style: normal;
 }
 
 /* Shared display font for headings and highlighted heading text. */
 .display {
-  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
-  font-stretch: condensed;
+  font-family: var(--font-heading), "Lobster Fallback", cursive;
+  font-stretch: normal;
   font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 0.92;
+  letter-spacing: 0;
+  line-height: 1;
 }
 
 .hero-display {
-  font-family: var(--font-hero), "Anton Fallback", Impact, "Arial Narrow", sans-serif;
-  font-stretch: condensed;
+  font-family: var(--font-heading), "Lobster Fallback", cursive;
+  font-stretch: normal;
   font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 0.96;
+  letter-spacing: 0;
+  line-height: 1.02;
 }
 
 @media (max-width: 639px) {
@@ -299,14 +300,14 @@ h6 * {
   }
 }
 
-/* One typeface system site-wide: legacy heading variants now use the same
-   display face (Anton) as every other heading, so no section looks different. */
+/* One typeface system site-wide: legacy heading variants now use Lobster
+   as every other heading, so no section looks different. */
 :is(h1, h2, h3, h4, span).heading-sans,
 :is(h1, h2, h3, h4, span).heading-sans *,
 :is(h1, h2, h3, h4, span).heading-serif,
 :is(h1, h2, h3, h4, span).heading-serif * {
-  font-family: var(--font-heading), "Anton Fallback", Impact, "Arial Narrow", sans-serif !important;
-  font-stretch: condensed;
+  font-family: var(--font-heading), "Lobster Fallback", cursive !important;
+  font-stretch: normal;
   font-weight: 400 !important;
   font-style: normal;
   letter-spacing: 0.03em;
