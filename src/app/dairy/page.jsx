@@ -84,7 +84,7 @@ const processSteps = [
     text: "Butter is gently clarified and filtered, then packed as aromatic A2 cow ghee under the Sahiwals Pride brand.",
     icon: FiSun,
     highlight: "Rich, Golden, Grainy Texture",
-    image: "/image/ghee-journey-5.webp",
+    image: "/gallery/11.jpeg",
   },
 ];
 

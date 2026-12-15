@@ -117,11 +117,11 @@ export default function ContactPage() {
                   </a>
 
                   <a
-                    href="tel:+919999103768"
+                    href="tel:+919259270520"
                     className="inline-flex items-center gap-2 rounded-full border border-limewash/30 px-5 py-3.5 text-sm font-semibold text-limewash transition-colors hover:border-mustard hover:text-mustard"
                   >
                     <FiPhone className="h-4 w-4 text-mustard" />
-                    +91 99991 03768
+                    +91 92592 70520
                     </a>
                 </div>
               </div>

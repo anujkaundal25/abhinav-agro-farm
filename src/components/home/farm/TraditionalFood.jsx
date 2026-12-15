@@ -20,13 +20,13 @@ const steps = [
   {
     title: "Food in Mitti ke Bartan",
     text: "Village food cooked slowly in clay pots on a traditional chulha.",
-    src: "/gallery/11.jpeg",
+    src: "/image/village.webp",
     alt: "Food simmering in clay pots on a mud stove",
   },
   {
     title: "Ghee in Mitti ki Handi",
     text: "Watch the butter being slowly simmered in traditional clay pots to produce aromatic, golden A2 cow ghee.",
-    src: "/image/ghee-journey-5.webp",
+    src: "/gallery/11.jpeg",
     alt: "Golden A2 cow ghee prepared the traditional way",
   },
 ];

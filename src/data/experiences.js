@@ -35,9 +35,9 @@ export const experiences = [
     day: [
       { when: "Morning", title: "Tractor trolley ride", text: "Climb aboard and ride through the fields past the dairy sheds, polyhouses, and fish pond.", src: "/orignal/1.webp", alt: "Tractors lined up in the farm's tractor shed" },
       { when: "Late morning", title: "Meet the animals", text: "Feed the cows and goats, say hello to the rabbits, ducks, and horses, and learn how each one is looked after.", src: "/gallery/19.jpeg", alt: "A goat eating from a feeding tray" },
-      { when: "Midday", title: "Village lunch", text: "Simple, filling food cooked slowly on a chulha in mitti ke bartan, with fresh farm milk and curd.", src: "/gallery/11.jpeg", alt: "Food simmering in clay pots on a mud stove" },
+      { when: "Midday", title: "Village lunch", text: "Simple, filling food cooked slowly on a chulha in mitti ke bartan, with fresh farm milk and curd.", src: "/image/village.webp", alt: "Food simmering in clay pots on a mud stove" },
       { when: "Afternoon", title: "Pool, swings, and horse rides", text: "Cool off in the pool, play on the lawn, or take a gentle horse ride with our team.", src: "/image/home-services-pool.webp", alt: "Children playing in the farm's swimming pool" },
-      { when: "Before you leave", title: "Take the farm home", text: "Pick up A2 milk, butter, ghee, paneer, and cold-pressed mustard oil from the farm.", src: "/products/sahiwals-pride-milk.webp", alt: "A bottle of Sahiwals Pride fresh farm milk" },
+      { when: "Before you leave", title: "Take the farm home", text: "Pick up A2 milk, butter, ghee, paneer, and cold-pressed mustard oil from the farm.", src: "/gallery/11.jpeg", alt: "A bottle of Sahiwals Pride fresh farm milk" },
     ],
     gallery: ["/gallery/13.jpeg", "/gallery/16.jpeg", "/gallery/8.jpeg", "/gallery/5.jpeg", "/gallery/1.jpeg", "/gallery/3.jpeg", "/gallery/18.jpeg"],
     bring: ["Comfortable shoes that can get muddy", "A hat and water bottle", "Swimwear if you plan to use the pool", "A bag for farm products"],
@@ -64,7 +64,7 @@ export const experiences = [
     intro:
       "A full day of hands-on learning on a working farm. Students see dairy, mushroom, poultry, and vegetable farming up close, try traditional food preparation, and go home with a participation certificate.",
     hero: [
-      { src: "/gallery/17.jpeg", alt: "Cows feeding in the dairy shed", caption: "The Sahiwal dairy" },
+      { src: "/orignal/5.webp", alt: "Students posing together during an educational farm visit", caption: "A school and college farm visit" },
       { src: "/orignal/2.webp", alt: "The mushroom polyhouse", caption: "Mushroom polyhouse" },
       { src: "/orignal/4.webp", alt: "Students holding fresh greens in the polyhouse", caption: "Learning in the polyhouse" },
     ],
@@ -80,7 +80,7 @@ export const experiences = [
       { when: "Lesson 1", title: "Dairy farming", text: "How Sahiwal cows are fed, cared for, and milked, and how milk is chilled and tested in the milk unit.", src: "/gallery/27.jpeg", alt: "Milk cans and steel vats in the milk processing unit" },
       { when: "Lesson 2", title: "Mushrooms and vegetables", text: "Inside the polyhouse: growing conditions, harvesting, and natural methods in the vegetable beds.", src: "/orignal/2.webp", alt: "The mushroom polyhouse" },
       { when: "Lesson 3", title: "Animal care", text: "Feeding and caring for goats, poultry, rabbits, and horses, and what each animal gives the farm.", src: "/gallery/4.jpeg", alt: "Hens feeding in the poultry unit" },
-      { when: "Lesson 4", title: "Traditional Food Preparation", text: "Curd setting, butter churning, and chulha cooking in clay pots, then slowly preparing golden A2 cow ghee in a mitti ki handi.", src: "/gallery/11.jpeg", alt: "Clay pots on a mud stove" },
+      { when: "Lesson 4", title: "Ghee Preparation", text: "Curd setting, butter churning, and chulha cooking in clay pots, then slowly preparing golden A2 cow ghee in a mitti ki handi.", src: "/gallery/11.jpeg", alt: "Clay pots on a mud stove" },
       { when: "Wrap-up", title: "Tractor tour and certificates", text: "A tractor trolley ride around the farm units, then a participation certificate for every student.", src: "/orignal/1.webp", alt: "Tractors lined up in the farm's tractor shed" },
     ],
     gallery: ["/orignal/5.webp", "/orignal/6.webp", "/gallery/18.jpeg", "/orignal/7.webp", "/gallery/16.jpeg", "/orignal/2.webp", "/gallery/19.jpeg"],
@@ -150,7 +150,7 @@ export const experiences = [
     intro:
       "Live the village way for a day. Cook on a mud stove, eat from mitti ke bartan, churn butter, walk the fields, and watch the sun set over the farm.",
     hero: [
-      { src: "/gallery/11.jpeg", alt: "Food cooking in clay pots on a mud stove", caption: "Slow food on the chulha" },
+      { src: "/image/village.webp", alt: "A woman cooking traditional food on a village mud stove", caption: "Slow food on the chulha" },
       { src: "/gallery/15.jpeg", alt: "Fruit trees and fields along the farm path", caption: "Orchard walks" },
       { src: "/gallery/18.jpeg", alt: "Cows eating fodder in the dairy shed", caption: "Feeding time" },
     ],
