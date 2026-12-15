@@ -4,7 +4,7 @@ import { FaFacebookF, FaInstagram, FaWhatsapp, FaYoutube } from "react-icons/fa6
 // shows as disabled ("coming soon").
 export const socials = [
   { name: "Instagram", Icon: FaInstagram, href: "https://www.instagram.com/abhinavagrofarm2026/" },
-  { name: "Facebook", Icon: FaFacebookF, href: null },
+  { name: "Facebook", Icon: FaFacebookF, href: "https://www.facebook.com/people/Abhinav-Agro-Farm/61597254826382/" },
   { name: "WhatsApp", Icon: FaWhatsapp, href: "https://wa.me/919259270520" },
   { name: "YouTube", Icon: FaYoutube, href: "#" },
 ];
